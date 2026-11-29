@@ -1,0 +1,32 @@
+[4.495s] Invoking command in '/home/virtuoso/Documents/robotics_coursework/Pose_Orientation/src/vision_pose': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_pose build --build-base /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/build install --record /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/install.log --install-scripts $base/lib/vision_pose --single-version-externally-managed install_data
+[5.274s] running egg_info
+[5.274s] creating ../../build/vision_pose/vision_pose.egg-info
+[5.320s] writing ../../build/vision_pose/vision_pose.egg-info/PKG-INFO
+[5.320s] writing dependency_links to ../../build/vision_pose/vision_pose.egg-info/dependency_links.txt
+[5.322s] writing requirements to ../../build/vision_pose/vision_pose.egg-info/requires.txt
+[5.323s] writing top-level names to ../../build/vision_pose/vision_pose.egg-info/top_level.txt
+[5.324s] writing manifest file '../../build/vision_pose/vision_pose.egg-info/SOURCES.txt'
+[5.467s] reading manifest file '../../build/vision_pose/vision_pose.egg-info/SOURCES.txt'
+[5.470s] writing manifest file '../../build/vision_pose/vision_pose.egg-info/SOURCES.txt'
+[5.471s] running build
+[5.473s] running build_py
+[5.474s] creating /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/build
+[5.475s] creating /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/build/lib
+[5.475s] creating /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/build/lib/vision_pose
+[5.475s] copying vision_pose/__init__.py -> /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/build/lib/vision_pose
+[5.476s] running install
+[5.488s] running install_lib
+[5.573s] creating /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/lib/python3.12/site-packages/vision_pose
+[5.573s] copying /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/build/lib/vision_pose/__init__.py -> /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/lib/python3.12/site-packages/vision_pose
+[5.575s] byte-compiling /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/lib/python3.12/site-packages/vision_pose/__init__.py to __init__.cpython-312.pyc
+[5.575s] running install_data
+[5.578s] creating /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/share/ament_index
+[5.578s] creating /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/share/ament_index/resource_index
+[5.579s] creating /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/share/ament_index/resource_index/packages
+[5.579s] copying resource/vision_pose -> /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/share/ament_index/resource_index/packages
+[5.579s] copying package.xml -> /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/share/vision_pose
+[5.579s] running install_egg_info
+[5.660s] Copying ../../build/vision_pose/vision_pose.egg-info to /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/lib/python3.12/site-packages/vision_pose-0.0.0-py3.12.egg-info
+[5.664s] running install_scripts
+[6.014s] writing list of installed files to '/home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/install.log'
+[6.118s] Invoked command in '/home/virtuoso/Documents/robotics_coursework/Pose_Orientation/src/vision_pose' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_pose build --build-base /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/build install --record /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/install.log --install-scripts $base/lib/vision_pose --single-version-externally-managed install_data
