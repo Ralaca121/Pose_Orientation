@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+../../build/vision_pose/vision_pose.egg-info/PKG-INFO
+../../build/vision_pose/vision_pose.egg-info/SOURCES.txt
+../../build/vision_pose/vision_pose.egg-info/dependency_links.txt
+../../build/vision_pose/vision_pose.egg-info/requires.txt
+../../build/vision_pose/vision_pose.egg-info/top_level.txt
+../../build/vision_pose/vision_pose.egg-info/zip-safe
+resource/vision_pose
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py
+vision_pose/__init__.py

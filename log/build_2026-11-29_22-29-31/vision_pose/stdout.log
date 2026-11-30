@@ -1,0 +1,30 @@
+running egg_info
+creating ../../build/vision_pose/vision_pose.egg-info
+writing ../../build/vision_pose/vision_pose.egg-info/PKG-INFO
+writing dependency_links to ../../build/vision_pose/vision_pose.egg-info/dependency_links.txt
+writing requirements to ../../build/vision_pose/vision_pose.egg-info/requires.txt
+writing top-level names to ../../build/vision_pose/vision_pose.egg-info/top_level.txt
+writing manifest file '../../build/vision_pose/vision_pose.egg-info/SOURCES.txt'
+reading manifest file '../../build/vision_pose/vision_pose.egg-info/SOURCES.txt'
+writing manifest file '../../build/vision_pose/vision_pose.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/build
+creating /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/build/lib
+creating /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/build/lib/vision_pose
+copying vision_pose/__init__.py -> /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/build/lib/vision_pose
+running install
+running install_lib
+creating /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/lib/python3.12/site-packages/vision_pose
+copying /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/build/lib/vision_pose/__init__.py -> /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/lib/python3.12/site-packages/vision_pose
+byte-compiling /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/lib/python3.12/site-packages/vision_pose/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/share/ament_index
+creating /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/share/ament_index/resource_index
+creating /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/share/ament_index/resource_index/packages
+copying resource/vision_pose -> /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/share/ament_index/resource_index/packages
+copying package.xml -> /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/share/vision_pose
+running install_egg_info
+Copying ../../build/vision_pose/vision_pose.egg-info to /home/virtuoso/Documents/robotics_coursework/Pose_Orientation/install/vision_pose/lib/python3.12/site-packages/vision_pose-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/virtuoso/Documents/robotics_coursework/Pose_Orientation/build/vision_pose/install.log'
