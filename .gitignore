@@ -8,3 +8,7 @@ __pycache__/
 *.bag
 .DS_Store
 EOF
+install/
+build/
+
+tools/logs/
