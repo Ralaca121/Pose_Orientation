@@ -24,6 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'video_cam = vision_pose.video_cam:main',
+            'aruco_pose = vision_pose.aruco_pose:main',
         ],
     },
 )
