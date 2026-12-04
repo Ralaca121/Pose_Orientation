@@ -14,7 +14,7 @@ camera:
 aruco:
   enabled: true
   dictionary: DICT_5X5_100
-  marker_length_m: 0.050             # measure the BLACK square of YOUR printed marker
+  marker_length_m: 0.058             # measure the BLACK square of YOUR printed marker
   markers:                           # marker id : TF frame name (must be unique)
     0: obj_bin_a
     1: obj_bin_b
