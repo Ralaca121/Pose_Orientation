@@ -1,0 +1,44 @@
+# PDE3802 Assessment 2 - object configuration
+# All distances in METRES. Edit this file, not the Python code.
+
+parent_frame: camera_optical_frame   # TF parent for every object
+smoothing_alpha: 0.6                 # 1.0 = no smoothing, 0.3 = very smooth (more lag)
+
+camera:
+  device: 0                          # /dev/video0
+  width: 640
+  height: 480                        # must match the calibration resolution
+  fps: 15
+  calib_file: /root/ros2_ws/src/vision_pose/config/calib.npz
+
+aruco:
+  enabled: true
+  dictionary: DICT_5X5_100
+  marker_length_m: 0.058             # measure the BLACK square of YOUR printed marker
+  markers:                           # marker id : TF frame name (must be unique)
+    0: obj_bin_a
+    1: obj_bin_b
+    2: obj_bin_c
+    3: obj_computer_a
+    4: obj_computer_b
+    5: obj_computer_c
+
+keypoint_model:
+  enabled: false                     # set true once you have a trained model (Lab 1)
+  path: /root/ros2_ws/src/vision_pose/models/best_ncnn_model
+  imgsz: 416                         # same as used for export
+  conf: 0.5                          # object confidence threshold
+  kpt_conf: 0.5                      # keypoint confidence threshold
+  max_reproj_px: 8.0                 # reject poses with a larger re-projection error
+  objects:
+    # class name exactly as in Roboflow : TF frame + 3D keypoints in the SAME
+    # order as your Roboflow skeleton (object frame, metres).
+    mug:
+      frame: mug
+      points:
+        - [0.000, 0.000, 0.000]
+        - [0.080, 0.000, 0.000]
+        - [0.080, 0.000, 0.095]
+        - [0.000, 0.000, 0.095]
+        - [0.040, 0.040, 0.095]
+        - [0.110, 0.000, 0.050]

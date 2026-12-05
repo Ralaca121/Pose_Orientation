@@ -14,9 +14,9 @@ classes:
     type: "markerless"
     dimensions_m: [0.07, 0.21, 0.07]
   3:
-  name: "mug_markerless"
-  type: "markerless"
-  dimensions_m: [0.085, 0.1, 0.085]
+    name: "mug_markerless"
+    type: "markerless"
+    dimensions_m: [0.085, 0.1, 0.085]
   4:
     name: "phone_markerless"
     type: "markerless"
