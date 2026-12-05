@@ -7,8 +7,11 @@ __pycache__/
 *.onnx
 *.bag
 .DS_Store
-EOF
 install/
 build/
 
 tools/logs/
+log/
+.venv/
+
+log/
