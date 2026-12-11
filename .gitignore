@@ -16,3 +16,6 @@ log/
 .venv/
 
 log/
+
+/core
+/core.*

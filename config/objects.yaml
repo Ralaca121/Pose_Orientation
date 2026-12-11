@@ -3,21 +3,21 @@ classes:
     name: "bin_aruco"
     type: "aruco"
     aruco_id: 0
-    marker_size_m: 0.05
+    marker_size_m: 0.058
   1:
     name: "computer_aruco"
     type: "aruco"
     aruco_id: 1
-    marker_size_m: 0.05
+    marker_size_m: 0.058
   2:
     name: "water_bottle_markerless"
     type: "markerless"
     dimensions_m: [0.07, 0.21, 0.07]
   3:
-    name: "mug_markerless"
+    name: "mug_marker"
     type: "markerless"
     dimensions_m: [0.085, 0.1, 0.085]
   4:
-    name: "phone_markerless"
+    name: "phone"
     type: "markerless"
     dimensions_m: [0.07, 0.14, 0.01]
