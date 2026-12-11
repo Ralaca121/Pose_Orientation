@@ -1,6 +1,9 @@
+from pathlib import Path
+
 import cv2
 import rclpy
 import yaml
+from ament_index_python.packages import get_package_share_directory
 from rclpy.node import Node
 from sensor_msgs.msg import CameraInfo, Image
 
@@ -28,9 +31,11 @@ class CameraPublisher(Node):
         self.declare_parameter("height", 480)
         self.declare_parameter("fps", 30.0)
         self.declare_parameter("frame_id", "camera_optical_frame")
+        default_camera_info = (
+            Path(get_package_share_directory("vision_pose")) /
+            "config" / "camera_info.yaml")
         self.declare_parameter(
-            "camera_info_file",
-            "/root/ros2_ws/src/vision_pose/config/camera_info.yaml")
+            "camera_info_file", str(default_camera_info))
 
         self.frame_id = self.get_parameter("frame_id").value
         self.info = load_camera_info(

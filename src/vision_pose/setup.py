@@ -30,6 +30,7 @@ setup(
             'aruco_pose = vision_pose.aruco_pose:main',
             'object_pose_node = vision_pose.object_pose_node:main',
             'camera_publisher_node = vision_pose.camera_publisher_node:main',
+            'pose_estimator_node = vision_pose.pose_estimator_node:main',
             'circle_tf_node = vision_pose.circle_tf_node:main',
         ],
     },

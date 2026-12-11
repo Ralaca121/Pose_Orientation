@@ -115,6 +115,33 @@ def solve_marker_pose(corners, marker_length, K, dist):
     return rvec, tvec, reprojection_error(obj, img, rvec, tvec, K, dist)
 
 
+def bbox_to_camera_xyz(bbox, object_height, K):
+    """
+    Estimate camera-frame XYZ from an axis-aligned box and object height.
+
+    The box is (x_min, y_min, x_max, y_max) in image pixels. Object height and
+    the returned position are in metres; the estimate assumes a vertical object.
+    """
+    bbox = np.asarray(bbox, dtype=np.float64).reshape(4)
+    K = np.asarray(K, dtype=np.float64).reshape(3, 3)
+    object_height = float(object_height)
+    if not np.all(np.isfinite(bbox)):
+        raise ValueError('Bounding box coordinates must be finite')
+    if not np.isfinite(object_height) or object_height <= 0:
+        raise ValueError('Object height must be finite and positive')
+    if bbox[2] <= bbox[0] or bbox[3] <= bbox[1]:
+        raise ValueError('Bounding box must have positive width and height')
+    if not np.all(np.isfinite(K)) or K[0, 0] <= 0 or K[1, 1] <= 0:
+        raise ValueError('Camera intrinsics must have finite positive focal lengths')
+
+    u = (bbox[0] + bbox[2]) / 2.0
+    v = (bbox[1] + bbox[3]) / 2.0
+    z = K[1, 1] * object_height / (bbox[3] - bbox[1])
+    x = (u - K[0, 2]) * z / K[0, 0]
+    y = (v - K[1, 2]) * z / K[1, 1]
+    return np.array([x, y, z], dtype=np.float64)
+
+
 def solve_keypoint_pose(model_pts, image_pts, kpt_conf, K, dist,
                         min_conf=0.5, min_points=4):
     """Pose of an object from detected 2D keypoints and its 3D keypoint model.
