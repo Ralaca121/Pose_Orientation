@@ -1,9 +1,9 @@
 import cv2
 
 aruco = cv2.aruco
-dictionary = aruco.getPredefinedDictionary(aruco.DICT_4X4_50)
+dictionary = aruco.getPredefinedDictionary(aruco.DICT_5X5_100)
 
-for marker_id in (0, 1):
+for marker_id in range(6):
     if hasattr(aruco, "generateImageMarker"):
         img = aruco.generateImageMarker(dictionary, marker_id, 700)
     else:
