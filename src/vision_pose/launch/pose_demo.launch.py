@@ -5,23 +5,26 @@
 """
 import os
 
+from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
 from launch.actions import DeclareLaunchArgument
 from launch.conditions import IfCondition
 from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
 
-SRC = '/root/ros2_ws/src/vision_pose'
+SHARE = get_package_share_directory('vision_pose')
 
 
 def generate_launch_description():
     config = LaunchConfiguration('config_file')
     rviz = LaunchConfiguration('rviz')
-    rviz_cfg = os.path.join(SRC, 'rviz', 'pose_demo.rviz')
+    rviz_cfg = os.path.join(SHARE, 'rviz', 'pose_demo.rviz')
     rviz_args = ['-d', rviz_cfg] if os.path.exists(rviz_cfg) else []
 
     return LaunchDescription([
-        DeclareLaunchArgument('config_file', default_value=os.path.join(SRC, 'config', 'objects.yaml')),
+        DeclareLaunchArgument(
+            'config_file',
+            default_value=os.path.join(SHARE, 'config', 'objects.yaml')),
         DeclareLaunchArgument('rviz', default_value='true'),
 
         # camera_link (x forward, y left, z up) -> camera_optical_frame (z forward, x right, y down)
