@@ -124,9 +124,24 @@ The setup below assumes:
 - A ROS 2 Jazzy image named `pde3802/ros:jazzy-vision`. Use your actual image
   name if different; see `docker images`.
 - A compatible Python 3.12 environment at
-  `/home/pde3802/ros2_ws/.vision_venv/lib/python3.12/site-packages`, containing
+  `Pose_Orientation/.vision_venv/lib/python3.12/site-packages`, containing
   Ultralytics, NCNN, CPU PyTorch, NumPy, PyYAML, and an OpenCV build with
-  ArUco support. The command below mounts it read-only into the container.
+  ArUco support. The command below accesses it through the `/ws` mount.
+
+On this Pi, the reference environment was copied into the repository. For a
+new checkout, if the compatible reference environment exists, copy it on the
+**Pi host** (check that the destination does not already exist and that there
+is enough disk space first):
+
+```sh
+cd /home/pde3802/Projects/Pose_Orientation
+cp -a -n /home/pde3802/ros2_ws/.vision_venv .vision_venv
+```
+
+`.vision_venv` is ignored by Git and must be copied or provisioned separately.
+Virtual environments are not generally relocatable: this setup uses the
+copied `site-packages` through `PYTHONPATH` with the container's Python rather
+than activating the copied environment or using its scripts.
 
 The checked-in `Dockerfile` installs ROS, RViz, colcon, NumPy, OpenCV, and
 PyYAML, but **does not install Ultralytics, NCNN, or PyTorch**. Building that
@@ -160,7 +175,7 @@ On the **Pi host**, open a terminal on the desktop:
 cd /home/pde3802/Projects/Pose_Orientation
 echo "$DISPLAY"
 ls /dev/video0
-ls /home/pde3802/ros2_ws/.vision_venv/lib/python3.12/site-packages
+ls /home/pde3802/Projects/Pose_Orientation/.vision_venv/lib/python3.12/site-packages
 xhost +SI:localuser:root
 ```
 
@@ -177,8 +192,7 @@ docker run --rm -it --name pose_orientation_gui \
   -e LIBGL_ALWAYS_SOFTWARE=1 \
   -v /tmp/.X11-unix:/tmp/.X11-unix:rw \
   -v /home/pde3802/Projects/Pose_Orientation:/ws \
-  -v /home/pde3802/ros2_ws/.vision_venv/lib/python3.12/site-packages:/opt/pose-pydeps:ro \
-  -e PYTHONPATH=/opt/pose-pydeps \
+  -e PYTHONPATH=/ws/.vision_venv/lib/python3.12/site-packages \
   -w /ws \
   pde3802/ros:jazzy-vision bash
 ```
@@ -240,7 +254,7 @@ through **File > Save Config As** if you want to keep a different layout.
 | --- | --- |
 | RViz says `could not connect to display` or the Qt `xcb` plugin failed | Run `echo "$DISPLAY"` and `xhost +SI:localuser:root` on the Pi's graphical host session, not in the container. Check the X11 socket mount and `DISPLAY`. An SSH session requires its own X11 forwarding setup. Run the `xhost -...` command after use. |
 | RViz opens but the saved layout is missing | Check that `src/vision_pose/rviz/pose_demo.rviz` exists on the host and `/ws/src/vision_pose/rviz/pose_demo.rviz` exists in the container. The launch falls back to default RViz settings when the file is absent. |
-| `No module named ultralytics`, `ncnn`, or `torch` | Check the read-only site-packages mount and `PYTHONPATH` in the container. The packages must be compatible with the container's Python 3.12 and architecture. The Dockerfile alone does not provide inference dependencies. |
+| `No module named ultralytics`, `ncnn`, or `torch` | Check that the copied site-packages directory exists under `/ws` and check `PYTHONPATH` in the container. The packages must be compatible with the container's Python 3.12 and architecture. The Dockerfile alone does not provide inference dependencies. |
 | Missing `cv2.aruco.ArucoDetector` | Check the OpenCV imported **inside** the container and use a compatible OpenCV build with ArUco support. Python packages on the host are not automatically available in Docker. |
 | Model fails to load, has no keypoints, or metadata errors occur | Verify the configured `/ws/models/...` directory exists in the container and contains a pose NCNN export and its metadata. Confirm the task, class names, six-keypoint shape and 416 input size. A bounding-box-only export is not a pose model. |
 | Camera fails to open or no image appears | Check the device on the host, Docker's `--device` mapping, and the YAML device number. Stop other applications or nodes using the camera. In RViz, select `/object_pose/image`; the node publishes the image when there is a subscriber. |
