@@ -1,3 +1,6 @@
+
+
+
 """PDE3802 Assessment 2 starter node.
 
 One node does everything, because only one program can open the camera:
@@ -139,9 +142,21 @@ class ObjectPoseNode(Node):
             name = r.names[int(cls[i])]
             if name in self.kp_objects and (name not in best or conf[i] > conf[best[name]]):
                 best[name] = i
-
+        xyxy = r.boxes.xyxy.cpu().numpy()       # (n, 4)
         for name, i in best.items():
             obj = self.kp_objects[name]
+            x1, y1, x2, y2 = map(int, xyxy[i])
+            cv2.rectangle(frame, (x1, y1), (x2, y2), (0, 255, 0), 2)
+            cv2.putText(
+                frame,
+                f"{name} {conf[i]:.2f}",
+                (x1, max(y1 - 8, 15)),
+                cv2.FONT_HERSHEY_SIMPLEX,
+                0.55,
+                (0, 255, 0),
+                2,
+            )
+            
             for (u, v) in xy[i]:
                 cv2.circle(frame, (int(u), int(v)), 4, (0, 255, 255), -1)
             res = pu.solve_keypoint_pose(obj['points'], xy[i], None if kc is None else kc[i],
@@ -178,7 +193,8 @@ class ObjectPoseNode(Node):
                 t, q = sm.update(t, q)
             transforms.append(self.make_transform(name, t, q, stamp))
             cv2.drawFrameAxes(frame, self.K, self.dist, rvec, tvec, 0.03)
-            cv2.putText(frame, f'{name} z={t[2]:.2f}m', (10, 25 + 22 * len(transforms)),
+            cv2.putText(frame, f'{name} x={t[0]:.2f} y={t[1]:.2f} z={t[2]:.2f}m',
+                        (10, 25 + 22 * len(transforms)),
                         cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 0), 2)
             self.get_logger().info(
                 f'{name}: t=({t[0]:+.3f}, {t[1]:+.3f}, {t[2]:+.3f}) m  reproj={err:.1f}px',

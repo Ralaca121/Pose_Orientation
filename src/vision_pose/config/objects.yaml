@@ -8,13 +8,13 @@ camera:
   device: 0                          # /dev/video0
   width: 640
   height: 480                        # must match the calibration resolution
-  fps: 15
-  calib_file: /root/ros2_ws/src/vision_pose/config/calib.npz
+  fps: 20
+  calib_file: calib.npz
 
 aruco:
   enabled: true
   dictionary: DICT_5X5_100
-  marker_length_m: 0.058             # measure the BLACK square of YOUR printed marker
+  marker_length_m: 0.063             # measure the BLACK square of YOUR printed marker
   markers:                           # marker id : TF frame name (must be unique)
     0: obj_bin_a
     1: obj_bin_b
@@ -24,15 +24,13 @@ aruco:
     5: obj_computer_c
 
 keypoint_model:
-  enabled: false                     # set true once you have a trained model (Lab 1)
-  path: /root/ros2_ws/src/vision_pose/models/best_ncnn_model
-  imgsz: 416                         # same as used for export
-  conf: 0.5                          # object confidence threshold
-  kpt_conf: 0.5                      # keypoint confidence threshold
-  max_reproj_px: 8.0                 # reject poses with a larger re-projection error
+  enabled: true
+  path: /ws/models/best_ncnn_model/
+  imgsz: 640
+  conf: 0.35
+  kpt_conf: 0.25
+  max_reproj_px: 25.0
   objects:
-    # class name exactly as in Roboflow : TF frame + 3D keypoints in the SAME
-    # order as your Roboflow skeleton (object frame, metres).
     mug:
       frame: mug
       points:
@@ -42,3 +40,22 @@ keypoint_model:
         - [0.000, 0.000, 0.095]
         - [0.040, 0.040, 0.095]
         - [0.110, 0.000, 0.050]
+    water_bottle:
+      frame: water_bottle
+      points:
+        - [0.000, 0.000, 0.000]
+        - [0.000, 0.000, 0.075]
+        - [0.019, 0.002, 0.093]
+        - [-0.037, 0.040, 0.0159]
+        - [0.000, 0.009, 0.216]
+        - [-0.033, 0.040, 0.116]
+    phone:
+      frame: phone
+      points:
+        - [0.000, 0.000, 0.000]
+        - [0.026, 0.065, 0.018]
+        - [0.063, 0.075, 0.018]
+        - [0.035, 0.135, 0.019]
+        - [0.080, 0.165, 0.018]
+        - [0.040, 0.018, 0.018]
+    
