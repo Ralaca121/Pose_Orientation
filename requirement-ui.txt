@@ -1,0 +1,4 @@
+streamlit>=1.40
+streamlit-lottie
+numpy
+opencv-python
