@@ -8,7 +8,7 @@ camera:
   device: 0                          # /dev/video0
   width: 640
   height: 480                        # must match the calibration resolution
-  fps: 20
+  fps: 25
   calib_file: calib.npz
 
 aruco:
@@ -16,17 +16,17 @@ aruco:
   dictionary: DICT_5X5_100
   marker_length_m: 0.063             # measure the BLACK square of YOUR printed marker
   markers:                           # marker id : TF frame name (must be unique)
-    0: obj_bin_a
-    1: obj_bin_b
-    2: obj_bin_c
-    3: obj_computer_a
-    4: obj_computer_b
-    5: obj_computer_c
+    0: bin_top
+    1: bin_front
+    2: bin_left_side
+    3: computer_bottom_center
+    4: computer_top_right
+    5: computer_lower_left
 
 keypoint_model:
   enabled: true
   path: /ws/models/best_ncnn_model/
-  imgsz: 640
+  imgsz: 416
   conf: 0.35
   kpt_conf: 0.25
   max_reproj_px: 25.0

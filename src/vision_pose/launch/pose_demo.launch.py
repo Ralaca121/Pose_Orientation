@@ -11,7 +11,7 @@ from launch.conditions import IfCondition
 from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
 
-SRC = '/root/ros2_ws/src/vision_pose'
+SRC = '/ws/src/vision_pose'
 
 
 def generate_launch_description():
