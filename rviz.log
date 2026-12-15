@@ -1,0 +1,435 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-14-18-25-50-097973-pde3802-pi13-1360
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [1363]
+[INFO] [object_pose_node-2]: process started with pid [1364]
+[INFO] [rviz2-3]: process started with pid [1365]
+[rviz2-3] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+[static_transform_publisher-1] [INFO] [1797272751.005815900] [static_transform_publisher_WIABUgo0fahIjaGg]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('-0.500000', '0.500002', '-0.500000', '0.499998')
+[static_transform_publisher-1] from 'camera_link' to 'camera_optical_frame'
+[rviz2-3] [INFO] [1797272753.898688828] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-3] [INFO] [1797272753.900798347] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[object_pose_node-2] [INFO] [1797272754.837248819] [object_pose_node]: Loaded config /ws/src/vision_pose/config/objects.yaml
+[object_pose_node-2] [INFO] [1797272755.432810974] [object_pose_node]: Camera open at 640x480
+[rviz2-3] [INFO] [1797272756.215425022] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-3] [INFO] [1797272763.113536635] [rviz2]: Stereo is NOT SUPPORTED
+[object_pose_node-2] Creating new Ultralytics Settings v0.0.8 file ✅ 
+[object_pose_node-2] View Ultralytics Settings with 'yolo settings' or at '/root/.config/Ultralytics/settings.json'
+[object_pose_node-2] Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings
+[object_pose_node-2] [INFO] [1797272767.514072625] [object_pose_node]: Keypoint model loaded: /ws/models/best_ncnn_model/
+[object_pose_node-2] Loading /ws/models/best_ncnn_model/ for NCNN inference...
+[object_pose_node-2] [INFO] [1797272803.294872900] [object_pose_node]: phone: t=(-0.073, +0.022, +0.891) m  reproj=8.4px
+[object_pose_node-2] [INFO] [1797272805.532038470] [object_pose_node]: phone: t=(-0.074, -0.008, +0.863) m  reproj=14.4px
+[object_pose_node-2] [INFO] [1797272806.800462294] [object_pose_node]: phone: t=(-0.062, -0.019, +0.812) m  reproj=14.9px
+[object_pose_node-2] [INFO] [1797272811.444719781] [object_pose_node]: phone: t=(-0.048, -0.042, +0.806) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797272817.524344066] [object_pose_node]: water_bottle: t=(-0.117, +0.105, +0.627) m  reproj=5.3px
+[object_pose_node-2] [INFO] [1797272818.935150785] [object_pose_node]: water_bottle: t=(-0.045, +0.088, +0.539) m  reproj=18.0px
+[object_pose_node-2] [INFO] [1797272820.455399424] [object_pose_node]: water_bottle: t=(-0.027, +0.073, +0.477) m  reproj=13.6px
+[object_pose_node-2] [INFO] [1797272821.730796275] [object_pose_node]: water_bottle: t=(-0.017, +0.066, +0.459) m  reproj=12.1px
+[object_pose_node-2] [INFO] [1797272823.229494969] [object_pose_node]: water_bottle: t=(-0.011, +0.055, +0.461) m  reproj=24.7px
+[object_pose_node-2] [INFO] [1797272826.322828706] [object_pose_node]: water_bottle: t=(-0.005, +0.027, +0.383) m  reproj=24.1px
+[object_pose_node-2] [INFO] [1797272829.353702580] [object_pose_node]: phone: t=(+0.204, +0.169, +1.540) m  reproj=18.8px
+[object_pose_node-2] [INFO] [1797272830.798993882] [object_pose_node]: phone: t=(+0.174, +0.162, +1.341) m  reproj=20.9px
+[object_pose_node-2] [INFO] [1797272832.279284358] [object_pose_node]: phone: t=(+0.187, +0.159, +1.359) m  reproj=14.5px
+[object_pose_node-2] [INFO] [1797272835.420235297] [object_pose_node]: water_bottle: t=(+0.000, -0.007, +0.439) m  reproj=21.2px
+[object_pose_node-2] [INFO] [1797272837.128877399] [object_pose_node]: water_bottle: t=(+0.001, -0.002, +0.384) m  reproj=23.9px
+[object_pose_node-2] [INFO] [1797272838.543787306] [object_pose_node]: phone: t=(+0.224, +0.110, +1.500) m  reproj=18.4px
+[object_pose_node-2] [INFO] [1797272841.501456075] [object_pose_node]: mug: t=(-0.889, +0.352, +2.945) m  reproj=15.1px
+[INFO] [rviz2-3]: process has finished cleanly [pid 1365]
+[object_pose_node-2] [INFO] [1797272930.523263502] [object_pose_node]: mug: t=(-0.472, +0.289, +3.198) m  reproj=16.0px
+[object_pose_node-2] [INFO] [1797272966.895633639] [object_pose_node]: mug: t=(-0.319, +0.263, +3.229) m  reproj=22.9px
+[object_pose_node-2] [INFO] [1797272971.911436214] [object_pose_node]: mug: t=(-0.332, +0.281, +3.880) m  reproj=23.2px
+[object_pose_node-2] [INFO] [1797272975.145657718] [object_pose_node]: mug: t=(-0.291, +0.273, +3.848) m  reproj=22.4px
+[object_pose_node-2] [INFO] [1797272980.403406083] [object_pose_node]: mug: t=(-0.231, +0.264, +3.392) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797273045.494841867] [object_pose_node]: mug: t=(-0.214, +0.243, +2.996) m  reproj=19.5px
+[object_pose_node-2] [INFO] [1797273076.439461466] [object_pose_node]: mug: t=(-0.270, +0.248, +3.230) m  reproj=23.0px
+[object_pose_node-2] [INFO] [1797273077.641570024] [object_pose_node]: mug: t=(-0.296, +0.254, +3.397) m  reproj=23.2px
+[object_pose_node-2] [INFO] [1797273078.701785693] [object_pose_node]: mug: t=(-0.324, +0.274, +3.743) m  reproj=21.9px
+[object_pose_node-2] [INFO] [1797273081.143243130] [object_pose_node]: mug: t=(-0.324, +0.267, +3.647) m  reproj=20.4px
+[object_pose_node-2] [INFO] [1797273085.782400103] [object_pose_node]: mug: t=(-0.320, +0.256, +3.473) m  reproj=21.4px
+[object_pose_node-2] [INFO] [1797273087.189928240] [object_pose_node]: mug: t=(-0.311, +0.258, +3.449) m  reproj=22.5px
+[object_pose_node-2] [INFO] [1797273088.794742208] [object_pose_node]: mug: t=(-0.179, +0.152, +2.597) m  reproj=21.5px
+[object_pose_node-2] [INFO] [1797273091.411482679] [object_pose_node]: mug: t=(-0.251, +0.219, +2.985) m  reproj=24.9px
+[object_pose_node-2] [INFO] [1797273092.456657282] [object_pose_node]: mug: t=(-0.281, +0.252, +3.372) m  reproj=23.2px
+[object_pose_node-2] [INFO] [1797273093.887833599] [object_pose_node]: mug: t=(-0.238, +0.232, +2.979) m  reproj=24.6px
+[object_pose_node-2] [INFO] [1797273096.367948697] [object_pose_node]: mug: t=(-0.221, +0.222, +2.989) m  reproj=24.8px
+[object_pose_node-2] [INFO] [1797273097.804883201] [object_pose_node]: mug: t=(-0.216, +0.220, +2.974) m  reproj=24.7px
+[object_pose_node-2] [INFO] [1797273101.985666651] [object_pose_node]: mug: t=(-0.255, +0.247, +3.215) m  reproj=22.2px
+[object_pose_node-2] [INFO] [1797273106.202600584] [object_pose_node]: mug: t=(-0.254, +0.250, +3.260) m  reproj=24.9px
+[object_pose_node-2] [INFO] [1797273112.274372486] [object_pose_node]: mug: t=(-0.272, +0.259, +3.504) m  reproj=22.3px
+[object_pose_node-2] [INFO] [1797273113.289483008] [object_pose_node]: mug: t=(-0.304, +0.260, +3.687) m  reproj=21.2px
+[object_pose_node-2] [INFO] [1797273115.065273210] [object_pose_node]: mug: t=(-0.301, +0.254, +3.460) m  reproj=20.5px
+[object_pose_node-2] [INFO] [1797273116.312383326] [object_pose_node]: mug: t=(-0.307, +0.258, +3.574) m  reproj=22.1px
+[object_pose_node-2] [INFO] [1797273122.897236741] [object_pose_node]: mug: t=(-0.278, +0.269, +3.491) m  reproj=13.7px
+[object_pose_node-2] [INFO] [1797273126.577528221] [object_pose_node]: mug: t=(-0.099, +0.132, +2.014) m  reproj=14.3px
+[object_pose_node-2] [INFO] [1797273127.979947492] [object_pose_node]: mug: t=(-0.368, +0.270, +3.916) m  reproj=18.3px
+[object_pose_node-2] [INFO] [1797273130.239713563] [object_pose_node]: mug: t=(-0.302, +0.287, +3.846) m  reproj=20.3px
+[object_pose_node-2] [INFO] [1797273164.095909132] [object_pose_node]: mug: t=(-0.222, +0.241, +3.197) m  reproj=24.2px
+[object_pose_node-2] [INFO] [1797273166.173213133] [object_pose_node]: mug: t=(-0.206, +0.209, +2.844) m  reproj=22.6px
+[object_pose_node-2] [INFO] [1797273167.764930397] [object_pose_node]: mug: t=(-0.200, +0.208, +2.700) m  reproj=25.0px
+[object_pose_node-2] [INFO] [1797273172.264055017] [object_pose_node]: mug: t=(-0.244, +0.240, +3.454) m  reproj=20.8px
+[object_pose_node-2] [INFO] [1797273178.549628001] [object_pose_node]: mug: t=(-0.247, +0.266, +3.921) m  reproj=20.8px
+[object_pose_node-2] [INFO] [1797273270.458966737] [object_pose_node]: phone: t=(+0.233, -0.065, +1.161) m  reproj=22.4px
+[object_pose_node-2] [INFO] [1797273272.441584897] [object_pose_node]: phone: t=(+0.248, -0.141, +1.053) m  reproj=24.1px
+[object_pose_node-2] [INFO] [1797273316.959706106] [object_pose_node]: phone: t=(+0.276, -0.209, +1.172) m  reproj=18.0px
+[object_pose_node-2] [INFO] [1797273327.833702687] [object_pose_node]: mug: t=(-0.221, +0.245, +3.529) m  reproj=24.7px
+[object_pose_node-2] [INFO] [1797273337.197772467] [object_pose_node]: mug: t=(-0.240, +0.254, +3.400) m  reproj=23.6px
+[object_pose_node-2] [INFO] [1797273341.730894462] [object_pose_node]: mug: t=(+0.150, -0.005, +2.515) m  reproj=11.7px
+[object_pose_node-2] [INFO] [1797273347.431194919] [object_pose_node]: mug: t=(+0.308, -0.092, +2.487) m  reproj=23.2px
+[object_pose_node-2] [INFO] [1797273348.545649707] [object_pose_node]: mug: t=(+0.487, -0.161, +2.781) m  reproj=21.7px
+[object_pose_node-2] [INFO] [1797273356.941150146] [object_pose_node]: mug: t=(+0.112, +0.032, +3.139) m  reproj=24.6px
+[object_pose_node-2] [INFO] [1797273361.344504871] [object_pose_node]: mug: t=(-0.105, +0.165, +3.381) m  reproj=23.1px
+[object_pose_node-2] [INFO] [1797273374.483624705] [object_pose_node]: mug: t=(-0.278, +0.238, +3.730) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797273376.144190464] [object_pose_node]: mug: t=(-0.305, +0.236, +3.751) m  reproj=16.8px
+[object_pose_node-2] [INFO] [1797273392.946123201] [object_pose_node]: mug: t=(-0.305, +0.266, +3.904) m  reproj=20.2px
+[object_pose_node-2] [INFO] [1797273394.134814844] [object_pose_node]: mug: t=(-0.298, +0.273, +3.842) m  reproj=20.7px
+[object_pose_node-2] [INFO] [1797273419.302772598] [object_pose_node]: mug: t=(-0.226, +0.242, +3.624) m  reproj=22.9px
+[object_pose_node-2] [INFO] [1797273426.963985671] [object_pose_node]: mug: t=(-0.255, +0.234, +3.618) m  reproj=18.6px
+[object_pose_node-2] [INFO] [1797273431.974615541] [object_pose_node]: mug: t=(-0.136, +0.147, +2.644) m  reproj=19.9px
+[object_pose_node-2] [INFO] [1797273433.606482492] [object_pose_node]: mug: t=(-0.203, +0.181, +2.999) m  reproj=20.3px
+[object_pose_node-2] [INFO] [1797273445.741885688] [object_pose_node]: mug: t=(-0.120, +0.126, +2.461) m  reproj=22.3px
+[object_pose_node-2] [INFO] [1797273453.339224373] [object_pose_node]: mug: t=(-0.230, +0.214, +3.186) m  reproj=20.3px
+[object_pose_node-2] [INFO] [1797273455.757700570] [object_pose_node]: mug: t=(-0.262, +0.245, +3.448) m  reproj=22.5px
+[object_pose_node-2] [INFO] [1797273470.623740442] [object_pose_node]: phone: t=(+0.115, -0.276, +1.412) m  reproj=5.5px
+[object_pose_node-2] [INFO] [1797273472.086821289] [object_pose_node]: phone: t=(+0.095, -0.262, +1.387) m  reproj=12.5px
+[object_pose_node-2] [INFO] [1797273473.578927272] [object_pose_node]: phone: t=(+0.093, -0.170, +1.239) m  reproj=10.1px
+[object_pose_node-2] [INFO] [1797273481.779737501] [object_pose_node]: water_bottle: t=(+0.001, +0.025, +0.444) m  reproj=17.9px
+[object_pose_node-2] [INFO] [1797273488.253552029] [object_pose_node]: water_bottle: t=(+0.085, +0.057, +0.468) m  reproj=9.1px
+[object_pose_node-2] [INFO] [1797273493.200562949] [object_pose_node]: water_bottle: t=(+0.114, +0.037, +0.461) m  reproj=5.9px
+[object_pose_node-2] [INFO] [1797273495.872630740] [object_pose_node]: mug: t=(-0.042, +0.144, +1.869) m  reproj=21.5px
+[object_pose_node-2] [INFO] [1797273498.652146630] [object_pose_node]: mug: t=(+0.173, +0.107, +1.646) m  reproj=23.2px
+[object_pose_node-2] [INFO] [1797273501.064247705] [object_pose_node]: mug: t=(+0.261, +0.070, +1.614) m  reproj=21.2px
+[object_pose_node-2] [INFO] [1797273512.714612599] [object_pose_node]: phone: t=(-0.163, -0.098, +1.248) m  reproj=6.3px
+[object_pose_node-2] [INFO] [1797273569.877608153] [object_pose_node]: phone: t=(-0.079, -0.135, +0.878) m  reproj=20.9px
+[object_pose_node-2] [INFO] [1797273580.477744177] [object_pose_node]: phone: t=(-0.081, -0.137, +0.826) m  reproj=19.4px
+[object_pose_node-2] [INFO] [1797273806.206336224] [object_pose_node]: phone: t=(-0.027, -0.144, +0.684) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797273849.889500146] [object_pose_node]: phone: t=(-0.062, -0.133, +0.870) m  reproj=13.5px
+[object_pose_node-2] [INFO] [1797273871.387191052] [object_pose_node]: phone: t=(+0.187, -0.480, +1.839) m  reproj=13.9px
+[object_pose_node-2] [INFO] [1797273875.659270979] [object_pose_node]: phone: t=(+0.289, -0.659, +2.344) m  reproj=9.5px
+[object_pose_node-2] [INFO] [1797273879.560762588] [object_pose_node]: phone: t=(+0.333, -0.701, +2.442) m  reproj=10.7px
+[object_pose_node-2] [INFO] [1797273928.720815177] [object_pose_node]: phone: t=(+0.012, -0.264, +2.145) m  reproj=10.1px
+[object_pose_node-2] [INFO] [1797273984.568446940] [object_pose_node]: phone: t=(-0.181, -0.007, +2.362) m  reproj=6.5px
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-14-19-08-35-104522-pde3802-pi13-853
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [856]
+[INFO] [object_pose_node-2]: process started with pid [857]
+[INFO] [rviz2-3]: process started with pid [858]
+[rviz2-3] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+[static_transform_publisher-1] [INFO] [1797275316.388141448] [static_transform_publisher_IJrJHx6udmC5FIRp]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('-0.500000', '0.500002', '-0.500000', '0.499998')
+[static_transform_publisher-1] from 'camera_link' to 'camera_optical_frame'
+[rviz2-3] [INFO] [1797275319.737188607] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-3] [INFO] [1797275319.737554563] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[rviz2-3] [INFO] [1797275322.023266697] [rviz2]: Stereo is NOT SUPPORTED
+[object_pose_node-2] [INFO] [1797275328.214232242] [object_pose_node]: Loaded config /ws/src/vision_pose/config/objects.yaml
+[object_pose_node-2] [INFO] [1797275328.819595303] [object_pose_node]: Camera open at 640x480
+[rviz2-3] [INFO] [1797275334.445596851] [rviz2]: Stereo is NOT SUPPORTED
+[object_pose_node-2] Creating new Ultralytics Settings v0.0.8 file ✅ 
+[object_pose_node-2] View Ultralytics Settings with 'yolo settings' or at '/root/.config/Ultralytics/settings.json'
+[object_pose_node-2] Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings
+[object_pose_node-2] [INFO] [1797275343.536044790] [object_pose_node]: Keypoint model loaded: /ws/models/best_ncnn_model/
+[object_pose_node-2] Loading /ws/models/best_ncnn_model/ for NCNN inference...
+[object_pose_node-2] [INFO] [1797275373.558849371] [object_pose_node]: phone: t=(-0.134, -0.007, +0.873) m  reproj=16.1px
+[object_pose_node-2] [INFO] [1797275375.130376725] [object_pose_node]: phone: t=(-0.091, +0.025, +0.795) m  reproj=18.1px
+[object_pose_node-2] [INFO] [1797275376.637465081] [object_pose_node]: phone: t=(-0.089, +0.037, +0.711) m  reproj=22.2px
+[object_pose_node-2] [INFO] [1797275378.862215851] [object_pose_node]: phone: t=(-0.139, +0.047, +0.672) m  reproj=21.7px
+[object_pose_node-2] [INFO] [1797275384.833438155] [object_pose_node]: mug: t=(+0.166, -0.698, +3.277) m  reproj=9.6px
+[object_pose_node-2] [INFO] [1797275391.121475750] [object_pose_node]: phone: t=(+0.117, +0.083, +1.051) m  reproj=18.7px
+[object_pose_node-2] [INFO] [1797275392.588467581] [object_pose_node]: mug: t=(+0.416, -0.011, +2.100) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797275395.833750919] [object_pose_node]: phone: t=(+0.354, +0.099, +1.440) m  reproj=14.1px
+[object_pose_node-2] [INFO] [1797275402.250280350] [object_pose_node]: phone: t=(+0.086, +0.053, +1.064) m  reproj=15.9px
+[object_pose_node-2] [INFO] [1797275403.725854250] [object_pose_node]: phone: t=(-0.019, +0.034, +0.937) m  reproj=15.7px
+[object_pose_node-2] [INFO] [1797275406.609916231] [object_pose_node]: phone: t=(-0.060, +0.019, +0.906) m  reproj=19.1px
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-1] [INFO] [1797275436.272775393] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[rviz2-3] [INFO] [1797275436.273880132] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [static_transform_publisher-1]: process has finished cleanly [pid 856]
+[rviz2-3] malloc(): smallbin double linked list corrupted
+[ERROR] [rviz2-3]: process[rviz2-3] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[ERROR] [object_pose_node-2]: process[object_pose_node-2] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [rviz2-3]: sending signal 'SIGTERM' to process[rviz2-3]
+[INFO] [object_pose_node-2]: sending signal 'SIGTERM' to process[object_pose_node-2]
+[ERROR] [rviz2-3]: process[rviz2-3] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+[ERROR] [object_pose_node-2]: process[object_pose_node-2] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+[INFO] [rviz2-3]: sending signal 'SIGKILL' to process[rviz2-3]
+[INFO] [object_pose_node-2]: sending signal 'SIGKILL' to process[object_pose_node-2]
+[ERROR] [object_pose_node-2]: process has died [pid 857, exit code -9, cmd '/tmp/pose-install/vision_pose/lib/vision_pose/object_pose_node --ros-args --params-file /tmp/launch_params_jc2ycj0d'].
+[ERROR] [rviz2-3]: process has died [pid 858, exit code -9, cmd '/opt/ros/jazzy/lib/rviz2/rviz2 -d /ws/src/vision_pose/rviz/pose_demo.rviz --ros-args'].
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-14-19-35-35-613375-pde3802-pi13-1134
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [1137]
+[INFO] [object_pose_node-2]: process started with pid [1138]
+[INFO] [rviz2-3]: process started with pid [1139]
+[static_transform_publisher-1] [INFO] [1797276936.453614233] [static_transform_publisher_awe8dtzvmG4q34Kw]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('-0.500000', '0.500002', '-0.500000', '0.499998')
+[static_transform_publisher-1] from 'camera_link' to 'camera_optical_frame'
+[rviz2-3] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+[rviz2-3] [INFO] [1797276938.311225083] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-3] [INFO] [1797276938.315780019] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[rviz2-3] [INFO] [1797276938.782691832] [rviz2]: Stereo is NOT SUPPORTED
+[object_pose_node-2] [INFO] [1797276939.507727696] [object_pose_node]: Loaded config /ws/src/vision_pose/config/objects.yaml
+[object_pose_node-2] [INFO] [1797276940.122026359] [object_pose_node]: Camera open at 640x480
+[rviz2-3] [INFO] [1797276940.687576457] [rviz2]: Stereo is NOT SUPPORTED
+[object_pose_node-2] [INFO] [1797276958.418346298] [object_pose_node]: Keypoint model loaded: /ws/models/best_ncnn_model/
+[object_pose_node-2] Loading /ws/models/best_ncnn_model/ for NCNN inference...
+[object_pose_node-2] [INFO] [1797276986.310531364] [object_pose_node]: phone: t=(-0.324, -0.302, +1.324) m  reproj=11.7px
+[object_pose_node-2] [INFO] [1797276995.161410570] [object_pose_node]: phone: t=(-0.176, -0.031, +1.293) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797276996.403457275] [object_pose_node]: water_bottle: t=(-0.265, +0.159, +1.016) m  reproj=22.7px
+[object_pose_node-2] [INFO] [1797277004.042464696] [object_pose_node]: water_bottle: t=(-0.112, +0.093, +0.640) m  reproj=15.4px
+[object_pose_node-2] [INFO] [1797277005.489577248] [object_pose_node]: water_bottle: t=(-0.052, +0.063, +0.482) m  reproj=16.9px
+[object_pose_node-2] [INFO] [1797277007.086147089] [object_pose_node]: water_bottle: t=(-0.030, +0.053, +0.416) m  reproj=22.3px
+[object_pose_node-2] [INFO] [1797277008.648599533] [object_pose_node]: water_bottle: t=(-0.022, +0.048, +0.389) m  reproj=24.0px
+[object_pose_node-2] [INFO] [1797277010.106843202] [object_pose_node]: water_bottle: t=(-0.017, +0.045, +0.381) m  reproj=23.9px
+[object_pose_node-2] [INFO] [1797277013.164685581] [object_pose_node]: water_bottle: t=(-0.005, +0.037, +0.384) m  reproj=18.1px
+[object_pose_node-2] [INFO] [1797277017.816918273] [object_pose_node]: phone: t=(-0.124, +0.038, +1.047) m  reproj=24.4px
+[object_pose_node-2] [INFO] [1797277029.992889170] [object_pose_node]: mug: t=(+0.532, +0.497, +4.824) m  reproj=22.2px
+[object_pose_node-2] [INFO] [1797277031.441607690] [object_pose_node]: water_bottle: t=(-0.029, -0.038, +0.484) m  reproj=20.0px
+[object_pose_node-2] [INFO] [1797277054.819310653] [object_pose_node]: mug: t=(+0.084, +0.270, +2.570) m  reproj=23.3px
+[object_pose_node-2] [INFO] [1797277056.243503117] [object_pose_node]: mug: t=(-0.097, +0.200, +1.692) m  reproj=19.5px
+[object_pose_node-2] [INFO] [1797277067.234214064] [object_pose_node]: phone: t=(-0.246, +0.059, +1.223) m  reproj=23.0px
+[object_pose_node-2] [INFO] [1797277077.932726233] [object_pose_node]: phone: t=(-0.057, -0.077, +1.152) m  reproj=7.3px
+[object_pose_node-2] [INFO] [1797277079.408642580] [object_pose_node]: phone: t=(-0.004, -0.008, +1.276) m  reproj=11.3px
+[rviz2-3] The X11 connection broke: I/O error (code 1)
+[rviz2-3] X connection to :0 broken (explicit kill or server shutdown).
+[rviz2-3] Warning: class_loader.ClassLoader: SEVERE WARNING!!! Attempting to unload library while objects created by this loader exist in the heap! You should delete your objects before attempting to unload the library or destroying the ClassLoader. The library will NOT be unloaded.
+[rviz2-3]          at line 127 in ./src/class_loader.cpp
+[ERROR] [rviz2-3]: process has died [pid 1139, exit code 1, cmd '/opt/ros/jazzy/lib/rviz2/rviz2 -d /ws/src/vision_pose/rviz/pose_demo.rviz --ros-args'].
+[object_pose_node-2] [INFO] [1797277089.867063832] [object_pose_node]: phone: t=(-0.046, -0.316, +2.644) m  reproj=4.4px
+[object_pose_node-2] [INFO] [1797277090.986005022] [object_pose_node]: phone: t=(+0.021, -0.258, +1.547) m  reproj=17.2px
+[object_pose_node-2] [INFO] [1797277093.448236432] [object_pose_node]: phone: t=(+0.038, -0.092, +1.307) m  reproj=13.3px
+[object_pose_node-2] [INFO] [1797277095.462028161] [object_pose_node]: phone: t=(+0.057, -0.014, +1.157) m  reproj=11.0px
+[object_pose_node-2] [INFO] [1797277096.514121015] [object_pose_node]: phone: t=(+0.016, -0.028, +1.215) m  reproj=8.9px
+Package 'vision_pose' not found: "package 'vision_pose' not found, searching: ['/opt/ros/jazzy']"
+Package 'vision_pose' not found: "package 'vision_pose' not found, searching: ['/opt/ros/jazzy']"
+Package 'vision_pose' not found: "package 'vision_pose' not found, searching: ['/opt/ros/jazzy']"
+Package 'vision_pose' not found: "package 'vision_pose' not found, searching: ['/opt/ros/jazzy']"
+Package 'vision_pose' not found: "package 'vision_pose' not found, searching: ['/opt/ros/jazzy']"
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-15-07-28-58-238681-pde3802-pi13-729
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [732]
+[INFO] [object_pose_node-2]: process started with pid [733]
+[INFO] [rviz2-3]: process started with pid [734]
+[static_transform_publisher-1] [INFO] [1797319740.821556433] [static_transform_publisher_GIwjKsIKJEzczNPA]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('-0.500000', '0.500002', '-0.500000', '0.499998')
+[static_transform_publisher-1] from 'camera_link' to 'camera_optical_frame'
+[rviz2-3] Authorization required, but no authorization protocol specified
+[rviz2-3] 
+[rviz2-3] qt.qpa.xcb: could not connect to display :0
+[rviz2-3] qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
+[rviz2-3] This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+[rviz2-3] 
+[rviz2-3] Available platform plugins are: eglfs, linuxfb, minimal, minimalegl, offscreen, vnc, xcb.
+[rviz2-3] 
+[ERROR] [rviz2-3]: process has died [pid 734, exit code -6, cmd '/opt/ros/jazzy/lib/rviz2/rviz2 -d /ws/src/vision_pose/rviz/pose_demo.rviz --ros-args'].
+[object_pose_node-2] [INFO] [1797319746.469961644] [object_pose_node]: Loaded config /ws/src/vision_pose/config/objects.yaml
+[object_pose_node-2] [INFO] [1797319747.094959556] [object_pose_node]: Camera open at 640x480
+[object_pose_node-2] Creating new Ultralytics Settings v0.0.8 file ✅ 
+[object_pose_node-2] View Ultralytics Settings with 'yolo settings' or at '/root/.config/Ultralytics/settings.json'
+[object_pose_node-2] Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings
+[object_pose_node-2] [INFO] [1797319769.082623735] [object_pose_node]: Keypoint model loaded: /ws/models/best_ncnn_model/
+[object_pose_node-2] Loading /ws/models/best_ncnn_model/ for NCNN inference...
+[object_pose_node-2] [INFO] [1797319786.723144275] [object_pose_node]: phone: t=(+0.402, -0.268, +1.408) m  reproj=14.5px
+[object_pose_node-2] [INFO] [1797319798.729715018] [object_pose_node]: water_bottle: t=(+0.150, +0.160, +1.068) m  reproj=11.7px
+[object_pose_node-2] [INFO] [1797319873.133666887] [object_pose_node]: mug: t=(-0.708, -0.040, +2.817) m  reproj=13.1px
+[object_pose_node-2] [INFO] [1797319877.244878351] [object_pose_node]: phone: t=(+0.174, -0.098, +0.962) m  reproj=23.8px
+[object_pose_node-2] [INFO] [1797319880.654393119] [object_pose_node]: phone: t=(+0.009, -0.044, +0.740) m  reproj=23.0px
+[object_pose_node-2] [INFO] [1797319913.842393907] [object_pose_node]: mug: t=(-0.177, +0.045, +3.159) m  reproj=22.2px
+[object_pose_node-2] [INFO] [1797319926.173464422] [object_pose_node]: mug: t=(+0.187, +0.181, +3.712) m  reproj=22.8px
+[object_pose_node-2] [INFO] [1797319927.177735091] [object_pose_node]: mug: t=(+0.206, +0.170, +3.395) m  reproj=21.6px
+[object_pose_node-2] [INFO] [1797319928.400945555] [object_pose_node]: mug: t=(+0.202, +0.153, +3.185) m  reproj=21.8px
+[object_pose_node-2] [INFO] [1797319930.597479366] [object_pose_node]: mug: t=(+0.183, +0.127, +2.884) m  reproj=19.9px
+[object_pose_node-2] [INFO] [1797319932.582778980] [object_pose_node]: mug: t=(+0.189, +0.148, +3.182) m  reproj=24.3px
+[object_pose_node-2] [INFO] [1797319933.813686438] [object_pose_node]: mug: t=(+0.178, +0.129, +2.986) m  reproj=21.2px
+[object_pose_node-2] [INFO] [1797319935.123980979] [object_pose_node]: mug: t=(+0.170, +0.122, +2.988) m  reproj=22.1px
+[object_pose_node-2] [INFO] [1797319938.984474396] [object_pose_node]: mug: t=(+0.154, +0.106, +2.765) m  reproj=19.2px
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-15-07-37-18-507414-pde3802-pi13-727
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [730]
+[INFO] [object_pose_node-2]: process started with pid [731]
+[INFO] [rviz2-3]: process started with pid [732]
+[static_transform_publisher-1] [INFO] [1797320239.558798525] [static_transform_publisher_1QHyGIjv1zc9FhiN]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('-0.500000', '0.500002', '-0.500000', '0.499998')
+[static_transform_publisher-1] from 'camera_link' to 'camera_optical_frame'
+[rviz2-3] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+[object_pose_node-2] [INFO] [1797320244.637878169] [object_pose_node]: Loaded config /ws/src/vision_pose/config/objects.yaml
+[object_pose_node-2] [INFO] [1797320245.246907102] [object_pose_node]: Camera open at 640x480
+[rviz2-3] [INFO] [1797320247.210382237] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-3] [INFO] [1797320247.210987073] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[rviz2-3] [INFO] [1797320250.198908506] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-3] [INFO] [1797320259.086441049] [rviz2]: Stereo is NOT SUPPORTED
+[object_pose_node-2] Creating new Ultralytics Settings v0.0.8 file ✅ 
+[object_pose_node-2] View Ultralytics Settings with 'yolo settings' or at '/root/.config/Ultralytics/settings.json'
+[object_pose_node-2] Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings
+[object_pose_node-2] [INFO] [1797320260.286849052] [object_pose_node]: Keypoint model loaded: /ws/models/best_ncnn_model/
+[object_pose_node-2] Loading /ws/models/best_ncnn_model/ for NCNN inference...
+[object_pose_node-2] [INFO] [1797320296.825018407] [object_pose_node]: mug: t=(-0.114, +0.035, +0.694) m  reproj=20.4px
+[object_pose_node-2] [INFO] [1797320316.176461994] [object_pose_node]: mug: t=(-0.114, +0.035, +0.669) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797320673.160686628] [object_pose_node]: mug: t=(+0.136, +0.064, +2.015) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797320885.981683415] [object_pose_node]: mug: t=(+0.064, +0.084, +1.385) m  reproj=10.9px
+[object_pose_node-2] [INFO] [1797320940.185398751] [object_pose_node]: mug: t=(+0.037, +0.097, +1.179) m  reproj=22.8px
+[object_pose_node-2] [INFO] [1797320954.307162605] [object_pose_node]: mug: t=(+0.017, +0.102, +1.000) m  reproj=9.3px
+[object_pose_node-2] [INFO] [1797320959.636816847] [object_pose_node]: mug: t=(+0.018, +0.106, +1.002) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797320963.924503834] [object_pose_node]: mug: t=(+0.014, +0.111, +0.997) m  reproj=18.0px
+[object_pose_node-2] [INFO] [1797320970.159271414] [object_pose_node]: mug: t=(+0.015, +0.109, +1.010) m  reproj=19.4px
+[object_pose_node-2] [INFO] [1797320976.635187083] [object_pose_node]: mug: t=(-0.034, +0.057, +1.736) m  reproj=23.8px
+[object_pose_node-2] [INFO] [1797320978.869297881] [object_pose_node]: mug: t=(-0.054, +0.027, +2.002) m  reproj=24.6px
+[object_pose_node-2] [INFO] [1797320983.350693997] [object_pose_node]: mug: t=(-0.061, +0.025, +2.269) m  reproj=24.3px
+[object_pose_node-2] [INFO] [1797320990.003013070] [object_pose_node]: mug: t=(-0.057, +0.014, +2.067) m  reproj=24.6px
+[object_pose_node-2] [INFO] [1797320999.371317636] [object_pose_node]: mug: t=(-0.059, +0.011, +2.012) m  reproj=23.7px
+[object_pose_node-2] [INFO] [1797321007.592050504] [object_pose_node]: mug: t=(-0.057, +0.023, +2.172) m  reproj=23.1px
+[object_pose_node-2] [INFO] [1797321010.083143005] [object_pose_node]: mug: t=(-0.056, +0.021, +2.109) m  reproj=22.9px
+[object_pose_node-2] [INFO] [1797321023.393629269] [object_pose_node]: mug: t=(-0.064, +0.041, +2.404) m  reproj=20.8px
+[object_pose_node-2] [INFO] [1797321025.614984528] [object_pose_node]: mug: t=(-0.060, +0.037, +2.259) m  reproj=20.5px
+[object_pose_node-2] [INFO] [1797321032.718385092] [object_pose_node]: mug: t=(-0.059, +0.041, +2.292) m  reproj=22.6px
+[object_pose_node-2] [INFO] [1797321035.576949461] [object_pose_node]: mug: t=(-0.057, +0.034, +2.211) m  reproj=22.1px
+[object_pose_node-2] [INFO] [1797321038.550623146] [object_pose_node]: mug: t=(-0.062, +0.049, +2.362) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797321053.218940999] [object_pose_node]: mug: t=(-0.062, +0.046, +2.346) m  reproj=23.4px
+[object_pose_node-2] [INFO] [1797321059.493403099] [object_pose_node]: mug: t=(-0.058, +0.048, +2.347) m  reproj=24.6px
+[object_pose_node-2] [INFO] [1797321062.056415770] [object_pose_node]: mug: t=(-0.072, +0.034, +1.989) m  reproj=23.1px
+[object_pose_node-2] [INFO] [1797321065.010171533] [object_pose_node]: mug: t=(-0.068, +0.034, +1.881) m  reproj=23.2px
+[object_pose_node-2] [INFO] [1797321067.642910265] [object_pose_node]: mug: t=(-0.049, +0.026, +2.053) m  reproj=11.8px
+[object_pose_node-2] [INFO] [1797321076.830523748] [object_pose_node]: mug: t=(-0.060, +0.028, +1.991) m  reproj=23.4px
+[object_pose_node-2] [INFO] [1797321080.430478818] [object_pose_node]: mug: t=(-0.056, +0.028, +2.050) m  reproj=11.5px
+[object_pose_node-2] [INFO] [1797321083.735514688] [object_pose_node]: mug: t=(-0.064, +0.037, +1.919) m  reproj=24.4px
+[object_pose_node-2] [INFO] [1797321090.283282046] [object_pose_node]: mug: t=(-0.062, +0.033, +1.911) m  reproj=24.3px
+[object_pose_node-2] [INFO] [1797321093.853660600] [object_pose_node]: mug: t=(-0.064, +0.033, +1.879) m  reproj=23.9px
+[object_pose_node-2] [INFO] [1797321097.077979443] [object_pose_node]: mug: t=(-0.074, +0.034, +2.035) m  reproj=22.9px
+[object_pose_node-2] [INFO] [1797321103.404272896] [object_pose_node]: mug: t=(-0.059, +0.031, +2.144) m  reproj=14.2px
+[object_pose_node-2] [INFO] [1797321106.368410960] [object_pose_node]: mug: t=(-0.053, +0.028, +2.263) m  reproj=11.4px
+[object_pose_node-2] [INFO] [1797321115.646594054] [object_pose_node]: mug: t=(-0.069, +0.040, +1.936) m  reproj=21.7px
+[object_pose_node-2] [INFO] [1797321118.744811842] [object_pose_node]: mug: t=(-0.068, +0.030, +1.949) m  reproj=23.9px
+[object_pose_node-2] [INFO] [1797321124.334847991] [object_pose_node]: mug: t=(-0.062, +0.022, +1.909) m  reproj=22.9px
+[object_pose_node-2] [INFO] [1797321127.363007517] [object_pose_node]: mug: t=(-0.075, +0.032, +1.919) m  reproj=22.2px
+[object_pose_node-2] [INFO] [1797321130.089603129] [object_pose_node]: mug: t=(-0.056, +0.036, +2.236) m  reproj=12.0px
+[object_pose_node-2] [INFO] [1797321138.987428333] [object_pose_node]: mug: t=(-0.046, +0.029, +2.203) m  reproj=11.7px
+[object_pose_node-2] [INFO] [1797321142.035942714] [object_pose_node]: mug: t=(-0.046, +0.024, +2.267) m  reproj=10.6px
+[object_pose_node-2] [INFO] [1797321157.997600702] [object_pose_node]: mug: t=(-0.070, +0.032, +1.921) m  reproj=22.5px
+[object_pose_node-2] [INFO] [1797321165.898213500] [object_pose_node]: mug: t=(-0.063, +0.029, +1.901) m  reproj=24.0px
+[object_pose_node-2] [INFO] [1797321173.377763100] [object_pose_node]: mug: t=(-0.069, +0.024, +1.656) m  reproj=24.9px
+[object_pose_node-2] [INFO] [1797321178.317881418] [object_pose_node]: mug: t=(-0.054, +0.028, +1.960) m  reproj=13.3px
+[object_pose_node-2] [INFO] [1797321185.901355621] [object_pose_node]: mug: t=(-0.049, +0.023, +2.084) m  reproj=12.2px
+[object_pose_node-2] [INFO] [1797321190.873014044] [object_pose_node]: mug: t=(-0.053, +0.015, +2.204) m  reproj=11.0px
+[object_pose_node-2] [INFO] [1797321196.243262153] [object_pose_node]: mug: t=(-0.063, +0.018, +1.944) m  reproj=24.6px
+[object_pose_node-2] [INFO] [1797321201.345425286] [object_pose_node]: mug: t=(-0.061, +0.018, +1.927) m  reproj=23.7px
+[object_pose_node-2] [INFO] [1797321209.296479579] [object_pose_node]: mug: t=(-0.071, +0.009, +2.424) m  reproj=9.0px
+[object_pose_node-2] [INFO] [1797321211.968519186] [object_pose_node]: mug: t=(-0.053, +0.009, +2.206) m  reproj=12.5px
+[object_pose_node-2] [INFO] [1797321219.205768430] [object_pose_node]: mug: t=(-0.074, +0.022, +2.128) m  reproj=23.9px
+[object_pose_node-2] [INFO] [1797321226.679226114] [object_pose_node]: mug: t=(-0.053, +0.015, +2.182) m  reproj=11.2px
+[object_pose_node-2] [INFO] [1797321235.137677767] [object_pose_node]: mug: t=(-0.057, +0.021, +1.932) m  reproj=24.8px
+[object_pose_node-2] [INFO] [1797321237.954019069] [object_pose_node]: mug: t=(-0.072, +0.002, +2.381) m  reproj=6.9px
+[object_pose_node-2] [INFO] [1797321243.101077194] [object_pose_node]: mug: t=(-0.077, +0.022, +1.931) m  reproj=24.7px
+[object_pose_node-2] [INFO] [1797321245.599105647] [object_pose_node]: mug: t=(-0.069, +0.024, +1.899) m  reproj=25.0px
+[object_pose_node-2] [INFO] [1797321250.929426772] [object_pose_node]: mug: t=(-0.064, +0.031, +2.059) m  reproj=12.8px
+[object_pose_node-2] [INFO] [1797321258.873322173] [object_pose_node]: mug: t=(-0.074, +0.012, +2.376) m  reproj=7.3px
+[object_pose_node-2] [INFO] [1797321261.662220011] [object_pose_node]: mug: t=(-0.074, +0.018, +2.135) m  reproj=22.4px
+[object_pose_node-2] [INFO] [1797321264.227871163] [object_pose_node]: mug: t=(-0.077, +0.032, +1.876) m  reproj=23.8px
+[object_pose_node-2] [INFO] [1797321272.010070674] [object_pose_node]: mug: t=(-0.065, +0.022, +1.797) m  reproj=24.7px
+[object_pose_node-2] [INFO] [1797321274.565719861] [object_pose_node]: mug: t=(-0.060, +0.028, +2.105) m  reproj=12.7px
+[object_pose_node-2] [INFO] [1797321277.191267904] [object_pose_node]: mug: t=(-0.072, +0.034, +2.079) m  reproj=24.9px
+[object_pose_node-2] [INFO] [1797321284.574859168] [object_pose_node]: mug: t=(-0.056, +0.019, +2.111) m  reproj=11.4px
+[object_pose_node-2] [INFO] [1797321296.795275739] [object_pose_node]: mug: t=(-0.062, +0.024, +2.038) m  reproj=24.0px
+[object_pose_node-2] [INFO] [1797321304.129844343] [object_pose_node]: mug: t=(-0.060, +0.022, +1.957) m  reproj=24.5px
+[object_pose_node-2] [INFO] [1797321306.449553719] [object_pose_node]: mug: t=(-0.054, +0.023, +1.898) m  reproj=24.3px
+[object_pose_node-2] [INFO] [1797321309.132101960] [object_pose_node]: mug: t=(-0.069, +0.025, +1.895) m  reproj=24.5px
+[object_pose_node-2] [INFO] [1797321311.692401874] [object_pose_node]: mug: t=(-0.056, +0.033, +2.041) m  reproj=14.3px
+[object_pose_node-2] [INFO] [1797321316.598383431] [object_pose_node]: mug: t=(-0.073, -0.004, +2.461) m  reproj=6.7px
+[object_pose_node-2] [INFO] [1797321318.995195112] [object_pose_node]: mug: t=(-0.074, +0.003, +1.862) m  reproj=24.9px
+[object_pose_node-2] [INFO] [1797321321.381787511] [object_pose_node]: mug: t=(-0.079, +0.018, +1.670) m  reproj=24.5px
+[object_pose_node-2] [INFO] [1797321331.485426571] [object_pose_node]: mug: t=(-0.065, +0.009, +2.266) m  reproj=9.0px
+[object_pose_node-2] [INFO] [1797321334.125691632] [object_pose_node]: mug: t=(-0.050, +0.018, +2.212) m  reproj=12.4px
+[object_pose_node-2] [INFO] [1797321336.615145553] [object_pose_node]: mug: t=(-0.066, +0.026, +2.140) m  reproj=23.9px
+[object_pose_node-2] [INFO] [1797321339.375697792] [object_pose_node]: mug: t=(-0.071, +0.030, +1.947) m  reproj=6.3px
+[object_pose_node-2] [INFO] [1797321344.341606962] [object_pose_node]: mug: t=(-0.062, +0.012, +2.425) m  reproj=8.6px
+[object_pose_node-2] [INFO] [1797321346.970599197] [object_pose_node]: mug: t=(-0.078, +0.024, +2.003) m  reproj=23.3px
+[object_pose_node-2] [INFO] [1797321351.807239336] [object_pose_node]: mug: t=(-0.073, +0.029, +1.904) m  reproj=24.8px
+[object_pose_node-2] [INFO] [1797321354.203731801] [object_pose_node]: mug: t=(-0.055, +0.014, +2.005) m  reproj=12.2px
+[object_pose_node-2] [INFO] [1797321356.930855324] [object_pose_node]: mug: t=(-0.068, +0.024, +1.773) m  reproj=24.4px
+[object_pose_node-2] [INFO] [1797321361.781117438] [object_pose_node]: mug: t=(-0.052, +0.029, +1.934) m  reproj=14.7px
+[object_pose_node-2] [INFO] [1797321364.319305962] [object_pose_node]: mug: t=(-0.046, +0.015, +2.071) m  reproj=11.8px
+[object_pose_node-2] [INFO] [1797321366.807066341] [object_pose_node]: mug: t=(-0.062, +0.022, +1.795) m  reproj=24.9px
+[object_pose_node-2] [INFO] [1797321369.408742918] [object_pose_node]: mug: t=(-0.076, +0.028, +1.674) m  reproj=22.9px
+[object_pose_node-2] [INFO] [1797321381.948286415] [object_pose_node]: mug: t=(-0.066, +0.031, +1.815) m  reproj=13.4px
+[object_pose_node-2] [INFO] [1797321389.237184535] [object_pose_node]: mug: t=(-0.073, +0.028, +1.671) m  reproj=24.6px
+[object_pose_node-2] [INFO] [1797321391.560587125] [object_pose_node]: mug: t=(-0.072, +0.028, +1.768) m  reproj=24.9px
+[object_pose_node-2] [INFO] [1797321394.215968921] [object_pose_node]: mug: t=(-0.075, +0.028, +1.776) m  reproj=23.8px
+[object_pose_node-2] [INFO] [1797321399.457064387] [object_pose_node]: mug: t=(-0.059, +0.008, +1.955) m  reproj=11.1px
+[object_pose_node-2] [INFO] [1797321401.812180865] [object_pose_node]: mug: t=(-0.063, +0.014, +1.880) m  reproj=24.9px
+[object_pose_node-2] [INFO] [1797321416.338990229] [object_pose_node]: mug: t=(-0.076, +0.024, +1.782) m  reproj=20.4px
+[object_pose_node-2] [INFO] [1797321418.991777643] [object_pose_node]: mug: t=(-0.054, +0.012, +1.888) m  reproj=12.8px
+[object_pose_node-2] [INFO] [1797321421.198790602] [object_pose_node]: mug: t=(-0.072, +0.030, +1.933) m  reproj=24.4px
+[object_pose_node-2] [INFO] [1797321423.643503655] [object_pose_node]: mug: t=(-0.068, +0.026, +1.901) m  reproj=23.7px
+[object_pose_node-2] [INFO] [1797321426.213812620] [object_pose_node]: mug: t=(-0.060, +0.004, +2.386) m  reproj=6.9px
+[object_pose_node-2] [INFO] [1797321428.909207856] [object_pose_node]: mug: t=(-0.054, +0.007, +2.347) m  reproj=10.4px
+[object_pose_node-2] [INFO] [1797321433.889441098] [object_pose_node]: mug: t=(-0.061, +0.020, +1.958) m  reproj=16.0px
+[object_pose_node-2] [INFO] [1797321436.271201679] [object_pose_node]: mug: t=(-0.071, +0.018, +1.957) m  reproj=23.1px
+[object_pose_node-2] [INFO] [1797321441.347258460] [object_pose_node]: mug: t=(-0.084, +0.022, +1.836) m  reproj=20.5px
+[object_pose_node-2] [INFO] [1797321443.726897654] [object_pose_node]: mug: t=(-0.111, +0.039, +2.346) m  reproj=8.6px
+[object_pose_node-2] [INFO] [1797321448.662624963] [object_pose_node]: mug: t=(-0.137, +0.045, +2.981) m  reproj=9.4px
+[object_pose_node-2] [INFO] [1797321458.493683282] [object_pose_node]: mug: t=(-0.122, +0.044, +2.651) m  reproj=16.0px
+[object_pose_node-2] [INFO] [1797321465.951553483] [object_pose_node]: mug: t=(-0.126, +0.052, +2.710) m  reproj=12.9px
+[object_pose_node-2] [INFO] [1797321470.928974992] [object_pose_node]: mug: t=(-0.137, +0.046, +2.708) m  reproj=13.4px
+[object_pose_node-2] [INFO] [1797321485.911330445] [object_pose_node]: mug: t=(-0.103, +0.038, +2.231) m  reproj=20.6px
+[object_pose_node-2] [INFO] [1797321493.461800940] [object_pose_node]: mug: t=(-0.121, +0.048, +2.518) m  reproj=13.5px
+[object_pose_node-2] [INFO] [1797321497.914035425] [object_pose_node]: mug: t=(-0.107, +0.031, +2.174) m  reproj=16.0px
+[object_pose_node-2] [INFO] [1797321502.811274463] [object_pose_node]: mug: t=(-0.086, +0.008, +2.502) m  reproj=14.6px
+[object_pose_node-2] [INFO] [1797321510.236604401] [object_pose_node]: mug: t=(-0.104, +0.021, +2.287) m  reproj=13.1px
+[object_pose_node-2] [INFO] [1797321514.967502141] [object_pose_node]: mug: t=(-0.082, +0.028, +1.862) m  reproj=15.8px
+[object_pose_node-2] [INFO] [1797321517.649192842] [object_pose_node]: mug: t=(-0.092, +0.012, +1.988) m  reproj=11.0px
+[object_pose_node-2] [INFO] [1797321525.234161824] [object_pose_node]: mug: t=(-0.114, +0.023, +2.504) m  reproj=8.7px
+[object_pose_node-2] [INFO] [1797321551.837179235] [object_pose_node]: mug: t=(-0.096, +0.018, +1.825) m  reproj=20.3px
+[object_pose_node-2] [INFO] [1797321556.760411154] [object_pose_node]: mug: t=(-0.099, +0.022, +1.881) m  reproj=6.5px
+[object_pose_node-2] [INFO] [1797321564.381972225] [object_pose_node]: mug: t=(-0.126, +0.029, +2.341) m  reproj=10.4px
+[object_pose_node-2] [INFO] [1797321566.767515615] [object_pose_node]: mug: t=(-0.142, +0.045, +2.709) m  reproj=11.0px
+[object_pose_node-2] [INFO] [1797321576.273613322] [object_pose_node]: mug: t=(-0.113, +0.027, +1.962) m  reproj=18.2px
+[object_pose_node-2] [INFO] [1797321581.242349268] [object_pose_node]: mug: t=(-0.136, +0.043, +2.627) m  reproj=11.1px
+[object_pose_node-2] [INFO] [1797321583.876319300] [object_pose_node]: mug: t=(-0.140, +0.047, +2.720) m  reproj=11.1px
+[object_pose_node-2] [INFO] [1797321586.317327799] [object_pose_node]: mug: t=(-0.145, +0.055, +3.013) m  reproj=10.5px
+[object_pose_node-2] [INFO] [1797321591.512242575] [object_pose_node]: mug: t=(-0.176, +0.062, +3.055) m  reproj=2.3px
+[object_pose_node-2] [INFO] [1797321612.485848560] [object_pose_node]: mug: t=(-0.127, +0.040, +2.489) m  reproj=16.5px
+[object_pose_node-2] [INFO] [1797321640.387834895] [object_pose_node]: mug: t=(-0.115, +0.020, +2.089) m  reproj=4.0px
+[object_pose_node-2] [INFO] [1797321662.316225869] [object_pose_node]: mug: t=(-0.145, +0.020, +2.303) m  reproj=7.9px
+[object_pose_node-2] [INFO] [1797321663.926116900] [object_pose_node]: mug: t=(-0.062, +0.091, +2.160) m  reproj=7.1px
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-15-08-05-22-295377-pde3802-pi13-715
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [718]
+[INFO] [object_pose_node-2]: process started with pid [719]
+[INFO] [rviz2-3]: process started with pid [720]
+[static_transform_publisher-1] [INFO] [1797321923.406928272] [static_transform_publisher_kFGz0UmtuzpvxM9S]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('-0.500000', '0.500002', '-0.500000', '0.499998')
+[static_transform_publisher-1] from 'camera_link' to 'camera_optical_frame'
+[rviz2-3] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+[rviz2-3] [INFO] [1797321926.894561471] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-3] [INFO] [1797321926.896124781] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[object_pose_node-2] [INFO] [1797321928.186637523] [object_pose_node]: Loaded config /ws/src/vision_pose/config/objects.yaml
+[object_pose_node-2] [INFO] [1797321928.823899824] [object_pose_node]: Camera open at 640x480
+[rviz2-3] [INFO] [1797321929.511946957] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-3] [INFO] [1797321938.205446911] [rviz2]: Stereo is NOT SUPPORTED
+[object_pose_node-2] [INFO] [1797321940.606163770] [object_pose_node]: Keypoint model loaded: /ws/models/best_ncnn_model/
+[object_pose_node-2] Loading /ws/models/best_ncnn_model/ for NCNN inference...
+[object_pose_node-2] [INFO] [1797321961.242888830] [object_pose_node]: mug: t=(-0.182, +0.045, +2.136) m  reproj=14.8px
+[object_pose_node-2] [INFO] [1797321962.718588626] [object_pose_node]: mug: t=(-0.222, +0.080, +3.061) m  reproj=16.3px
+[object_pose_node-2] [INFO] [1797321965.106103087] [object_pose_node]: mug: t=(-0.203, +0.060, +2.716) m  reproj=8.2px
+[object_pose_node-2] [INFO] [1797321966.449944831] [object_pose_node]: mug: t=(-0.204, +0.062, +2.784) m  reproj=14.9px
+[object_pose_node-2] [INFO] [1797321968.076507879] [object_pose_node]: mug: t=(-0.180, +0.061, +2.320) m  reproj=10.8px
+[object_pose_node-2] [INFO] [1797321972.756132973] [object_pose_node]: mug: t=(-0.186, +0.056, +2.304) m  reproj=13.8px
+[object_pose_node-2] [INFO] [1797321974.370114283] [object_pose_node]: water_bottle: t=(-0.174, +0.079, +1.889) m  reproj=17.0px
+[object_pose_node-2] [INFO] [1797321977.463289667] [object_pose_node]: mug: t=(-0.165, +0.070, +2.323) m  reproj=19.6px
+[object_pose_node-2] [INFO] [1797321979.017057690] [object_pose_node]: mug: t=(-0.169, +0.073, +2.470) m  reproj=13.5px
+[object_pose_node-2] [INFO] [1797321980.594193000] [object_pose_node]: mug: t=(-0.193, +0.073, +2.989) m  reproj=14.3px
+[object_pose_node-2] [INFO] [1797321984.325833892] [object_pose_node]: mug: t=(-0.193, +0.065, +2.906) m  reproj=16.7px
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[rviz2-3] [INFO] [1797321986.566626490] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-1] [INFO] [1797321986.568934792] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [static_transform_publisher-1]: process has finished cleanly [pid 718]
+[ERROR] [rviz2-3]: process[rviz2-3] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [rviz2-3]: sending signal 'SIGTERM' to process[rviz2-3]
+[ERROR] [object_pose_node-2]: process[object_pose_node-2] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [object_pose_node-2]: sending signal 'SIGTERM' to process[object_pose_node-2]
+[object_pose_node-2] [ERROR] [1797321991.691739298] [rclpy.signals]: rcl_trigger_guard_condition() failed: guard condition implementation is invalid, at ./src/rcl/guard_condition.c:172
+[INFO] [object_pose_node-2]: process has finished cleanly [pid 719]
