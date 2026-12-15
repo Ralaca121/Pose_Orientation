@@ -9,7 +9,7 @@ camera:
   width: 640
   height: 480                        # must match the calibration resolution
   fps: 25
-  calib_file: calib.npz
+  calib_file: /ws/src/vision_pose/config/calib.npz
 
 aruco:
   enabled: true

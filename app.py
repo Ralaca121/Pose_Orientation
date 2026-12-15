@@ -18,7 +18,7 @@ from streamlit_lottie import st_lottie
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "assets"
 CONFIG = ROOT / "src" / "vision_pose" / "config" / "objects.yaml"
-CALIBRATION = ROOT / "calib.npz"
+CALIBRATION = CONFIG.parent / "calib.npz"
 LOG_FILE = ROOT / "rviz.log"
 PREVIEW = "--preview" in sys.argv[1:]
 CALIBRATION_IMAGE_COUNT = 50
@@ -85,7 +85,7 @@ def launch_rviz():
         return
 
     if not CALIBRATION.exists():
-        st.error("Run calibration first; calib.npz is missing.")
+        st.error(f"Run calibration first; {CALIBRATION} is missing.")
         return
 
     command = [
@@ -235,7 +235,7 @@ def calibration_popup():
             descriptor, temporary_name = tempfile.mkstemp(
                 prefix=".calib_",
                 suffix=".npz",
-                dir=ROOT,
+                dir=CALIBRATION.parent,
             )
             os.close(descriptor)
             temporary_calibration = Path(temporary_name)
@@ -311,6 +311,7 @@ def calibration_popup():
                 raise ValueError("The RMS error is invalid.")
 
             # Keep the previous calibration if either command fails.
+            temporary_calibration.chmod(0o644)
             temporary_calibration.replace(CALIBRATION)
 
             message.empty()
@@ -352,11 +353,13 @@ def calibration_popup():
         st.write("Close this popup, check the camera, and try again.")
     else:
         st.success("Calibration complete!")
+        st.caption(f"Saved to {CALIBRATION}")
         st.metric("RMS re-projection error", f'{result["rms"]:.3f} px')
 
-        fx, fy, cx, cy = st.columns(4)
+        fx, fy = st.columns(2)
         fx.metric("fx", f'{result["fx"]:.2f}')
         fy.metric("fy", f'{result["fy"]:.2f}')
+        cx, cy = st.columns(2)
         cx.metric("cx", f'{result["cx"]:.2f}')
         cy.metric("cy", f'{result["cy"]:.2f}')
 
