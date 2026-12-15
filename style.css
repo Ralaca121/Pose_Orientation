@@ -150,3 +150,7 @@ p, label, [data-testid="stCaptionContainer"] {
     background: #101914;
     border: 1px solid #263a2d;
 }
+
+[data-testid="stDialog"] [data-testid="stMetricValue"] {
+    font-size: 1.4rem;
+}

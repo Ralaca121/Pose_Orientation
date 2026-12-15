@@ -8,8 +8,13 @@ camera:
   device: 0                          # /dev/video0
   width: 640
   height: 480                        # must match the calibration resolution
+<<<<<<< HEAD
   fps: 20
   calib_file: calib.npz
+=======
+  fps: 25
+  calib_file: /ws/src/vision_pose/config/calib.npz
+>>>>>>> 9312a71 (Add one-command UI launcher and calibration improvements)
 
 aruco:
   enabled: true
