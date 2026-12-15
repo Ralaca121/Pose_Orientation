@@ -7,6 +7,7 @@ from cv_bridge import CvBridge
 
 class VideoCam(Node):
     def __init__(self):
+        # Open the configured video file and publish frames on the camera topic.
         super().__init__('video_cam')
         self.declare_parameter('video_path', '')
         path = self.get_parameter('video_path').value
@@ -18,6 +19,7 @@ class VideoCam(Node):
         self.create_timer(1 / 30, self.tick)
 
     def tick(self):
+        # Publish the next resized frame, restarting playback at the end.
         ok, frame = self.cap.read()
         if not ok:
             # Loop the video when it ends.
@@ -31,6 +33,7 @@ class VideoCam(Node):
 
 
 def main():
+    # Run the video publisher as a ROS node.
     rclpy.init()
     rclpy.spin(VideoCam())
 

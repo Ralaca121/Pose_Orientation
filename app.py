@@ -38,11 +38,13 @@ if "calibration_result" not in st.session_state:
 
 
 def navigate(page):
+    # Store the selected page before rerunning the Streamlit script.
     st.session_state.page = page
     st.rerun()
 
 
 def load_styles():
+    # Embed the local start image so the CSS can display it without a file URL.
     css = (ROOT / "style.css").read_text(encoding="utf-8")
     start_image = base64.b64encode((ASSETS / "start.png").read_bytes()).decode("ascii")
     css = css.replace("__START_IMAGE__", f'url("data:image/png;base64,{start_image}")')
@@ -50,6 +52,7 @@ def load_styles():
 
 
 def show_rviz_animation():
+    # Load the optional Lottie animation for the RViz panel.
     path = ASSETS / "rviz.json"
 
     if not path.exists():
@@ -65,17 +68,21 @@ def show_rviz_animation():
     st_lottie(animation, key="rviz_animation")
 
 
+# Keep the launch process handle across Streamlit reruns.
 @st.cache_resource
 def rviz_state():
+    # The cached dictionary holds the process across page reruns.
     return {"process": None}
 
 
 def rviz_running():
+    # A process handle alone is not enough; the launch may have exited.
     process = rviz_state()["process"]
     return process is not None and process.poll() is None
 
 
 def launch_rviz():
+    # Start the ROS launch in the background and write its output to rviz.log.
     if PREVIEW:
         st.info("Preview mode: ROS and RViz were not started.")
         return
@@ -98,6 +105,7 @@ def launch_rviz():
 
     try:
         with LOG_FILE.open("a", encoding="utf-8") as log:
+            # A separate process group lets Stop RViz signal the ROS launch tree.
             process = subprocess.Popen(
                 command,
                 cwd=ROOT,
@@ -118,6 +126,7 @@ def launch_rviz():
 
 
 def stop_rviz():
+    # Signal the launch process group so its ROS children can shut down too.
     if PREVIEW:
         st.info("Preview mode: no ROS process was started.")
         return
@@ -139,6 +148,7 @@ def stop_rviz():
 
 @st.dialog("Camera calibration")
 def calibration_popup():
+    # Capture checkerboard images, calculate intrinsics and show the result.
     if st.session_state.calibration_result is None:
         st.write(
             "Use a flat, well-lit checkerboard and keep all inner corners "
@@ -192,6 +202,7 @@ def calibration_popup():
         temporary_calibration = None
 
         def run_command(command, capture_progress=False):
+            # Retain command output so it can be shown if calibration fails.
             lines = []
 
             with subprocess.Popen(
@@ -206,6 +217,7 @@ def calibration_popup():
                     lines.append(line)
 
                     if capture_progress:
+                        # capture_images.py reports progress as [current/total].
                         match = re.match(r"\[(\d+)/(\d+)\]", line)
                         if match:
                             current, total = map(int, match.groups())
@@ -282,6 +294,7 @@ def calibration_popup():
             progress.progress(85, text="Calculating camera parameters...")
             output = run_command(calibration_command)
 
+            # The calibration script prints the RMS error rather than saving it.
             match = re.search(
                 r"RMS re-projection error:\s*([0-9.eE+-]+)",
                 output,

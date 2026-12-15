@@ -52,6 +52,7 @@ if ! xhost_access="$(xhost)"; then
 fi
 added_xhost=0
 cleanup() {
+    # Preserve access that was already granted before this script ran.
     if [ "$added_xhost" -eq 1 ]; then
         if ! xhost -SI:localuser:root >/dev/null; then
             echo "Warning: could not revoke X11 access for root." >&2
@@ -80,6 +81,7 @@ docker run --rm -it --name "$CONTAINER" \
     "$IMAGE" bash -c '
         set -e
         source /opt/ros/jazzy/setup.bash
+        # The container is temporary; the mounted Python packages persist on the host.
         export PYTHONPATH="/ws/.vision_venv/lib/python3.12/site-packages:/ws/.vision_venv/ui-site-packages${PYTHONPATH:+:$PYTHONPATH}"
         python3 -c "import cv2, numpy, pandas, pyarrow, streamlit, streamlit_lottie, ultralytics, ncnn; assert hasattr(cv2.aruco, \"ArucoDetector\"), \"OpenCV ArUco support is missing\""
         colcon --log-base /tmp/pose-log build --symlink-install \
