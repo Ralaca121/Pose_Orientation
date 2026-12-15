@@ -12,7 +12,6 @@ labelled **Pi host**, **container**, or **Colab**; run them in the specified
 place.
 
 ## 1. Train and export a model in Google Colab
-
 The training notebook and dataset are not included in this repository. Open
 your own notebook in [Google Colab](https://colab.research.google.com/) or
 open it from Google Drive. The notebook must train an Ultralytics **pose**
@@ -20,28 +19,9 @@ model, not just an object detector.
 
 1. In Colab, choose **Runtime > Change runtime type** and select a GPU if one
    is available and you need training acceleration.
-2. Connect to the runtime. Run the notebook's cells in order, including its
-   dependency installation, dataset download or upload, and training cells.
-   If the data is in Google Drive, mount Drive when prompted. Colab runtimes
-   are temporary; save results to Drive or download them.
-3. Use your labeled pose dataset and its `data.yaml`. Labels and class names
-   must match the objects and keypoints configured on the Pi. The current
-   demo expects six keypoints per object for `mug`, `phone`, and
-   `water_bottle`.
-4. Locate the trained `best.pt` produced by your notebook. Update the path
-   below to that file and run this **Colab** cell:
-
-   ```python
-   from ultralytics import YOLO
-   import shutil
-   from google.colab import files
-
-   model = YOLO("/content/path/to/best.pt", task="pose")
-   export_dir = model.export(format="ncnn", imgsz=416)
-   print("Exported model:", export_dir)
-   archive = shutil.make_archive("/content/pose_ncnn", "zip", root_dir=export_dir)
-   files.download(archive)
-   ```
+2. Click **Runtime > Run all** to run the full notebook. This installs the
+   dependencies, trains the model, exports it to NCNN, and downloads
+   `pose_ncnn.zip`.`
 
 The notebook must have Ultralytics installed; follow its installation cell.
 The export step may need additional dependencies and internet access. This
@@ -97,18 +77,17 @@ assets separately rather than assuming a clone contains them.
 ### Camera and calibration
 
 Edit `src/vision_pose/config/objects.yaml` on the host. The current camera
-settings use `/dev/video0`, 640×480, and a requested 20 FPS. The camera must
+settings use `/dev/video0`, 640×480, and a requested 25 FPS. The camera must
 be accessible inside the container and not already in use by another process.
 
-The current `calib_file: calib.npz` is resolved relative to the process
-working directory, not relative to the YAML file. The Docker command below
-uses `/ws` as its working directory, so this refers to `/ws/calib.npz` on the
-host repository root. That file and
-`src/vision_pose/config/calib.npz` are different; do not assume they are
-interchangeable. Use the calibration for **your camera at the capture
-resolution**. For clarity, set `calib_file` to its absolute container path,
-for example `/ws/calib.npz` only if that is the correct file. Ensure the file
-exists and back it up: the root copy may be untracked.
+The app saves successful calibrations to `src/vision_pose/config/calib.npz`.
+The pose configuration points to the same file at
+`/ws/src/vision_pose/config/calib.npz` inside the container. A separate
+`calib.npz` may also exist at the repository root; the pose demo does not use
+it with the current configuration. Use the calibration for **your camera at
+the capture resolution** and back it up before recalibrating. If you change
+`calib_file`, update the app's calibration path as well so both use the same
+file.
 
 ArUco marker size is in metres and should match the measured black square.
 The model's 3D object points are also in metres; measure them for the actual
@@ -164,7 +143,42 @@ command below, but the resulting image still needs compatible inference
 dependencies and may need additional runtime setup. The demonstrated command
 uses the existing `pde3802/ros:jazzy-vision` image.
 
-## 4. Start the container, build, and launch the UI
+## 4. Start the Streamlit UI
+
+On the Pi's local X11 desktop, open a **host terminal** and run:
+
+```sh
+cd /home/pde3802/Projects/Pose_Orientation
+./start.sh
+```
+
+The script checks its prerequisites, temporarily authorizes host root for
+X11 if needed, starts Docker, builds ROS, and starts Streamlit. Wait for
+Streamlit to start, then open **http://127.0.0.1:8501** on the Pi. Calibrate
+if needed, then select **Launch RViz** in the UI. Stop RViz from the UI
+before recalibrating. To finish, select **Stop RViz**, then press `Ctrl+C` in
+the terminal. The script revokes the X11 authorization only if it added it.
+If `pose_orientation_gui` already exists, stop that session before starting a
+new one; the script will not replace an existing container.
+
+The script uses `/dev/video0`, the `pde3802/ros:jazzy-vision` image, and the
+Python 3.12 inference environment described above. It also requires UI
+packages in `.vision_venv/ui-site-packages`. On this Pi those packages are
+already installed. To provision them once on another compatible Pi, run the
+following **inside the container** with `/ws` mounted:
+
+```sh
+python3 -m pip install --no-cache-dir --target /ws/.vision_venv/ui-site-packages \
+  'streamlit==1.68.0' streamlit-lottie 'numpy==1.26.4' \
+  'pandas==2.2.3' 'pyarrow==19.0.1'
+```
+
+The UI dependencies are ignored by Git and persist across container removal,
+but a new checkout needs its own compatible dependencies. The temporary ROS
+build is recreated on every start. The UI listens only on this Pi, not on
+other devices on the network.
+
+### Manual ROS launch
 
 These steps use the Pi's local graphical desktop. They do not describe an SSH
 X11-forwarding setup.
@@ -258,7 +272,7 @@ through **File > Save Config As** if you want to keep a different layout.
 | Missing `cv2.aruco.ArucoDetector` | Check the OpenCV imported **inside** the container and use a compatible OpenCV build with ArUco support. Python packages on the host are not automatically available in Docker. |
 | Model fails to load, has no keypoints, or metadata errors occur | Verify the configured `/ws/models/...` directory exists in the container and contains a pose NCNN export and its metadata. Confirm the task, class names, six-keypoint shape and 416 input size. A bounding-box-only export is not a pose model. |
 | Camera fails to open or no image appears | Check the device on the host, Docker's `--device` mapping, and the YAML device number. Stop other applications or nodes using the camera. In RViz, select `/object_pose/image`; the node publishes the image when there is a subscriber. |
-| Missing calibration or implausible poses | Check the container path in `calib_file`, the camera and resolution used for calibration, marker size, measured 3D points and training-label order. The two calibration files mentioned above are not identical. |
+| Missing calibration or implausible poses | Check the container path in `calib_file`, the camera and resolution used for calibration, marker size, measured 3D points and training-label order. Do not assume a separate root calibration file is identical. |
 | Package not found or stale build paths | Build and source the `/tmp/pose-install` overlay in the **current container shell**. Use `vision_pose`, not the reference workspace's `pde3802_pose`. Do not source an unrelated workspace over it. |
 | Slow image or RViz | Inference runs before image publication, so model speed affects displayed FPS. Keep `imgsz: 416` for the current fixed-size export. Reduce RViz rendering load, check CPU usage and cooling, and avoid unnecessary displays. Software rendering also uses CPU. Changing camera resolution requires appropriate calibration. |
 | Disk full or downloads fail | Check `df -h /` and `docker system df`; inspect unused data before removing anything. Check network and DNS on both host and container. Avoid downloading large GPU dependencies to the Pi unintentionally. |
