@@ -20,6 +20,7 @@ p.add_argument('--square', type=float, default=0.025, help='square size in metre
 p.add_argument('--out', default='calib.npz')
 args = p.parse_args()
 
+# The checkerboard lies on z=0; square size converts grid spacing to metres.
 objp = np.zeros((args.rows * args.cols, 3), np.float32)
 objp[:, :2] = np.mgrid[0:args.cols, 0:args.rows].T.reshape(-1, 2) * args.square
 obj_pts, img_pts, size = [], [], None
@@ -31,6 +32,7 @@ for f in sorted(glob.glob(os.path.join(args.folder, '*.jpg'))):
     ok, corners = cv2.findChessboardCorners(gray, (args.cols, args.rows))
     print(('OK   ' if ok else 'skip ') + f)
     if ok:
+        # Refine detected corners before matching them to the board coordinates.
         obj_pts.append(objp)
         img_pts.append(cv2.cornerSubPix(gray, corners, (11, 11), (-1, -1), crit))
 

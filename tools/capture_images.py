@@ -1,9 +1,8 @@
-"""Capture training images with the Pi camera (runs on the Pi, NOT in Docker).
+"""Capture images from a camera available at a V4L2 device.
 
-    python3 capture_images.py --name mug --count 80 --interval 0.7
+Example: python3 tools/capture_images.py --name mug --count 80 --interval 0.7
 
-Move/rotate the object (and change background, distance, lighting) while it runs.
-Images are saved to ~/dataset/<name>/. Needs: sudo apt install -y python3-opencv
+Images are saved to ~/dataset/<name>/ for the current user.
 """
 import argparse
 import os
@@ -21,7 +20,7 @@ args = p.parse_args()
 out = os.path.expanduser(f'~/dataset/{args.name}')
 os.makedirs(out, exist_ok=True)
 cap = cv2.VideoCapture(args.device, cv2.CAP_V4L2)
-cap.set(cv2.CAP_PROP_FRAME_WIDTH, 640)      # same resolution as calibration and run time
+cap.set(cv2.CAP_PROP_FRAME_WIDTH, 640)  # Match the calibration and runtime resolution.
 cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 480)
 if not cap.isOpened():
     raise SystemExit('Cannot open camera: check ls /dev/video* and that nothing else uses it')
@@ -29,7 +28,7 @@ if not cap.isOpened():
 print('Starting in 3 s ...')
 time.sleep(3)
 for i in range(args.count):
-    for _ in range(3):              # flush old frames from the buffer
+    for _ in range(3):  # Discard buffered frames before capture.
         cap.grab()
     ok, frame = cap.read()
     if not ok:

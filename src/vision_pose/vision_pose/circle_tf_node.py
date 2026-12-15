@@ -8,12 +8,14 @@ from tf2_ros import TransformBroadcaster
 
 class CircleTF(Node):
     def __init__(self):
+        # Publish sample transforms at 20 Hz for testing the TF display.
         super().__init__("circle_tf_node")
         self.br = TransformBroadcaster(self)
         self.t0 = self.get_clock().now()
         self.create_timer(0.05, self.tick)  # 20 Hz
 
     def make(self, child, a, now):
+        # Place a sample object on a circle in the camera's x-z plane.
         t = TransformStamped()
         t.header.stamp = now.to_msg()
         t.header.frame_id = "camera_optical_frame"
@@ -26,6 +28,7 @@ class CircleTF(Node):
         return t
 
     def tick(self):
+        # Move the two sample frames on opposite sides of the circle.
         now = self.get_clock().now()
         a = 0.5 * (now - self.t0).nanoseconds * 1e-9
         self.br.sendTransform([
@@ -35,6 +38,7 @@ class CircleTF(Node):
 
 
 def main():
+    # Start the sample publisher and clean up when interrupted.
     rclpy.init()
     node = CircleTF()
     try:

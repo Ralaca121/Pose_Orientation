@@ -1,8 +1,7 @@
-# PDE3802 Assessment 2 - object configuration
-# All distances in METRES. Edit this file, not the Python code.
+# Object dimensions and keypoint coordinates are in metres.
 
-parent_frame: camera_optical_frame   # TF parent for every object
-smoothing_alpha: 0.6                 # 1.0 = no smoothing, 0.3 = very smooth (more lag)
+parent_frame: camera_optical_frame
+smoothing_alpha: 0.6                 # Lower values reduce jitter but add lag; 1 disables smoothing.
 
 camera:
   device: 0                          # /dev/video0
@@ -14,8 +13,8 @@ camera:
 aruco:
   enabled: true
   dictionary: DICT_5X5_100
-  marker_length_m: 0.063             # measure the BLACK square of YOUR printed marker
-  markers:                           # marker id : TF frame name (must be unique)
+  marker_length_m: 0.063             # Side length of the printed black square.
+  markers:                           # Marker ID to unique TF frame name.
     0: bin_top
     1: bin_front
     2: bin_left_side
@@ -30,9 +29,11 @@ keypoint_model:
   conf: 0.35
   kpt_conf: 0.25
   max_reproj_px: 25.0
+  # Points must match the training-label order; connections use zero-based indices.
   objects:
     mug:
       frame: mug
+      connections: [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5]]
       points:
         - [0.000, 0.000, 0.000]
         - [0.080, 0.000, 0.000]
@@ -42,6 +43,7 @@ keypoint_model:
         - [0.110, 0.000, 0.050]
     water_bottle:
       frame: water_bottle
+      connections: [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5]]
       points:
         - [0.000, 0.000, 0.000]
         - [0.000, 0.000, 0.075]
@@ -51,6 +53,7 @@ keypoint_model:
         - [-0.033, 0.040, 0.116]
     phone:
       frame: phone
+      connections: [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5]]
       points:
         - [0.000, 0.000, 0.000]
         - [0.026, 0.065, 0.018]
