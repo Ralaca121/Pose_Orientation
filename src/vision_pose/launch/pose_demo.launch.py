@@ -15,6 +15,7 @@ SRC = '/ws/src/vision_pose'
 
 
 def generate_launch_description():
+    # Use the mounted workspace for configuration and the optional RViz layout.
     config = LaunchConfiguration('config_file')
     rviz = LaunchConfiguration('rviz')
     rviz_cfg = os.path.join(SRC, 'rviz', 'pose_demo.rviz')
@@ -24,7 +25,7 @@ def generate_launch_description():
         DeclareLaunchArgument('config_file', default_value=os.path.join(SRC, 'config', 'objects.yaml')),
         DeclareLaunchArgument('rviz', default_value='true'),
 
-        # camera_link (x forward, y left, z up) -> camera_optical_frame (z forward, x right, y down)
+        # ROS camera axes to OpenCV optical axes.
         Node(package='tf2_ros', executable='static_transform_publisher',
              arguments=['--frame-id', 'camera_link', '--child-frame-id', 'camera_optical_frame',
                         '--roll', '-1.5708', '--pitch', '0', '--yaw', '-1.5708']),

@@ -9,6 +9,7 @@ from sensor_msgs.msg import CameraInfo, Image
 
 
 def load_camera_info(path, frame_id):
+    # Load ROS camera calibration fields from a camera-info YAML file.
     with open(path) as f:
         d = yaml.safe_load(f)
     msg = CameraInfo()
@@ -25,6 +26,7 @@ def load_camera_info(path, frame_id):
 
 class CameraPublisher(Node):
     def __init__(self):
+        # Open the camera and configure the image and calibration topics.
         super().__init__("camera_publisher_node")
         self.declare_parameter("device", 0)
         self.declare_parameter("width", 640)
@@ -41,6 +43,7 @@ class CameraPublisher(Node):
         self.info = load_camera_info(
             self.get_parameter("camera_info_file").value, self.frame_id)
 
+        # Calibration is valid only for the camera and resolution it describes.
         self.cap = cv2.VideoCapture(self.get_parameter("device").value, cv2.CAP_V4L2)
         self.cap.set(cv2.CAP_PROP_FRAME_WIDTH, self.get_parameter("width").value)
         self.cap.set(cv2.CAP_PROP_FRAME_HEIGHT, self.get_parameter("height").value)
@@ -53,6 +56,7 @@ class CameraPublisher(Node):
         self.create_timer(1.0 / self.get_parameter("fps").value, self.tick)
 
     def tick(self):
+        # Publish one image with its matching camera-info timestamp.
         ok, frame = self.cap.read()
         if not ok:
             self.get_logger().warn("Frame grab failed")
@@ -66,12 +70,14 @@ class CameraPublisher(Node):
         img.is_bigendian = 0
         img.step = img.width * 3
         img.data = frame.tobytes()
+        # Use the same timestamp for the image and its calibration.
         self.info.header.stamp = stamp
         self.image_pub.publish(img)
         self.info_pub.publish(self.info)
 
 
 def main():
+    # Run the publisher until interrupted and release the camera.
     rclpy.init()
     node = CameraPublisher()
     try:

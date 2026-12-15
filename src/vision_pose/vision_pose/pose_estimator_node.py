@@ -18,6 +18,7 @@ class PoseEstimatorNode(Node):
 
     def __init__(self):
         """Load configuration and subscribe to image, intrinsics, and detections."""
+        # Marker sizes and object heights provide the scale for pose estimation.
         super().__init__('pose_estimator_node')
         default_config = (
             get_package_share_directory('vision_pose') +
@@ -67,6 +68,7 @@ class PoseEstimatorNode(Node):
 
     def on_camera_info(self, msg):
         """Update camera calibration and flag a displaced principal point."""
+        # Ignore invalid intrinsics rather than using them for subsequent poses.
         K = np.asarray(msg.k, dtype=np.float64).reshape(3, 3)
         dist = np.asarray(msg.d, dtype=np.float64).reshape(-1, 1)
         if not np.all(np.isfinite(K)) or K[0, 0] <= 0 or K[1, 1] <= 0:
@@ -87,6 +89,7 @@ class PoseEstimatorNode(Node):
 
     def make_transform(self, child_frame, position, quaternion, stamp):
         """Construct a transform relative to the configured optical frame."""
+        # The supplied timestamp keeps the transform aligned with its source message.
         transform = TransformStamped()
         transform.header.stamp = stamp
         transform.header.frame_id = self.parent_frame
@@ -102,6 +105,7 @@ class PoseEstimatorNode(Node):
 
     def on_image(self, msg):
         """Detect configured ArUco markers and publish their solved poses."""
+        # Marker poses require camera intrinsics before they can be solved.
         if self.K is None:
             return
         if msg.encoding != 'bgr8' or msg.step < msg.width * 3:
@@ -110,6 +114,7 @@ class PoseEstimatorNode(Node):
                 throttle_duration_sec=2.0)
             return
 
+        # Strip any row padding before reshaping the image into BGR pixels.
         rows = np.frombuffer(msg.data, dtype=np.uint8).reshape(msg.height, msg.step)
         frame = rows[:, :msg.width * 3].reshape(msg.height, msg.width, 3)
         gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
@@ -139,6 +144,7 @@ class PoseEstimatorNode(Node):
 
     def on_detections(self, msg):
         """Publish best-confidence markerless XYZ estimates for each class."""
+        # Depth depends on camera intrinsics and the configured object height.
         if self.K is None:
             self.get_logger().warning(
                 'Skipping detections until camera intrinsics arrive',
@@ -147,6 +153,7 @@ class PoseEstimatorNode(Node):
 
         min_confidence = float(
             self.get_parameter('min_detection_confidence').value)
+        # Each label maps to one TF frame, so select its strongest detection.
         best_by_label = {}
         for detection in msg.objects:
             name = detection.label
@@ -172,6 +179,7 @@ class PoseEstimatorNode(Node):
                     f'Skipping invalid detection for {name}: {error}',
                     throttle_duration_sec=2.0)
                 continue
+            # A bounding box gives position here, but not object orientation.
             transforms.append(self.make_transform(
                 name, position, (0.0, 0.0, 0.0, 1.0), msg.header.stamp))
 
@@ -181,6 +189,7 @@ class PoseEstimatorNode(Node):
 
 def main():
     """Run the pose estimator ROS node."""
+    # Shut down the node cleanly when the process is interrupted.
     rclpy.init()
     node = PoseEstimatorNode()
     try:

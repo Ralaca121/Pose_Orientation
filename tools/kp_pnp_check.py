@@ -1,11 +1,11 @@
-"""Offline check of keypoint model + 3D model + calibration (laptop or Colab).
+"""Compare detected keypoints with projected 3D object points.
 
     python kp_pnp_check.py --model best.pt --calib calib.npz --config objects.yaml img1.jpg img2.jpg
 
 Draws the detected keypoints, their index numbers, the re-projected 3D model
 (red circles) and the object axes, then saves *_pnp.jpg next to each image.
-If the red circles do not sit on the yellow dots, your 3D points or their
-ORDER do not match the labels.
+Misalignment can indicate incorrect 3D points, label order, calibration,
+or keypoint detections.
 """
 import argparse
 import os
@@ -18,9 +18,9 @@ from ultralytics import YOLO
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'src', 'vision_pose'))
 try:
-    from vision_pose import pose_utils as pu      # run from the repository
+    from vision_pose import pose_utils as pu
 except ImportError:
-    import pose_utils as pu# pose_utils.py copied next to this script (Colab)
+    import pose_utils as pu  # Supports a standalone copy next to this script.
 
 p = argparse.ArgumentParser()
 p.add_argument('--model', required=True)
