@@ -355,3 +355,690 @@
 [object_pose_node-2] [INFO] [1797338472.769975403] [object_pose_node]: phone: t=(+0.110, +0.186, +1.114) m  reproj=16.4px
 [object_pose_node-2] [INFO] [1797338474.192124312] [object_pose_node]: phone: t=(+0.112, +0.187, +1.106) m  reproj=17.4px
 [object_pose_node-2] [INFO] [1797338476.982494634] [object_pose_node]: phone: t=(+0.116, +0.190, +1.149) m  reproj=14.8px
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-15-15-03-43-225648-pde3802-pi13-716
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [719]
+[INFO] [object_pose_node-2]: process started with pid [720]
+[INFO] [rviz2-3]: process started with pid [721]
+[static_transform_publisher-1] [INFO] [1797347024.183591858] [static_transform_publisher_mfpxdf8ahQeZS8uK]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('-0.500000', '0.500002', '-0.500000', '0.499998')
+[static_transform_publisher-1] from 'camera_link' to 'camera_optical_frame'
+[rviz2-3] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+[rviz2-3] [INFO] [1797347027.370732551] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-3] [INFO] [1797347027.375229675] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[object_pose_node-2] [INFO] [1797347029.196549780] [object_pose_node]: Loaded config /ws/src/vision_pose/config/objects.yaml
+[rviz2-3] [INFO] [1797347029.698801673] [rviz2]: Stereo is NOT SUPPORTED
+[object_pose_node-2] [INFO] [1797347029.811343192] [object_pose_node]: Camera open at 640x480
+[rviz2-3] [INFO] [1797347037.184997604] [rviz2]: Stereo is NOT SUPPORTED
+[object_pose_node-2] [INFO] [1797347041.184455722] [object_pose_node]: Keypoint model loaded: /ws/models/best_ncnn_model/
+[object_pose_node-2] Loading /ws/models/best_ncnn_model/ for NCNN inference...
+[object_pose_node-2] [INFO] [1797347115.919444526] [object_pose_node]: phone: t=(-0.175, -0.122, +1.118) m  reproj=20.5px
+[object_pose_node-2] [INFO] [1797347117.465697769] [object_pose_node]: phone: t=(-0.210, -0.141, +1.301) m  reproj=17.1px
+[object_pose_node-2] [INFO] [1797347119.031904557] [object_pose_node]: phone: t=(-0.211, -0.140, +1.306) m  reproj=17.4px
+[object_pose_node-2] [INFO] [1797347121.030784665] [object_pose_node]: phone: t=(-0.214, -0.154, +1.362) m  reproj=16.7px
+[object_pose_node-2] [INFO] [1797347122.712560284] [object_pose_node]: phone: t=(-0.221, -0.150, +1.369) m  reproj=17.0px
+[object_pose_node-2] [INFO] [1797347124.844090461] [object_pose_node]: phone: t=(-0.224, -0.150, +1.382) m  reproj=16.9px
+[object_pose_node-2] [INFO] [1797347126.894059772] [object_pose_node]: phone: t=(-0.401, -0.336, +1.702) m  reproj=15.2px
+[object_pose_node-2] [INFO] [1797347128.682614132] [object_pose_node]: phone: t=(-0.291, -0.194, +1.197) m  reproj=13.3px
+[object_pose_node-2] [INFO] [1797347130.810750629] [object_pose_node]: phone: t=(-0.229, -0.157, +1.228) m  reproj=19.9px
+[object_pose_node-2] [INFO] [1797347132.858667838] [object_pose_node]: phone: t=(-0.197, +0.000, +1.032) m  reproj=13.4px
+[object_pose_node-2] [INFO] [1797347135.259934030] [object_pose_node]: phone: t=(-0.195, -0.077, +0.968) m  reproj=14.5px
+[object_pose_node-2] [INFO] [1797347137.164247301] [object_pose_node]: phone: t=(-0.226, -0.129, +1.287) m  reproj=17.3px
+[object_pose_node-2] [INFO] [1797347139.001249276] [object_pose_node]: phone: t=(-0.238, -0.149, +1.421) m  reproj=17.0px
+[object_pose_node-2] [INFO] [1797347141.521346423] [object_pose_node]: phone: t=(-0.231, -0.148, +1.400) m  reproj=17.2px
+[object_pose_node-2] [INFO] [1797347143.322940083] [object_pose_node]: phone: t=(-0.238, -0.155, +1.455) m  reproj=17.0px
+[object_pose_node-2] [INFO] [1797347145.635761664] [object_pose_node]: phone: t=(-0.230, -0.152, +1.411) m  reproj=16.1px
+[object_pose_node-2] [INFO] [1797347147.320614370] [object_pose_node]: phone: t=(-0.209, -0.133, +1.291) m  reproj=19.1px
+[object_pose_node-2] [INFO] [1797347148.983647356] [object_pose_node]: phone: t=(-0.227, -0.149, +1.413) m  reproj=16.6px
+[object_pose_node-2] [INFO] [1797347150.408699507] [object_pose_node]: phone: t=(-0.204, -0.141, +1.289) m  reproj=17.2px
+[object_pose_node-2] [INFO] [1797347152.045129897] [object_pose_node]: phone: t=(-0.201, -0.141, +1.263) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797347153.548029200] [object_pose_node]: phone: t=(-0.196, -0.140, +1.263) m  reproj=18.0px
+[object_pose_node-2] [INFO] [1797347155.474740119] [object_pose_node]: phone: t=(-0.223, -0.151, +1.404) m  reproj=15.6px
+[object_pose_node-2] [INFO] [1797347157.026639446] [object_pose_node]: phone: t=(-0.234, -0.154, +1.439) m  reproj=15.9px
+[object_pose_node-2] [INFO] [1797347158.759207732] [object_pose_node]: phone: t=(-0.209, -0.132, +1.289) m  reproj=18.0px
+[object_pose_node-2] [INFO] [1797347160.316439080] [object_pose_node]: phone: t=(-0.191, -0.132, +1.224) m  reproj=18.3px
+[object_pose_node-2] [INFO] [1797347162.516408278] [object_pose_node]: phone: t=(-0.213, -0.141, +1.313) m  reproj=17.2px
+[object_pose_node-2] [INFO] [1797347164.376945416] [object_pose_node]: phone: t=(-0.229, -0.149, +1.394) m  reproj=17.5px
+[object_pose_node-2] [INFO] [1797347168.409117012] [object_pose_node]: phone: t=(-0.234, -0.152, +1.412) m  reproj=16.9px
+[object_pose_node-2] [INFO] [1797347170.494293789] [object_pose_node]: phone: t=(-0.229, -0.150, +1.388) m  reproj=16.2px
+[object_pose_node-2] [INFO] [1797347172.877793494] [object_pose_node]: phone: t=(-0.195, -0.133, +1.200) m  reproj=20.4px
+[object_pose_node-2] [INFO] [1797347175.174187797] [object_pose_node]: phone: t=(-0.181, -0.127, +1.131) m  reproj=20.2px
+[object_pose_node-2] [INFO] [1797347177.363461112] [object_pose_node]: phone: t=(-0.214, -0.142, +1.296) m  reproj=16.9px
+[object_pose_node-2] [INFO] [1797347179.852334548] [object_pose_node]: phone: t=(-0.221, -0.146, +1.344) m  reproj=16.6px
+[object_pose_node-2] [INFO] [1797347181.882551467] [object_pose_node]: phone: t=(-0.199, -0.137, +1.239) m  reproj=19.4px
+[object_pose_node-2] [INFO] [1797347184.011845317] [object_pose_node]: phone: t=(-0.188, -0.130, +1.168) m  reproj=19.1px
+[object_pose_node-2] [INFO] [1797347188.651287932] [object_pose_node]: phone: t=(-0.249, -0.188, +1.250) m  reproj=15.2px
+[object_pose_node-2] [INFO] [1797347191.015466294] [object_pose_node]: phone: t=(-0.208, -0.153, +1.190) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797347193.200999290] [object_pose_node]: phone: t=(-0.185, -0.124, +1.072) m  reproj=21.6px
+[object_pose_node-2] [INFO] [1797347195.630195145] [object_pose_node]: phone: t=(-0.210, -0.137, +1.245) m  reproj=16.0px
+[object_pose_node-2] [INFO] [1797347198.057372945] [object_pose_node]: phone: t=(-0.209, -0.130, +1.226) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797347237.170803146] [object_pose_node]: phone: t=(-0.227, -0.145, +1.353) m  reproj=17.0px
+[object_pose_node-2] [INFO] [1797347239.084175863] [object_pose_node]: phone: t=(-0.217, -0.134, +1.288) m  reproj=19.0px
+[object_pose_node-2] [INFO] [1797347240.857119626] [object_pose_node]: phone: t=(-0.216, -0.132, +1.280) m  reproj=18.6px
+[object_pose_node-2] [INFO] [1797347242.739491623] [object_pose_node]: phone: t=(-0.230, -0.146, +1.385) m  reproj=16.6px
+[object_pose_node-2] [INFO] [1797347244.594280716] [object_pose_node]: phone: t=(-0.222, -0.138, +1.331) m  reproj=18.6px
+[object_pose_node-2] [INFO] [1797347246.262520951] [object_pose_node]: phone: t=(-0.224, -0.138, +1.342) m  reproj=18.4px
+[object_pose_node-2] [INFO] [1797347247.938542019] [object_pose_node]: phone: t=(-0.215, -0.130, +1.272) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797347249.584296508] [object_pose_node]: phone: t=(-0.229, -0.146, +1.373) m  reproj=16.6px
+[object_pose_node-2] [INFO] [1797347251.373336270] [object_pose_node]: phone: t=(-0.203, -0.136, +1.241) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797347253.120985748] [object_pose_node]: phone: t=(-0.198, -0.138, +1.230) m  reproj=17.7px
+[object_pose_node-2] [INFO] [1797347254.949715306] [object_pose_node]: phone: t=(-0.225, -0.150, +1.362) m  reproj=16.5px
+[object_pose_node-2] [INFO] [1797347256.699081336] [object_pose_node]: phone: t=(-0.211, -0.135, +1.268) m  reproj=18.4px
+[object_pose_node-2] [INFO] [1797347258.433410104] [object_pose_node]: phone: t=(-0.211, -0.130, +1.241) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797347260.132579284] [object_pose_node]: phone: t=(-0.215, -0.131, +1.274) m  reproj=18.4px
+[object_pose_node-2] [INFO] [1797347262.085159927] [object_pose_node]: phone: t=(-0.232, -0.147, +1.378) m  reproj=17.2px
+[object_pose_node-2] [INFO] [1797347263.801673974] [object_pose_node]: phone: t=(-0.244, -0.157, +1.449) m  reproj=16.9px
+[object_pose_node-2] [INFO] [1797347265.736725396] [object_pose_node]: phone: t=(-0.239, -0.150, +1.427) m  reproj=18.1px
+[object_pose_node-2] [INFO] [1797347267.602893279] [object_pose_node]: phone: t=(-0.248, -0.156, +1.470) m  reproj=17.6px
+[object_pose_node-2] [INFO] [1797347269.225990395] [object_pose_node]: phone: t=(-0.236, -0.145, +1.404) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797347270.836772480] [object_pose_node]: phone: t=(-0.221, -0.134, +1.304) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797347272.792291470] [object_pose_node]: phone: t=(-0.246, -0.157, +1.476) m  reproj=17.1px
+[object_pose_node-2] [INFO] [1797347274.847779674] [object_pose_node]: phone: t=(-0.226, -0.139, +1.332) m  reproj=19.6px
+[object_pose_node-2] [INFO] [1797347276.587460298] [object_pose_node]: phone: t=(-0.259, -0.167, +1.564) m  reproj=17.4px
+[object_pose_node-2] [INFO] [1797347278.506844096] [object_pose_node]: phone: t=(-0.233, -0.143, +1.384) m  reproj=18.8px
+[object_pose_node-2] [INFO] [1797347280.254571805] [object_pose_node]: phone: t=(-0.242, -0.153, +1.434) m  reproj=17.1px
+[object_pose_node-2] [INFO] [1797347281.994245647] [object_pose_node]: phone: t=(-0.228, -0.141, +1.349) m  reproj=18.2px
+[object_pose_node-2] [INFO] [1797347283.965010661] [object_pose_node]: phone: t=(-0.204, -0.134, +1.241) m  reproj=19.1px
+[object_pose_node-2] [INFO] [1797347285.579237311] [object_pose_node]: phone: t=(-0.223, -0.141, +1.357) m  reproj=17.5px
+[object_pose_node-2] [INFO] [1797347287.123382920] [object_pose_node]: phone: t=(-0.264, -0.186, +1.664) m  reproj=13.8px
+[object_pose_node-2] [INFO] [1797347636.595257799] [object_pose_node]: phone: t=(-0.234, -0.151, +1.413) m  reproj=18.1px
+[object_pose_node-2] [INFO] [1797347638.560324012] [object_pose_node]: phone: t=(-0.229, -0.142, +1.354) m  reproj=17.4px
+[object_pose_node-2] [INFO] [1797347640.477521326] [object_pose_node]: phone: t=(-0.223, -0.138, +1.314) m  reproj=18.2px
+[object_pose_node-2] [INFO] [1797347642.266806013] [object_pose_node]: phone: t=(-0.184, -0.096, +1.084) m  reproj=21.1px
+[object_pose_node-2] [INFO] [1797347644.652788069] [object_pose_node]: phone: t=(-0.191, -0.118, +1.149) m  reproj=19.1px
+[object_pose_node-2] [INFO] [1797347646.723456479] [object_pose_node]: phone: t=(-0.193, -0.127, +1.178) m  reproj=18.7px
+[object_pose_node-2] [INFO] [1797347648.393114977] [object_pose_node]: phone: t=(-0.165, -0.083, +0.988) m  reproj=22.8px
+[object_pose_node-2] [INFO] [1797347650.316875814] [object_pose_node]: phone: t=(-0.155, -0.065, +0.912) m  reproj=22.2px
+[object_pose_node-2] [INFO] [1797347652.777753493] [object_pose_node]: phone: t=(-0.154, -0.062, +0.906) m  reproj=21.9px
+[object_pose_node-2] [INFO] [1797347654.977357178] [object_pose_node]: phone: t=(-0.155, -0.063, +0.921) m  reproj=21.1px
+[object_pose_node-2] [INFO] [1797347656.745558753] [object_pose_node]: phone: t=(-0.151, -0.058, +0.886) m  reproj=22.7px
+[object_pose_node-2] [INFO] [1797347658.346334352] [object_pose_node]: phone: t=(-0.193, -0.105, +1.145) m  reproj=17.8px
+[object_pose_node-2] [INFO] [1797347660.039141283] [object_pose_node]: phone: t=(-0.206, -0.121, +1.226) m  reproj=18.0px
+[object_pose_node-2] [INFO] [1797347661.729690012] [object_pose_node]: phone: t=(-0.192, -0.115, +1.112) m  reproj=20.5px
+[object_pose_node-2] [INFO] [1797347663.514983283] [object_pose_node]: phone: t=(-0.168, -0.081, +0.977) m  reproj=21.3px
+[object_pose_node-2] [INFO] [1797347665.217968367] [object_pose_node]: phone: t=(-0.158, -0.066, +0.916) m  reproj=22.0px
+[object_pose_node-2] [INFO] [1797347667.195902438] [object_pose_node]: phone: t=(-0.201, -0.111, +1.167) m  reproj=18.8px
+[object_pose_node-2] [INFO] [1797347668.915355323] [object_pose_node]: phone: t=(-0.217, -0.129, +1.278) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797347670.549097072] [object_pose_node]: phone: t=(-0.219, -0.133, +1.278) m  reproj=19.4px
+[object_pose_node-2] [INFO] [1797347672.558616999] [object_pose_node]: phone: t=(-0.204, -0.133, +1.220) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797347674.350133796] [object_pose_node]: phone: t=(-0.169, -0.085, +0.992) m  reproj=22.6px
+[object_pose_node-2] [INFO] [1797347676.303016554] [object_pose_node]: phone: t=(-0.203, -0.117, +1.195) m  reproj=18.6px
+[object_pose_node-2] [INFO] [1797347678.270374446] [object_pose_node]: phone: t=(-0.170, -0.079, +0.981) m  reproj=22.8px
+[object_pose_node-2] [INFO] [1797347680.032276386] [object_pose_node]: phone: t=(-0.199, -0.112, +1.157) m  reproj=18.4px
+[object_pose_node-2] [INFO] [1797347681.785772188] [object_pose_node]: phone: t=(-0.199, -0.125, +1.194) m  reproj=18.6px
+[object_pose_node-2] [INFO] [1797347683.928607105] [object_pose_node]: phone: t=(-0.171, -0.086, +1.015) m  reproj=21.5px
+[object_pose_node-2] [INFO] [1797347685.590159295] [object_pose_node]: phone: t=(-0.199, -0.113, +1.154) m  reproj=19.8px
+[object_pose_node-2] [INFO] [1797347687.583714163] [object_pose_node]: phone: t=(-0.211, -0.124, +1.215) m  reproj=19.7px
+[object_pose_node-2] [INFO] [1797347689.660542040] [object_pose_node]: phone: t=(-0.199, -0.126, +1.183) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797347691.402341970] [object_pose_node]: phone: t=(-0.208, -0.128, +1.219) m  reproj=19.5px
+[object_pose_node-2] [INFO] [1797347693.152365264] [object_pose_node]: phone: t=(-0.214, -0.131, +1.246) m  reproj=19.3px
+[object_pose_node-2] [INFO] [1797347695.080252225] [object_pose_node]: phone: t=(-0.177, -0.090, +1.056) m  reproj=21.7px
+[object_pose_node-2] [INFO] [1797347696.861155046] [object_pose_node]: phone: t=(-0.197, -0.112, +1.161) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797347698.778683792] [object_pose_node]: phone: t=(-0.207, -0.124, +1.212) m  reproj=19.6px
+[object_pose_node-2] [INFO] [1797347700.607816168] [object_pose_node]: phone: t=(-0.221, -0.135, +1.289) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797347702.356319008] [object_pose_node]: phone: t=(-0.216, -0.131, +1.256) m  reproj=19.3px
+[object_pose_node-2] [INFO] [1797347704.093152259] [object_pose_node]: phone: t=(-0.178, -0.087, +1.038) m  reproj=20.7px
+[object_pose_node-2] [INFO] [1797347706.104133207] [object_pose_node]: phone: t=(-0.203, -0.116, +1.186) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797347707.901890615] [object_pose_node]: phone: t=(-0.220, -0.131, +1.281) m  reproj=19.4px
+[object_pose_node-2] [INFO] [1797347709.737828442] [object_pose_node]: phone: t=(-0.215, -0.130, +1.256) m  reproj=19.6px
+[object_pose_node-2] [INFO] [1797347711.796884875] [object_pose_node]: phone: t=(-0.178, -0.086, +1.023) m  reproj=22.2px
+[object_pose_node-2] [INFO] [1797347713.677842047] [object_pose_node]: phone: t=(-0.186, -0.114, +1.119) m  reproj=18.8px
+[object_pose_node-2] [INFO] [1797347715.417021381] [object_pose_node]: phone: t=(-0.202, -0.123, +1.190) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797347717.389143485] [object_pose_node]: phone: t=(-0.212, -0.128, +1.237) m  reproj=19.0px
+[object_pose_node-2] [INFO] [1797347719.277754544] [object_pose_node]: phone: t=(-0.222, -0.134, +1.276) m  reproj=19.9px
+[object_pose_node-2] [INFO] [1797347720.968658874] [object_pose_node]: phone: t=(-0.217, -0.131, +1.258) m  reproj=19.1px
+[object_pose_node-2] [INFO] [1797347723.085854043] [object_pose_node]: phone: t=(-0.221, -0.135, +1.279) m  reproj=19.1px
+[object_pose_node-2] [INFO] [1797347724.914961873] [object_pose_node]: phone: t=(-0.227, -0.137, +1.318) m  reproj=18.7px
+[object_pose_node-2] [INFO] [1797347726.663083964] [object_pose_node]: phone: t=(-0.224, -0.137, +1.315) m  reproj=19.0px
+[object_pose_node-2] [INFO] [1797347728.614167418] [object_pose_node]: phone: t=(-0.223, -0.137, +1.294) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797347730.538504655] [object_pose_node]: phone: t=(-0.224, -0.137, +1.306) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797347732.440806480] [object_pose_node]: phone: t=(-0.178, -0.088, +1.032) m  reproj=23.1px
+[object_pose_node-2] [INFO] [1797347734.656589148] [object_pose_node]: phone: t=(-0.162, -0.070, +0.931) m  reproj=21.9px
+[object_pose_node-2] [INFO] [1797347736.392020717] [object_pose_node]: phone: t=(-0.200, -0.113, +1.171) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797347738.001709808] [object_pose_node]: phone: t=(-0.212, -0.127, +1.252) m  reproj=17.8px
+[object_pose_node-2] [INFO] [1797347740.057248666] [object_pose_node]: phone: t=(-0.218, -0.132, +1.275) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797347741.738701615] [object_pose_node]: phone: t=(-0.214, -0.146, +1.310) m  reproj=17.6px
+[object_pose_node-2] [INFO] [1797347744.264340264] [object_pose_node]: phone: t=(-0.199, -0.129, +1.182) m  reproj=20.7px
+[object_pose_node-2] [INFO] [1797347746.301402435] [object_pose_node]: phone: t=(-0.211, -0.131, +1.248) m  reproj=19.0px
+[object_pose_node-2] [INFO] [1797347748.101194602] [object_pose_node]: phone: t=(-0.220, -0.135, +1.292) m  reproj=18.7px
+[object_pose_node-2] [INFO] [1797347750.165870980] [object_pose_node]: phone: t=(-0.222, -0.137, +1.302) m  reproj=18.6px
+[object_pose_node-2] [INFO] [1797347751.960186479] [object_pose_node]: phone: t=(-0.200, -0.121, +1.146) m  reproj=20.3px
+[object_pose_node-2] [INFO] [1797347753.754031514] [object_pose_node]: phone: t=(-0.200, -0.131, +1.196) m  reproj=18.3px
+[object_pose_node-2] [INFO] [1797347755.575190279] [object_pose_node]: phone: t=(-0.218, -0.138, +1.274) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797347757.516519131] [object_pose_node]: phone: t=(-0.197, -0.121, +1.139) m  reproj=20.9px
+[object_pose_node-2] [INFO] [1797347759.150231585] [object_pose_node]: phone: t=(-0.218, -0.134, +1.271) m  reproj=18.8px
+[object_pose_node-2] [INFO] [1797347761.162087202] [object_pose_node]: phone: t=(-0.178, -0.088, +1.046) m  reproj=21.3px
+[object_pose_node-2] [INFO] [1797347764.289266813] [object_pose_node]: phone: t=(-0.217, -0.128, +1.196) m  reproj=20.0px
+[object_pose_node-2] [INFO] [1797347766.137439755] [object_pose_node]: phone: t=(-0.223, -0.151, +1.356) m  reproj=15.9px
+[object_pose_node-2] [INFO] [1797347767.940853544] [object_pose_node]: phone: t=(-0.227, -0.146, +1.348) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797347769.819791008] [object_pose_node]: phone: t=(-0.211, -0.138, +1.269) m  reproj=19.3px
+[object_pose_node-2] [INFO] [1797347771.733008596] [object_pose_node]: phone: t=(-0.206, -0.139, +1.259) m  reproj=17.6px
+[object_pose_node-2] [INFO] [1797347773.650743639] [object_pose_node]: phone: t=(-0.173, -0.092, +1.040) m  reproj=22.2px
+[object_pose_node-2] [INFO] [1797347775.337442655] [object_pose_node]: phone: t=(-0.202, -0.118, +1.198) m  reproj=19.0px
+[object_pose_node-2] [INFO] [1797347777.057602933] [object_pose_node]: phone: t=(-0.191, -0.113, +1.112) m  reproj=20.9px
+[object_pose_node-2] [INFO] [1797347778.964758228] [object_pose_node]: phone: t=(-0.186, -0.111, +1.076) m  reproj=21.0px
+[object_pose_node-2] [INFO] [1797347780.823550262] [object_pose_node]: phone: t=(-0.205, -0.123, +1.192) m  reproj=19.3px
+[object_pose_node-2] [INFO] [1797347784.044058729] [object_pose_node]: phone: t=(-0.171, -0.082, +0.995) m  reproj=22.2px
+[object_pose_node-2] [INFO] [1797347786.157352772] [object_pose_node]: phone: t=(-0.174, -0.087, +0.958) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797347789.479698300] [object_pose_node]: phone: t=(-0.200, -0.117, +1.159) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797347791.230130031] [object_pose_node]: phone: t=(-0.193, -0.114, +1.106) m  reproj=20.2px
+[object_pose_node-2] [INFO] [1797347793.062232213] [object_pose_node]: phone: t=(-0.166, -0.080, +0.976) m  reproj=22.1px
+[object_pose_node-2] [INFO] [1797347795.437921694] [object_pose_node]: phone: t=(-0.156, -0.065, +0.900) m  reproj=22.5px
+[object_pose_node-2] [INFO] [1797347797.414237019] [object_pose_node]: phone: t=(-0.196, -0.109, +1.157) m  reproj=18.1px
+[object_pose_node-2] [INFO] [1797347799.299837590] [object_pose_node]: phone: t=(-0.188, -0.110, +1.093) m  reproj=20.7px
+[object_pose_node-2] [INFO] [1797347801.412221877] [object_pose_node]: phone: t=(-0.214, -0.147, +1.331) m  reproj=14.9px
+[object_pose_node-2] [INFO] [1797347803.256032399] [object_pose_node]: phone: t=(-0.174, -0.091, +1.054) m  reproj=22.5px
+[object_pose_node-2] [INFO] [1797347804.797814045] [object_pose_node]: phone: t=(-0.185, -0.115, +1.130) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797347806.564173890] [object_pose_node]: phone: t=(-0.201, -0.124, +1.200) m  reproj=19.5px
+[object_pose_node-2] [INFO] [1797347808.235519326] [object_pose_node]: phone: t=(-0.211, -0.130, +1.250) m  reproj=19.3px
+[object_pose_node-2] [INFO] [1797347809.948954770] [object_pose_node]: phone: t=(-0.220, -0.137, +1.297) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797347811.933509545] [object_pose_node]: phone: t=(-0.200, -0.122, +1.154) m  reproj=20.6px
+[object_pose_node-2] [INFO] [1797347813.630070581] [object_pose_node]: phone: t=(-0.192, -0.116, +1.102) m  reproj=20.5px
+[object_pose_node-2] [INFO] [1797347815.378417655] [object_pose_node]: phone: t=(-0.195, -0.127, +1.171) m  reproj=18.8px
+[object_pose_node-2] [INFO] [1797347817.620526074] [object_pose_node]: phone: t=(-0.221, -0.140, +1.326) m  reproj=18.4px
+[object_pose_node-2] [INFO] [1797347819.989043167] [object_pose_node]: phone: t=(-0.223, -0.142, +1.339) m  reproj=19.6px
+[object_pose_node-2] [INFO] [1797347822.041234802] [object_pose_node]: phone: t=(-0.204, -0.127, +1.190) m  reproj=19.8px
+[object_pose_node-2] [INFO] [1797347824.258306563] [object_pose_node]: phone: t=(-0.197, -0.130, +1.187) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797347826.348670524] [object_pose_node]: phone: t=(-0.190, -0.121, +1.130) m  reproj=20.0px
+[object_pose_node-2] [INFO] [1797347828.346269849] [object_pose_node]: phone: t=(-0.215, -0.134, +1.267) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797347830.145316991] [object_pose_node]: phone: t=(-0.196, -0.120, +1.136) m  reproj=20.7px
+[object_pose_node-2] [INFO] [1797347831.769384218] [object_pose_node]: phone: t=(-0.190, -0.115, +1.090) m  reproj=20.9px
+[object_pose_node-2] [INFO] [1797347833.962157805] [object_pose_node]: phone: t=(-0.172, -0.089, +1.005) m  reproj=20.6px
+[object_pose_node-2] [INFO] [1797347835.582918805] [object_pose_node]: phone: t=(-0.198, -0.117, +1.165) m  reproj=18.7px
+[object_pose_node-2] [INFO] [1797347837.366324915] [object_pose_node]: phone: t=(-0.199, -0.129, +1.209) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797347839.355395448] [object_pose_node]: phone: t=(-0.212, -0.132, +1.255) m  reproj=19.4px
+[object_pose_node-2] [INFO] [1797347840.916819981] [object_pose_node]: phone: t=(-0.205, -0.135, +1.229) m  reproj=18.7px
+[object_pose_node-2] [INFO] [1797347842.536072163] [object_pose_node]: phone: t=(-0.171, -0.086, +1.022) m  reproj=22.2px
+[object_pose_node-2] [INFO] [1797347844.467900671] [object_pose_node]: phone: t=(-0.158, -0.069, +0.940) m  reproj=21.9px
+[object_pose_node-2] [INFO] [1797347846.045032382] [object_pose_node]: phone: t=(-0.200, -0.111, +1.176) m  reproj=18.7px
+[object_pose_node-2] [INFO] [1797347847.889911746] [object_pose_node]: phone: t=(-0.196, -0.122, +1.175) m  reproj=19.4px
+[object_pose_node-2] [INFO] [1797347849.993006160] [object_pose_node]: phone: t=(-0.188, -0.115, +1.081) m  reproj=22.6px
+[object_pose_node-2] [INFO] [1797347851.861078757] [object_pose_node]: phone: t=(-0.189, -0.114, +1.079) m  reproj=20.3px
+[object_pose_node-2] [INFO] [1797347853.526014370] [object_pose_node]: phone: t=(-0.193, -0.125, +1.142) m  reproj=18.7px
+[object_pose_node-2] [INFO] [1797347855.552071733] [object_pose_node]: phone: t=(-0.194, -0.128, +1.173) m  reproj=19.3px
+[object_pose_node-2] [INFO] [1797347857.444957177] [object_pose_node]: phone: t=(-0.192, -0.127, +1.161) m  reproj=19.7px
+[object_pose_node-2] [INFO] [1797347859.192063363] [object_pose_node]: phone: t=(-0.169, -0.088, +1.007) m  reproj=21.6px
+[object_pose_node-2] [INFO] [1797347861.023929690] [object_pose_node]: phone: t=(-0.157, -0.068, +0.925) m  reproj=22.3px
+[object_pose_node-2] [INFO] [1797347862.870526241] [object_pose_node]: phone: t=(-0.173, -0.094, +0.992) m  reproj=20.7px
+[object_pose_node-2] [INFO] [1797347864.540773373] [object_pose_node]: phone: t=(-0.161, -0.075, +0.937) m  reproj=21.5px
+[object_pose_node-2] [INFO] [1797347866.394640976] [object_pose_node]: phone: t=(-0.181, -0.109, +1.100) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797347868.217622144] [object_pose_node]: phone: t=(-0.187, -0.114, +1.093) m  reproj=20.8px
+[object_pose_node-2] [INFO] [1797347869.969032319] [object_pose_node]: phone: t=(-0.194, -0.127, +1.171) m  reproj=18.8px
+[object_pose_node-2] [INFO] [1797347871.965992353] [object_pose_node]: phone: t=(-0.213, -0.134, +1.264) m  reproj=19.0px
+[object_pose_node-2] [INFO] [1797347873.796741130] [object_pose_node]: phone: t=(-0.201, -0.126, +1.176) m  reproj=20.0px
+[object_pose_node-2] [INFO] [1797347875.533739059] [object_pose_node]: phone: t=(-0.220, -0.137, +1.295) m  reproj=18.8px
+[object_pose_node-2] [INFO] [1797347877.372233184] [object_pose_node]: phone: t=(-0.201, -0.131, +1.214) m  reproj=19.0px
+[object_pose_node-2] [INFO] [1797347879.087859585] [object_pose_node]: phone: t=(-0.217, -0.136, +1.289) m  reproj=18.6px
+[object_pose_node-2] [INFO] [1797347880.949347612] [object_pose_node]: phone: t=(-0.178, -0.089, +1.052) m  reproj=21.5px
+[object_pose_node-2] [INFO] [1797347883.170146514] [object_pose_node]: phone: t=(-0.164, -0.074, +0.978) m  reproj=20.7px
+[object_pose_node-2] [INFO] [1797347885.032507063] [object_pose_node]: phone: t=(-0.196, -0.109, +1.151) m  reproj=19.3px
+[object_pose_node-2] [INFO] [1797347886.731969859] [object_pose_node]: phone: t=(-0.189, -0.111, +1.095) m  reproj=20.4px
+[object_pose_node-2] [INFO] [1797347888.747528110] [object_pose_node]: phone: t=(-0.187, -0.111, +1.077) m  reproj=20.7px
+[object_pose_node-2] [INFO] [1797347890.459981740] [object_pose_node]: phone: t=(-0.206, -0.125, +1.187) m  reproj=18.8px
+[object_pose_node-2] [INFO] [1797347892.183837164] [object_pose_node]: phone: t=(-0.190, -0.112, +1.078) m  reproj=20.9px
+[object_pose_node-2] [INFO] [1797347894.139876728] [object_pose_node]: phone: t=(-0.187, -0.113, +1.078) m  reproj=20.1px
+[object_pose_node-2] [INFO] [1797347896.064239014] [object_pose_node]: phone: t=(-0.166, -0.082, +0.982) m  reproj=21.9px
+[object_pose_node-2] [INFO] [1797347897.826760665] [object_pose_node]: phone: t=(-0.201, -0.114, +1.178) m  reproj=18.6px
+[object_pose_node-2] [INFO] [1797347900.317360181] [object_pose_node]: phone: t=(-0.195, -0.118, +1.152) m  reproj=19.9px
+[object_pose_node-2] [INFO] [1797347902.285156696] [object_pose_node]: phone: t=(-0.202, -0.135, +1.232) m  reproj=18.3px
+[object_pose_node-2] [INFO] [1797347904.153747177] [object_pose_node]: phone: t=(-0.176, -0.096, +1.066) m  reproj=21.1px
+[object_pose_node-2] [INFO] [1797347906.137431090] [object_pose_node]: phone: t=(-0.206, -0.121, +1.215) m  reproj=18.4px
+[object_pose_node-2] [INFO] [1797347907.957726107] [object_pose_node]: phone: t=(-0.205, -0.132, +1.242) m  reproj=18.3px
+[object_pose_node-2] [INFO] [1797347909.826052850] [object_pose_node]: phone: t=(-0.196, -0.132, +1.218) m  reproj=18.8px
+[object_pose_node-2] [INFO] [1797347911.878164954] [object_pose_node]: phone: t=(-0.190, -0.121, +1.141) m  reproj=19.6px
+[object_pose_node-2] [INFO] [1797347913.602056020] [object_pose_node]: phone: t=(-0.167, -0.083, +0.984) m  reproj=22.1px
+[object_pose_node-2] [INFO] [1797347915.507003881] [object_pose_node]: phone: t=(-0.201, -0.127, +1.219) m  reproj=16.1px
+[object_pose_node-2] [INFO] [1797347917.539985730] [object_pose_node]: phone: t=(-0.168, -0.083, +1.007) m  reproj=22.7px
+[object_pose_node-2] [INFO] [1797347919.390725908] [object_pose_node]: phone: t=(-0.204, -0.117, +1.201) m  reproj=18.8px
+[object_pose_node-2] [INFO] [1797347921.253599257] [object_pose_node]: phone: t=(-0.178, -0.086, +1.064) m  reproj=19.8px
+[object_pose_node-2] [INFO] [1797347923.243174845] [object_pose_node]: phone: t=(-0.188, -0.114, +1.144) m  reproj=19.4px
+[object_pose_node-2] [INFO] [1797347924.941408087] [object_pose_node]: phone: t=(-0.188, -0.114, +1.111) m  reproj=20.0px
+[object_pose_node-2] [INFO] [1797347926.728296004] [object_pose_node]: phone: t=(-0.205, -0.125, +1.212) m  reproj=18.7px
+[object_pose_node-2] [INFO] [1797347928.834468767] [object_pose_node]: phone: t=(-0.220, -0.135, +1.293) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797347930.590174957] [object_pose_node]: phone: t=(-0.201, -0.124, +1.168) m  reproj=20.3px
+[object_pose_node-2] [INFO] [1797347932.690149041] [object_pose_node]: phone: t=(-0.171, -0.085, +1.002) m  reproj=21.7px
+[object_pose_node-2] [INFO] [1797347934.722009691] [object_pose_node]: phone: t=(-0.185, -0.113, +1.117) m  reproj=18.7px
+[object_pose_node-2] [INFO] [1797347936.432073538] [object_pose_node]: phone: t=(-0.207, -0.128, +1.244) m  reproj=18.3px
+[object_pose_node-2] [INFO] [1797347938.352050373] [object_pose_node]: phone: t=(-0.214, -0.133, +1.268) m  reproj=18.1px
+[object_pose_node-2] [INFO] [1797347940.434030209] [object_pose_node]: phone: t=(-0.223, -0.137, +1.323) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797347942.329031212] [object_pose_node]: phone: t=(-0.208, -0.136, +1.254) m  reproj=18.4px
+[object_pose_node-2] [INFO] [1797347944.252269657] [object_pose_node]: phone: t=(-0.193, -0.121, +1.127) m  reproj=21.0px
+[object_pose_node-2] [INFO] [1797347946.150619701] [object_pose_node]: phone: t=(-0.187, -0.114, +1.078) m  reproj=21.5px
+[object_pose_node-2] [INFO] [1797347947.982141835] [object_pose_node]: phone: t=(-0.210, -0.128, +1.214) m  reproj=18.7px
+[object_pose_node-2] [INFO] [1797347949.720173102] [object_pose_node]: phone: t=(-0.178, -0.089, +1.065) m  reproj=20.4px
+[object_pose_node-2] [INFO] [1797347951.562715460] [object_pose_node]: phone: t=(-0.184, -0.103, +1.076) m  reproj=20.0px
+[object_pose_node-2] [INFO] [1797347953.290765919] [object_pose_node]: phone: t=(-0.190, -0.114, +1.100) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797347955.292080995] [object_pose_node]: phone: t=(-0.189, -0.115, +1.100) m  reproj=20.3px
+[object_pose_node-2] [INFO] [1797347957.203181042] [object_pose_node]: phone: t=(-0.210, -0.128, +1.225) m  reproj=19.0px
+[object_pose_node-2] [INFO] [1797347958.926519159] [object_pose_node]: phone: t=(-0.226, -0.140, +1.338) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797348448.595433755] [object_pose_node]: phone: t=(-0.226, -0.139, +1.352) m  reproj=17.3px
+[object_pose_node-2] [INFO] [1797348451.008439328] [object_pose_node]: phone: t=(-0.206, -0.131, +1.220) m  reproj=20.3px
+[object_pose_node-2] [INFO] [1797348452.984630299] [object_pose_node]: phone: t=(-0.195, -0.123, +1.153) m  reproj=20.1px
+[object_pose_node-2] [INFO] [1797348455.143535521] [object_pose_node]: phone: t=(-0.219, -0.151, +1.353) m  reproj=14.5px
+[object_pose_node-2] [INFO] [1797348457.360213350] [object_pose_node]: phone: t=(-0.180, -0.097, +1.080) m  reproj=21.3px
+[object_pose_node-2] [INFO] [1797348459.171117342] [object_pose_node]: phone: t=(-0.194, -0.118, +1.146) m  reproj=19.0px
+[object_pose_node-2] [INFO] [1797348461.125435458] [object_pose_node]: phone: t=(-0.189, -0.116, +1.085) m  reproj=20.6px
+[object_pose_node-2] [INFO] [1797348463.213973123] [object_pose_node]: phone: t=(-0.165, -0.079, +0.932) m  reproj=23.5px
+[object_pose_node-2] [INFO] [1797348464.954825537] [object_pose_node]: phone: t=(-0.182, -0.108, +1.063) m  reproj=19.3px
+[object_pose_node-2] [INFO] [1797348466.745966430] [object_pose_node]: phone: t=(-0.191, -0.123, +1.152) m  reproj=18.0px
+[object_pose_node-2] [INFO] [1797348468.839364972] [object_pose_node]: phone: t=(-0.196, -0.129, +1.175) m  reproj=19.0px
+[object_pose_node-2] [INFO] [1797348470.693827453] [object_pose_node]: phone: t=(-0.201, -0.137, +1.229) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797348544.421869431] [object_pose_node]: phone: t=(-0.294, -0.328, +1.903) m  reproj=9.4px
+[object_pose_node-2] [INFO] [1797348546.587128204] [object_pose_node]: phone: t=(-0.207, -0.167, +1.292) m  reproj=21.9px
+[object_pose_node-2] [INFO] [1797348548.426316069] [object_pose_node]: phone: t=(-0.226, -0.157, +1.367) m  reproj=19.3px
+[object_pose_node-2] [INFO] [1797348550.474998544] [object_pose_node]: phone: t=(-0.228, -0.148, +1.355) m  reproj=17.6px
+[object_pose_node-2] [INFO] [1797348552.473362356] [object_pose_node]: phone: t=(-0.227, -0.155, +1.391) m  reproj=15.1px
+[object_pose_node-2] [INFO] [1797348943.668283293] [object_pose_node]: phone: t=(-0.226, -0.146, +1.374) m  reproj=18.7px
+[object_pose_node-2] [INFO] [1797348945.897687638] [object_pose_node]: phone: t=(-0.225, -0.141, +1.358) m  reproj=18.6px
+[object_pose_node-2] [INFO] [1797348948.063773653] [object_pose_node]: phone: t=(-0.227, -0.155, +1.411) m  reproj=15.6px
+[object_pose_node-2] [INFO] [1797348950.400946475] [object_pose_node]: phone: t=(-0.222, -0.143, +1.342) m  reproj=18.7px
+[object_pose_node-2] [INFO] [1797348952.386342779] [object_pose_node]: phone: t=(-0.224, -0.141, +1.350) m  reproj=18.3px
+[object_pose_node-2] [INFO] [1797348954.393845622] [object_pose_node]: phone: t=(-0.229, -0.141, +1.359) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797348956.800921411] [object_pose_node]: phone: t=(-0.227, -0.142, +1.346) m  reproj=19.1px
+[object_pose_node-2] [INFO] [1797348958.774502556] [object_pose_node]: phone: t=(-0.229, -0.144, +1.374) m  reproj=18.2px
+[object_pose_node-2] [INFO] [1797348960.631254388] [object_pose_node]: phone: t=(-0.227, -0.140, +1.330) m  reproj=19.0px
+[object_pose_node-2] [INFO] [1797348962.738065699] [object_pose_node]: phone: t=(-0.222, -0.136, +1.304) m  reproj=19.4px
+[object_pose_node-2] [INFO] [1797348964.514671704] [object_pose_node]: phone: t=(-0.217, -0.134, +1.286) m  reproj=18.4px
+[object_pose_node-2] [INFO] [1797348966.357038087] [object_pose_node]: phone: t=(-0.218, -0.133, +1.282) m  reproj=19.5px
+[object_pose_node-2] [INFO] [1797348968.478189959] [object_pose_node]: phone: t=(-0.222, -0.136, +1.302) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797348970.626850500] [object_pose_node]: phone: t=(-0.227, -0.144, +1.369) m  reproj=18.4px
+[object_pose_node-2] [INFO] [1797348972.569822470] [object_pose_node]: phone: t=(-0.227, -0.141, +1.355) m  reproj=18.1px
+[object_pose_node-2] [INFO] [1797348974.707414622] [object_pose_node]: phone: t=(-0.226, -0.140, +1.340) m  reproj=18.7px
+[object_pose_node-2] [INFO] [1797348976.481509225] [object_pose_node]: phone: t=(-0.180, -0.089, +1.054) m  reproj=22.1px
+[object_pose_node-2] [INFO] [1797348978.306683873] [object_pose_node]: phone: t=(-0.204, -0.117, +1.191) m  reproj=19.1px
+[object_pose_node-2] [INFO] [1797348980.310104552] [object_pose_node]: phone: t=(-0.221, -0.134, +1.321) m  reproj=18.2px
+[object_pose_node-2] [INFO] [1797348982.240071781] [object_pose_node]: phone: t=(-0.211, -0.137, +1.292) m  reproj=17.7px
+[object_pose_node-2] [INFO] [1797348984.229431009] [object_pose_node]: phone: t=(-0.222, -0.151, +1.376) m  reproj=16.5px
+[object_pose_node-2] [INFO] [1797348986.162458430] [object_pose_node]: phone: t=(-0.219, -0.140, +1.326) m  reproj=18.8px
+[object_pose_node-2] [INFO] [1797348987.965618316] [object_pose_node]: phone: t=(-0.221, -0.137, +1.311) m  reproj=19.8px
+[object_pose_node-2] [INFO] [1797348989.792302597] [object_pose_node]: phone: t=(-0.220, -0.136, +1.311) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797348992.027375089] [object_pose_node]: phone: t=(-0.222, -0.137, +1.316) m  reproj=18.2px
+[object_pose_node-2] [INFO] [1797348994.125119343] [object_pose_node]: phone: t=(-0.218, -0.135, +1.295) m  reproj=19.0px
+[object_pose_node-2] [INFO] [1797348996.054254544] [object_pose_node]: phone: t=(-0.216, -0.132, +1.275) m  reproj=19.2px
+[object_pose_node-2] [INFO] [1797348998.133625000] [object_pose_node]: phone: t=(-0.221, -0.135, +1.303) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797349082.996698742] [object_pose_node]: phone: t=(-0.220, -0.136, +1.302) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797349085.529208250] [object_pose_node]: phone: t=(-0.197, -0.119, +1.147) m  reproj=20.6px
+[object_pose_node-2] [INFO] [1797349096.574669972] [object_pose_node]: phone: t=(-0.179, -0.089, +1.054) m  reproj=11.9px
+[object_pose_node-2] [INFO] [1797350154.415321504] [object_pose_node]: phone: t=(-0.074, -0.025, +1.425) m  reproj=18.1px
+[object_pose_node-2] [INFO] [1797350156.361413701] [object_pose_node]: phone: t=(-0.053, -0.024, +1.563) m  reproj=7.9px
+[object_pose_node-2] [INFO] [1797350232.282557943] [object_pose_node]: phone: t=(-0.093, -0.144, +1.552) m  reproj=9.3px
+[object_pose_node-2] [INFO] [1797350290.241004856] [object_pose_node]: phone: t=(-0.184, -0.237, +1.655) m  reproj=10.9px
+[object_pose_node-2] [INFO] [1797350301.338719199] [object_pose_node]: water_bottle: t=(-0.115, -0.062, +0.483) m  reproj=18.1px
+[object_pose_node-2] [INFO] [1797350303.682435719] [object_pose_node]: water_bottle: t=(-0.135, -0.078, +0.587) m  reproj=18.4px
+[object_pose_node-2] [INFO] [1797350312.693563717] [object_pose_node]: water_bottle: t=(-0.125, -0.074, +0.545) m  reproj=19.5px
+[object_pose_node-2] [INFO] [1797350316.513988626] [object_pose_node]: water_bottle: t=(-0.110, -0.063, +0.471) m  reproj=22.1px
+[object_pose_node-2] [INFO] [1797350318.366795770] [object_pose_node]: water_bottle: t=(-0.105, -0.059, +0.457) m  reproj=21.7px
+[object_pose_node-2] [INFO] [1797350326.988351144] [object_pose_node]: water_bottle: t=(-0.102, -0.056, +0.425) m  reproj=23.3px
+[object_pose_node-2] [INFO] [1797350328.787284271] [object_pose_node]: mug: t=(+0.492, +0.025, +1.538) m  reproj=14.4px
+[object_pose_node-2] [INFO] [1797350426.903688813] [object_pose_node]: phone: t=(-0.200, -0.005, +1.282) m  reproj=10.0px
+[object_pose_node-2] [INFO] [1797350429.081381586] [object_pose_node]: phone: t=(-0.243, -0.114, +1.631) m  reproj=16.2px
+[object_pose_node-2] [INFO] [1797350431.609693354] [object_pose_node]: phone: t=(-0.239, -0.142, +1.600) m  reproj=18.0px
+[object_pose_node-2] [INFO] [1797350434.000760028] [object_pose_node]: phone: t=(-0.243, -0.158, +1.607) m  reproj=17.5px
+[object_pose_node-2] [INFO] [1797350435.847743459] [object_pose_node]: phone: t=(-0.244, -0.179, +1.666) m  reproj=14.8px
+[object_pose_node-2] [INFO] [1797350437.864662459] [object_pose_node]: phone: t=(-0.238, -0.171, +1.627) m  reproj=16.8px
+[object_pose_node-2] [INFO] [1797350440.255543475] [object_pose_node]: phone: t=(-0.235, -0.165, +1.568) m  reproj=17.6px
+[object_pose_node-2] [INFO] [1797350442.551798519] [object_pose_node]: phone: t=(-0.250, -0.173, +1.690) m  reproj=17.2px
+[object_pose_node-2] [INFO] [1797350445.238631538] [object_pose_node]: phone: t=(-0.246, -0.172, +1.638) m  reproj=17.9px
+[object_pose_node-2] [INFO] [1797350447.123053186] [object_pose_node]: phone: t=(-0.251, -0.189, +1.718) m  reproj=13.7px
+[object_pose_node-2] [INFO] [1797350448.873493999] [object_pose_node]: phone: t=(-0.248, -0.182, +1.708) m  reproj=16.8px
+[object_pose_node-2] [INFO] [1797350450.930805596] [object_pose_node]: phone: t=(-0.254, -0.179, +1.709) m  reproj=16.8px
+[object_pose_node-2] [INFO] [1797350452.412579650] [object_pose_node]: phone: t=(-0.248, -0.173, +1.666) m  reproj=16.3px
+[object_pose_node-2] [INFO] [1797350454.207427215] [object_pose_node]: phone: t=(-0.244, -0.182, +1.654) m  reproj=15.0px
+[object_pose_node-2] [INFO] [1797350455.941557622] [object_pose_node]: phone: t=(-0.250, -0.189, +1.770) m  reproj=16.3px
+[object_pose_node-2] [INFO] [1797350458.359306597] [object_pose_node]: phone: t=(-0.250, -0.177, +1.675) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797350460.647946434] [object_pose_node]: phone: t=(-0.255, -0.187, +1.775) m  reproj=16.2px
+[object_pose_node-2] [INFO] [1797350463.186046526] [object_pose_node]: phone: t=(-0.242, -0.168, +1.611) m  reproj=18.2px
+[object_pose_node-2] [INFO] [1797350465.456499404] [object_pose_node]: phone: t=(-0.251, -0.172, +1.643) m  reproj=16.8px
+[object_pose_node-2] [INFO] [1797350467.849915127] [object_pose_node]: phone: t=(-0.245, -0.165, +1.598) m  reproj=17.4px
+[object_pose_node-2] [INFO] [1797350470.037748268] [object_pose_node]: phone: t=(-0.241, -0.161, +1.544) m  reproj=18.2px
+[object_pose_node-2] [INFO] [1797350472.595620733] [object_pose_node]: phone: t=(-0.240, -0.161, +1.544) m  reproj=17.2px
+[object_pose_node-2] [INFO] [1797350474.651212570] [object_pose_node]: phone: t=(-0.239, -0.160, +1.546) m  reproj=18.0px
+[object_pose_node-2] [INFO] [1797350476.446792043] [object_pose_node]: phone: t=(-0.242, -0.163, +1.573) m  reproj=17.8px
+[object_pose_node-2] [INFO] [1797350478.183291357] [object_pose_node]: phone: t=(-0.243, -0.166, +1.594) m  reproj=17.7px
+[object_pose_node-2] [INFO] [1797350480.068582148] [object_pose_node]: phone: t=(-0.242, -0.165, +1.569) m  reproj=18.0px
+[object_pose_node-2] [INFO] [1797350481.696672421] [object_pose_node]: phone: t=(-0.258, -0.179, +1.717) m  reproj=18.0px
+[object_pose_node-2] [INFO] [1797350483.331905925] [object_pose_node]: phone: t=(-0.253, -0.172, +1.641) m  reproj=17.7px
+[object_pose_node-2] [INFO] [1797350485.220353231] [object_pose_node]: phone: t=(-0.242, -0.177, +1.619) m  reproj=15.0px
+[object_pose_node-2] [INFO] [1797350486.663619563] [object_pose_node]: phone: t=(-0.255, -0.185, +1.730) m  reproj=16.8px
+[object_pose_node-2] [INFO] [1797350488.745573306] [object_pose_node]: phone: t=(-0.255, -0.177, +1.675) m  reproj=18.0px
+[object_pose_node-2] [INFO] [1797350491.279538198] [object_pose_node]: phone: t=(-0.257, -0.182, +1.713) m  reproj=18.0px
+[object_pose_node-2] [INFO] [1797350492.764418980] [object_pose_node]: phone: t=(-0.253, -0.179, +1.696) m  reproj=16.6px
+[object_pose_node-2] [INFO] [1797350494.319153228] [object_pose_node]: phone: t=(-0.260, -0.187, +1.761) m  reproj=16.4px
+[object_pose_node-2] [INFO] [1797350496.134842423] [object_pose_node]: phone: t=(-0.248, -0.182, +1.707) m  reproj=17.0px
+[object_pose_node-2] [INFO] [1797350497.643324524] [object_pose_node]: phone: t=(-0.247, -0.173, +1.648) m  reproj=17.3px
+[object_pose_node-2] [INFO] [1797350499.322772704] [object_pose_node]: phone: t=(-0.252, -0.191, +1.739) m  reproj=14.0px
+[object_pose_node-2] [INFO] [1797350500.784849026] [object_pose_node]: phone: t=(-0.249, -0.182, +1.709) m  reproj=16.8px
+[object_pose_node-2] [INFO] [1797350502.748414870] [object_pose_node]: phone: t=(-0.240, -0.163, +1.545) m  reproj=18.8px
+[object_pose_node-2] [INFO] [1797350504.362253656] [object_pose_node]: phone: t=(-0.232, -0.160, +1.527) m  reproj=18.9px
+[object_pose_node-2] [INFO] [1797350505.969836490] [object_pose_node]: phone: t=(-0.231, -0.156, +1.499) m  reproj=18.1px
+[object_pose_node-2] [INFO] [1797350507.816339923] [object_pose_node]: phone: t=(-0.232, -0.156, +1.503) m  reproj=17.6px
+[object_pose_node-2] [INFO] [1797350509.450376629] [object_pose_node]: phone: t=(-0.239, -0.163, +1.561) m  reproj=17.6px
+[object_pose_node-2] [INFO] [1797350510.926225097] [object_pose_node]: phone: t=(-0.249, -0.175, +1.681) m  reproj=17.3px
+[object_pose_node-2] [INFO] [1797350512.364254437] [object_pose_node]: phone: t=(-0.252, -0.177, +1.713) m  reproj=16.8px
+[object_pose_node-2] [INFO] [1797350514.293252549] [object_pose_node]: phone: t=(-0.241, -0.163, +1.598) m  reproj=18.2px
+[object_pose_node-2] [INFO] [1797350515.913805754] [object_pose_node]: phone: t=(-0.244, -0.165, +1.584) m  reproj=17.5px
+[object_pose_node-2] [INFO] [1797350517.450426732] [object_pose_node]: phone: t=(-0.232, -0.155, +1.478) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797350519.325545772] [object_pose_node]: phone: t=(-0.233, -0.156, +1.488) m  reproj=18.0px
+[object_pose_node-2] [INFO] [1797350520.889685029] [object_pose_node]: phone: t=(-0.248, -0.168, +1.601) m  reproj=18.1px
+[object_pose_node-2] [INFO] [1797350522.453247275] [object_pose_node]: phone: t=(-0.245, -0.180, +1.630) m  reproj=14.8px
+[object_pose_node-2] [INFO] [1797350525.939454011] [object_pose_node]: phone: t=(-0.224, -0.288, +2.065) m  reproj=10.1px
+[object_pose_node-2] [INFO] [1797350527.424892962] [object_pose_node]: phone: t=(-0.211, -0.326, +2.309) m  reproj=7.8px
+[object_pose_node-2] [INFO] [1797350529.077217110] [object_pose_node]: phone: t=(-0.189, -0.339, +2.340) m  reproj=6.5px
+[object_pose_node-2] [INFO] [1797350530.945982045] [object_pose_node]: phone: t=(-0.193, -0.365, +2.458) m  reproj=13.0px
+[object_pose_node-2] [INFO] [1797350532.544196168] [object_pose_node]: phone: t=(-0.179, -0.364, +2.381) m  reproj=10.7px
+[object_pose_node-2] [INFO] [1797350534.081367951] [object_pose_node]: phone: t=(-0.209, -0.404, +2.598) m  reproj=9.4px
+[object_pose_node-2] [INFO] [1797350535.952050617] [object_pose_node]: phone: t=(-0.214, -0.420, +2.673) m  reproj=10.1px
+[object_pose_node-2] [INFO] [1797350537.685188200] [object_pose_node]: phone: t=(-0.294, -0.533, +3.487) m  reproj=7.4px
+[object_pose_node-2] [INFO] [1797350539.306547341] [object_pose_node]: phone: t=(-0.252, -0.466, +3.001) m  reproj=9.1px
+[object_pose_node-2] [INFO] [1797350541.484394072] [object_pose_node]: phone: t=(-0.278, -0.479, +3.310) m  reproj=4.8px
+[object_pose_node-2] [INFO] [1797350544.529839008] [object_pose_node]: phone: t=(-0.241, -0.449, +2.991) m  reproj=8.8px
+[object_pose_node-2] [INFO] [1797350549.526620995] [object_pose_node]: phone: t=(-0.260, -0.490, +3.199) m  reproj=6.6px
+[object_pose_node-2] [INFO] [1797350551.149897278] [object_pose_node]: phone: t=(-0.226, -0.446, +2.851) m  reproj=8.8px
+[object_pose_node-2] [INFO] [1797350552.896562746] [object_pose_node]: phone: t=(-0.287, -0.538, +3.518) m  reproj=5.8px
+[object_pose_node-2] [INFO] [1797350554.680475304] [object_pose_node]: phone: t=(-0.266, -0.506, +3.311) m  reproj=7.7px
+[object_pose_node-2] [INFO] [1797350563.859706764] [object_pose_node]: phone: t=(-0.273, -0.513, +3.333) m  reproj=6.9px
+[object_pose_node-2] [INFO] [1797350565.818792286] [object_pose_node]: phone: t=(-0.236, -0.463, +2.950) m  reproj=7.7px
+[object_pose_node-2] [INFO] [1797350567.521794552] [object_pose_node]: phone: t=(-0.263, -0.492, +3.181) m  reproj=7.0px
+[object_pose_node-2] [INFO] [1797350569.105336202] [object_pose_node]: phone: t=(-0.436, -0.650, +4.844) m  reproj=3.4px
+[object_pose_node-2] [INFO] [1797350571.126057330] [object_pose_node]: phone: t=(-0.573, -0.865, +6.411) m  reproj=2.5px
+[object_pose_node-2] [INFO] [1797350573.001798098] [object_pose_node]: phone: t=(-0.450, -0.718, +5.196) m  reproj=3.4px
+[object_pose_node-2] [INFO] [1797350577.680217593] [object_pose_node]: phone: t=(-0.319, -0.550, +3.782) m  reproj=10.6px
+[object_pose_node-2] [INFO] [1797350579.821310023] [object_pose_node]: phone: t=(-0.283, -0.532, +3.532) m  reproj=8.7px
+[object_pose_node-2] [INFO] [1797350581.282489823] [object_pose_node]: phone: t=(-0.279, -0.540, +3.525) m  reproj=7.7px
+[object_pose_node-2] [INFO] [1797350584.566780370] [object_pose_node]: phone: t=(-0.255, -0.492, +3.228) m  reproj=10.9px
+[object_pose_node-2] [INFO] [1797350589.432156782] [object_pose_node]: phone: t=(-0.274, -0.516, +3.353) m  reproj=7.9px
+[object_pose_node-2] [INFO] [1797350603.019443375] [object_pose_node]: phone: t=(-0.161, -0.341, +2.184) m  reproj=7.5px
+[object_pose_node-2] [INFO] [1797350609.397342199] [object_pose_node]: phone: t=(-0.431, -0.669, +4.955) m  reproj=3.6px
+[object_pose_node-2] [INFO] [1797350611.340928483] [object_pose_node]: phone: t=(-0.353, -0.586, +4.262) m  reproj=4.4px
+[object_pose_node-2] [INFO] [1797350612.956850153] [object_pose_node]: phone: t=(-0.247, -0.445, +3.164) m  reproj=6.9px
+[object_pose_node-2] [INFO] [1797350617.843403847] [object_pose_node]: phone: t=(-0.288, -0.280, +3.188) m  reproj=7.2px
+[object_pose_node-2] [INFO] [1797350625.346183551] [object_pose_node]: phone: t=(-0.268, -0.370, +3.956) m  reproj=2.8px
+[object_pose_node-2] [INFO] [1797350627.059460722] [object_pose_node]: phone: t=(-0.235, -0.381, +3.866) m  reproj=4.2px
+[object_pose_node-2] [INFO] [1797350628.778258506] [object_pose_node]: phone: t=(-0.290, -0.476, +4.816) m  reproj=1.9px
+[object_pose_node-2] [INFO] [1797350636.813623925] [object_pose_node]: water_bottle: t=(-0.141, +0.053, +0.720) m  reproj=3.0px
+[object_pose_node-2] [INFO] [1797350638.527805574] [object_pose_node]: water_bottle: t=(-0.171, +0.105, +0.908) m  reproj=1.4px
+[object_pose_node-2] [INFO] [1797350641.679813989] [object_pose_node]: water_bottle: t=(-0.168, +0.121, +0.927) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797350643.436852681] [object_pose_node]: water_bottle: t=(-0.183, +0.133, +1.003) m  reproj=1.5px
+[object_pose_node-2] [INFO] [1797350645.298531236] [object_pose_node]: water_bottle: t=(-0.190, +0.135, +1.041) m  reproj=2.1px
+[object_pose_node-2] [INFO] [1797350650.166756182] [object_pose_node]: water_bottle: t=(-0.200, +0.140, +1.085) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797350651.765238165] [object_pose_node]: water_bottle: t=(-0.178, +0.132, +0.981) m  reproj=1.3px
+[object_pose_node-2] [INFO] [1797350653.275091406] [object_pose_node]: water_bottle: t=(-0.215, +0.147, +1.162) m  reproj=1.3px
+[object_pose_node-2] [INFO] [1797350655.285412390] [object_pose_node]: water_bottle: t=(-0.220, +0.148, +1.193) m  reproj=1.5px
+[object_pose_node-2] [INFO] [1797350656.875255551] [object_pose_node]: water_bottle: t=(-0.198, +0.140, +1.094) m  reproj=1.5px
+[object_pose_node-2] [INFO] [1797350658.431311726] [object_pose_node]: water_bottle: t=(-0.185, +0.135, +1.026) m  reproj=0.7px
+[object_pose_node-2] [INFO] [1797350661.580329061] [object_pose_node]: water_bottle: t=(-0.177, +0.132, +0.983) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797350663.187318925] [object_pose_node]: water_bottle: t=(-0.224, +0.150, +1.233) m  reproj=1.2px
+[object_pose_node-2] [INFO] [1797350664.846530029] [object_pose_node]: phone: t=(-0.299, -0.491, +5.000) m  reproj=2.3px
+[object_pose_node-2] [INFO] [1797350688.760374914] [object_pose_node]: water_bottle: t=(-0.253, +0.158, +1.315) m  reproj=0.7px
+[object_pose_node-2] [INFO] [1797350694.005588384] [object_pose_node]: water_bottle: t=(-0.198, +0.136, +1.069) m  reproj=1.1px
+[object_pose_node-2] [INFO] [1797350697.505489388] [object_pose_node]: water_bottle: t=(-0.177, +0.128, +0.990) m  reproj=1.6px
+[object_pose_node-2] [INFO] [1797350699.267022284] [object_pose_node]: phone: t=(-0.222, -0.405, +4.030) m  reproj=2.2px
+[object_pose_node-2] [INFO] [1797350701.528918187] [object_pose_node]: water_bottle: t=(-0.207, +0.143, +1.165) m  reproj=1.4px
+[object_pose_node-2] [INFO] [1797350703.274703418] [object_pose_node]: phone: t=(-0.206, -0.392, +3.870) m  reproj=3.6px
+[object_pose_node-2] [INFO] [1797350704.873195679] [object_pose_node]: water_bottle: t=(-0.211, +0.143, +1.180) m  reproj=1.9px
+[object_pose_node-2] [INFO] [1797350706.772397809] [object_pose_node]: water_bottle: t=(-0.199, +0.138, +1.119) m  reproj=1.1px
+[object_pose_node-2] [INFO] [1797350708.596759795] [object_pose_node]: water_bottle: t=(-0.194, +0.138, +1.086) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797350710.192862725] [object_pose_node]: water_bottle: t=(-0.213, +0.145, +1.198) m  reproj=0.7px
+[object_pose_node-2] [INFO] [1797350716.573558856] [object_pose_node]: phone: t=(-0.189, -0.044, +1.983) m  reproj=9.0px
+[object_pose_node-2] [INFO] [1797350718.346556374] [object_pose_node]: phone: t=(-0.182, +0.076, +1.230) m  reproj=2.9px
+[object_pose_node-2] [INFO] [1797350719.983763860] [object_pose_node]: phone: t=(-0.219, -0.045, +1.528) m  reproj=13.6px
+[object_pose_node-2] [INFO] [1797350721.484768856] [object_pose_node]: phone: t=(-0.216, +0.085, +1.171) m  reproj=9.2px
+[object_pose_node-2] [INFO] [1797350723.111822486] [object_pose_node]: phone: t=(-0.203, +0.130, +1.072) m  reproj=7.7px
+[object_pose_node-2] [INFO] [1797350725.068406135] [object_pose_node]: phone: t=(-0.213, +0.157, +1.007) m  reproj=10.2px
+[object_pose_node-2] [INFO] [1797350726.747505998] [object_pose_node]: phone: t=(-0.205, +0.159, +1.016) m  reproj=8.5px
+[object_pose_node-2] [INFO] [1797350728.093378216] [object_pose_node]: phone: t=(-0.209, +0.167, +0.960) m  reproj=9.7px
+[object_pose_node-2] [INFO] [1797350729.946224672] [object_pose_node]: phone: t=(-0.213, +0.171, +0.952) m  reproj=11.4px
+[object_pose_node-2] [INFO] [1797350731.588114928] [object_pose_node]: phone: t=(-0.212, +0.007, +1.243) m  reproj=14.9px
+[object_pose_node-2] [INFO] [1797350733.230862682] [object_pose_node]: phone: t=(-0.216, +0.108, +1.080) m  reproj=10.6px
+[object_pose_node-2] [INFO] [1797350735.357091981] [object_pose_node]: phone: t=(-0.217, +0.148, +1.005) m  reproj=11.1px
+[object_pose_node-2] [INFO] [1797350736.780141401] [object_pose_node]: phone: t=(-0.237, -0.020, +1.479) m  reproj=13.4px
+[object_pose_node-2] [INFO] [1797350738.409748822] [object_pose_node]: phone: t=(-0.212, +0.087, +1.200) m  reproj=8.2px
+[object_pose_node-2] [INFO] [1797350740.043036345] [object_pose_node]: phone: t=(-0.214, +0.139, +1.049) m  reproj=10.3px
+[object_pose_node-2] [INFO] [1797350741.713642282] [object_pose_node]: phone: t=(-0.194, +0.150, +0.869) m  reproj=3.1px
+[object_pose_node-2] [INFO] [1797350744.829815960] [object_pose_node]: phone: t=(-0.277, -0.064, +2.115) m  reproj=5.5px
+[object_pose_node-2] [INFO] [1797350746.794874734] [object_pose_node]: phone: t=(-0.321, -0.161, +2.692) m  reproj=12.2px
+[object_pose_node-2] [INFO] [1797350748.436825570] [object_pose_node]: phone: t=(-0.301, -0.169, +2.561) m  reproj=17.2px
+[object_pose_node-2] [INFO] [1797350766.334269551] [object_pose_node]: phone: t=(-0.340, -0.207, +2.910) m  reproj=15.7px
+[object_pose_node-2] [INFO] [1797350768.538999599] [object_pose_node]: phone: t=(-0.360, -0.226, +3.070) m  reproj=11.9px
+[object_pose_node-2] [INFO] [1797350772.333262564] [object_pose_node]: phone: t=(-0.401, -0.265, +3.496) m  reproj=14.6px
+[object_pose_node-2] [INFO] [1797350774.387691775] [object_pose_node]: phone: t=(-0.407, -0.267, +3.526) m  reproj=12.8px
+[object_pose_node-2] [INFO] [1797350776.368927500] [object_pose_node]: phone: t=(-0.390, -0.250, +3.297) m  reproj=9.1px
+[object_pose_node-2] [INFO] [1797350778.129745465] [object_pose_node]: phone: t=(-0.366, -0.240, +3.084) m  reproj=10.2px
+[object_pose_node-2] [INFO] [1797350780.078368813] [object_pose_node]: phone: t=(-0.374, -0.241, +3.193) m  reproj=14.3px
+[object_pose_node-2] [INFO] [1797350781.810448856] [object_pose_node]: phone: t=(-0.326, -0.177, +2.685) m  reproj=8.7px
+[object_pose_node-2] [INFO] [1797350783.774914378] [object_pose_node]: phone: t=(-0.312, -0.155, +2.504) m  reproj=9.2px
+[object_pose_node-2] [INFO] [1797350785.643402204] [object_pose_node]: phone: t=(-0.346, -0.202, +2.847) m  reproj=12.5px
+[object_pose_node-2] [INFO] [1797350787.497263675] [object_pose_node]: phone: t=(-0.326, -0.173, +2.710) m  reproj=8.1px
+[object_pose_node-2] [INFO] [1797350789.918664195] [object_pose_node]: phone: t=(-0.367, -0.222, +3.115) m  reproj=11.3px
+[object_pose_node-2] [INFO] [1797350846.936666070] [object_pose_node]: phone: t=(-0.364, -0.226, +3.076) m  reproj=11.0px
+[object_pose_node-2] [INFO] [1797350868.247281681] [object_pose_node]: phone: t=(-0.258, -0.698, +3.832) m  reproj=7.2px
+[object_pose_node-2] [INFO] [1797350937.647397986] [object_pose_node]: phone: t=(-0.281, -0.153, +2.424) m  reproj=4.5px
+[rviz2-3] The X11 connection broke (error 1). Did the X11 server die?
+[rviz2-3] Warning: class_loader.ClassLoader: SEVERE WARNING!!! Attempting to unload library while objects created by this loader exist in the heap! You should delete your objects before attempting to unload the library or destroying the ClassLoader. The library will NOT be unloaded.
+[rviz2-3]          at line 127 in ./src/class_loader.cpp
+[ERROR] [rviz2-3]: process has died [pid 721, exit code 1, cmd '/opt/ros/jazzy/lib/rviz2/rviz2 -d /ws/src/vision_pose/rviz/pose_demo.rviz --ros-args'].
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-15-16-38-28-447803-pde3802-pi13-715
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [719]
+[INFO] [object_pose_node-2]: process started with pid [720]
+[INFO] [rviz2-3]: process started with pid [721]
+[static_transform_publisher-1] [INFO] [1797352710.748874824] [static_transform_publisher_CTiDnGDTuK7ZEMsa]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('-0.500000', '0.500002', '-0.500000', '0.499998')
+[static_transform_publisher-1] from 'camera_link' to 'camera_optical_frame'
+[rviz2-3] Authorization required, but no authorization protocol specified
+[rviz2-3] 
+[rviz2-3] qt.qpa.xcb: could not connect to display :0
+[rviz2-3] qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
+[rviz2-3] This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+[rviz2-3] 
+[rviz2-3] Available platform plugins are: eglfs, linuxfb, minimal, minimalegl, offscreen, vnc, xcb.
+[rviz2-3] 
+[ERROR] [rviz2-3]: process has died [pid 721, exit code -6, cmd '/opt/ros/jazzy/lib/rviz2/rviz2 -d /ws/src/vision_pose/rviz/pose_demo.rviz --ros-args'].
+[object_pose_node-2] [INFO] [1797352714.758180973] [object_pose_node]: Loaded config /ws/src/vision_pose/config/objects.yaml
+[object_pose_node-2] [INFO] [1797352715.351642038] [object_pose_node]: Camera open at 640x480
+[object_pose_node-2] [INFO] [1797352727.636270963] [object_pose_node]: Keypoint model loaded: /ws/models/best_ncnn_model/
+[object_pose_node-2] Loading /ws/models/best_ncnn_model/ for NCNN inference...
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-15-16-41-53-840804-pde3802-pi13-715
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [718]
+[INFO] [object_pose_node-2]: process started with pid [719]
+[INFO] [rviz2-3]: process started with pid [720]
+[static_transform_publisher-1] [INFO] [1797352914.842206032] [static_transform_publisher_oSg5uRESkv2EYX41]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('-0.500000', '0.500002', '-0.500000', '0.499998')
+[static_transform_publisher-1] from 'camera_link' to 'camera_optical_frame'
+[rviz2-3] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+[object_pose_node-2] [INFO] [1797352920.225642656] [object_pose_node]: Loaded config /ws/src/vision_pose/config/objects.yaml
+[object_pose_node-2] [INFO] [1797352920.839396303] [object_pose_node]: Camera open at 640x480
+[rviz2-3] [INFO] [1797352921.944680078] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-3] [INFO] [1797352921.945852322] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[rviz2-3] [INFO] [1797352924.481190759] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-3] [INFO] [1797352933.188900510] [rviz2]: Stereo is NOT SUPPORTED
+[object_pose_node-2] [INFO] [1797352939.593838055] [object_pose_node]: Keypoint model loaded: /ws/models/best_ncnn_model/
+[object_pose_node-2] Loading /ws/models/best_ncnn_model/ for NCNN inference...
+[object_pose_node-2] [INFO] [1797353007.657388063] [object_pose_node]: phone: t=(+0.217, +0.150, +1.275) m  reproj=20.0px
+[object_pose_node-2] [INFO] [1797353009.343318188] [object_pose_node]: phone: t=(+0.272, +0.136, +1.359) m  reproj=23.8px
+[object_pose_node-2] [INFO] [1797353010.973217555] [object_pose_node]: phone: t=(+0.392, +0.131, +1.739) m  reproj=12.7px
+[object_pose_node-2] [INFO] [1797353013.380116671] [object_pose_node]: phone: t=(+0.562, +0.143, +2.219) m  reproj=22.6px
+[object_pose_node-2] [INFO] [1797353016.624857862] [object_pose_node]: phone: t=(+0.503, +0.064, +1.803) m  reproj=18.2px
+[object_pose_node-2] [INFO] [1797353018.277606830] [object_pose_node]: phone: t=(+0.432, +0.085, +1.526) m  reproj=22.7px
+[object_pose_node-2] [INFO] [1797353020.166243032] [object_pose_node]: phone: t=(+0.543, +0.086, +1.900) m  reproj=6.6px
+[object_pose_node-2] [INFO] [1797353021.782314979] [object_pose_node]: phone: t=(+0.549, +0.071, +1.856) m  reproj=18.7px
+[object_pose_node-2] [INFO] [1797353023.564434961] [object_pose_node]: phone: t=(+0.510, +0.086, +1.765) m  reproj=12.6px
+[object_pose_node-2] [INFO] [1797353025.126117401] [object_pose_node]: phone: t=(+0.485, +0.101, +1.682) m  reproj=11.5px
+[object_pose_node-2] [INFO] [1797353057.134194050] [object_pose_node]: water_bottle: t=(-0.004, +0.017, +0.302) m  reproj=20.9px
+[object_pose_node-2] [INFO] [1797353058.713130915] [object_pose_node]: water_bottle: t=(-0.012, +0.027, +0.322) m  reproj=22.3px
+[object_pose_node-2] [INFO] [1797353060.263734844] [object_pose_node]: mug: t=(+0.626, -0.530, +2.571) m  reproj=11.1px
+[object_pose_node-2] [INFO] [1797353061.919847320] [object_pose_node]: mug: t=(+0.498, -0.470, +2.029) m  reproj=8.5px
+[object_pose_node-2] [INFO] [1797353063.889014115] [object_pose_node]: mug: t=(+0.469, -0.434, +1.771) m  reproj=9.3px
+[object_pose_node-2] [INFO] [1797353065.783453929] [object_pose_node]: mug: t=(+0.610, -0.512, +2.108) m  reproj=9.5px
+[object_pose_node-2] [INFO] [1797353072.691152811] [object_pose_node]: mug: t=(+0.420, -0.416, +1.674) m  reproj=14.5px
+[object_pose_node-2] [INFO] [1797353076.023611462] [object_pose_node]: mug: t=(+0.019, -0.137, +1.328) m  reproj=18.4px
+[object_pose_node-2] [INFO] [1797353077.929547210] [object_pose_node]: mug: t=(-0.096, -0.011, +1.051) m  reproj=16.9px
+[object_pose_node-2] [INFO] [1797353079.665352709] [object_pose_node]: mug: t=(-0.141, +0.027, +0.968) m  reproj=18.0px
+[object_pose_node-2] [INFO] [1797353081.487929196] [object_pose_node]: mug: t=(-0.164, +0.038, +0.966) m  reproj=18.8px
+[object_pose_node-2] [INFO] [1797353083.260094949] [object_pose_node]: mug: t=(-0.165, +0.042, +0.985) m  reproj=16.9px
+[object_pose_node-2] [INFO] [1797353084.931717956] [object_pose_node]: mug: t=(-0.194, +0.043, +1.160) m  reproj=19.3px
+[object_pose_node-2] [INFO] [1797353086.699760650] [object_pose_node]: mug: t=(-0.243, +0.048, +1.809) m  reproj=13.9px
+[object_pose_node-2] [INFO] [1797353088.486225390] [object_pose_node]: mug: t=(-0.186, +0.068, +1.291) m  reproj=18.8px
+[object_pose_node-2] [INFO] [1797353090.204984149] [object_pose_node]: mug: t=(-0.132, +0.080, +1.154) m  reproj=12.6px
+[object_pose_node-2] [INFO] [1797353091.874928981] [object_pose_node]: mug: t=(-0.127, +0.090, +1.187) m  reproj=22.1px
+[object_pose_node-2] [INFO] [1797353093.715539522] [object_pose_node]: mug: t=(-0.127, +0.095, +1.177) m  reproj=20.0px
+[object_pose_node-2] [INFO] [1797353095.554219843] [object_pose_node]: mug: t=(-0.137, +0.101, +1.230) m  reproj=19.7px
+[object_pose_node-2] [INFO] [1797353097.155175087] [object_pose_node]: mug: t=(-0.122, +0.101, +1.114) m  reproj=18.2px
+[object_pose_node-2] [INFO] [1797353098.798044623] [object_pose_node]: mug: t=(-0.110, +0.102, +1.050) m  reproj=20.8px
+[object_pose_node-2] [INFO] [1797353100.814101276] [object_pose_node]: mug: t=(-0.101, +0.102, +0.972) m  reproj=19.1px
+[object_pose_node-2] [INFO] [1797353106.250479029] [object_pose_node]: mug: t=(-0.084, -0.016, +0.975) m  reproj=22.7px
+[object_pose_node-2] [INFO] [1797353109.496387953] [object_pose_node]: mug: t=(-0.087, -0.063, +0.878) m  reproj=19.7px
+[object_pose_node-2] [INFO] [1797353111.442914975] [object_pose_node]: mug: t=(-0.089, -0.082, +0.851) m  reproj=18.5px
+[object_pose_node-2] [INFO] [1797353113.439857777] [object_pose_node]: mug: t=(-0.090, -0.095, +0.866) m  reproj=16.0px
+[object_pose_node-2] [INFO] [1797353299.079915444] [object_pose_node]: mug: t=(-0.098, -0.103, +0.958) m  reproj=17.9px
+[object_pose_node-2] [INFO] [1797353302.969658710] [object_pose_node]: mug: t=(-0.091, -0.098, +0.837) m  reproj=19.0px
+[object_pose_node-2] [INFO] [1797353304.700558435] [object_pose_node]: mug: t=(-0.085, -0.096, +0.891) m  reproj=19.4px
+[object_pose_node-2] [INFO] [1797353308.446057325] [object_pose_node]: mug: t=(-0.094, -0.085, +0.852) m  reproj=21.8px
+[object_pose_node-2] [INFO] [1797353384.363651549] [object_pose_node]: mug: t=(-0.098, -0.095, +0.908) m  reproj=9.8px
+[object_pose_node-2] [INFO] [1797353401.254043872] [object_pose_node]: mug: t=(-0.101, -0.095, +0.897) m  reproj=17.8px
+[object_pose_node-2] [INFO] [1797353580.310188298] [object_pose_node]: mug: t=(-0.095, -0.099, +0.937) m  reproj=22.9px
+[object_pose_node-2] [INFO] [1797353588.252070287] [object_pose_node]: mug: t=(-0.090, -0.097, +0.927) m  reproj=19.5px
+[object_pose_node-2] [INFO] [1797353668.075869314] [object_pose_node]: mug: t=(-0.092, -0.093, +0.846) m  reproj=22.2px
+[object_pose_node-2] [INFO] [1797353942.353563324] [object_pose_node]: mug: t=(-0.100, -0.102, +0.941) m  reproj=22.5px
+[object_pose_node-2] [INFO] [1797354173.681321368] [object_pose_node]: mug: t=(-0.082, -0.087, +0.860) m  reproj=23.8px
+[object_pose_node-2] [INFO] [1797354175.641187509] [object_pose_node]: mug: t=(-0.085, -0.078, +0.800) m  reproj=17.4px
+[object_pose_node-2] [INFO] [1797354179.346717057] [object_pose_node]: mug: t=(-0.086, -0.074, +0.728) m  reproj=24.6px
+[object_pose_node-2] [INFO] [1797354236.352826821] [object_pose_node]: mug: t=(-0.110, -0.100, +0.987) m  reproj=19.8px
+[object_pose_node-2] [INFO] [1797354240.560201615] [object_pose_node]: mug: t=(-0.096, -0.087, +0.953) m  reproj=22.1px
+[object_pose_node-2] [INFO] [1797354253.055864082] [object_pose_node]: mug: t=(-0.087, -0.083, +0.902) m  reproj=23.2px
+[object_pose_node-2] [INFO] [1797354276.723598712] [object_pose_node]: mug: t=(-0.093, -0.079, +0.806) m  reproj=24.5px
+[object_pose_node-2] [INFO] [1797354290.138645935] [object_pose_node]: mug: t=(-0.091, -0.076, +0.764) m  reproj=17.1px
+[object_pose_node-2] [INFO] [1797354411.816304380] [object_pose_node]: mug: t=(-0.100, -0.088, +0.839) m  reproj=11.7px
+[object_pose_node-2] [INFO] [1797354414.045581497] [object_pose_node]: mug: t=(-0.093, -0.095, +0.873) m  reproj=16.8px
+[object_pose_node-2] [INFO] [1797354437.683994116] [object_pose_node]: mug: t=(-0.097, -0.095, +0.863) m  reproj=11.7px
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-1] [INFO] [1797354468.468947092] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[rviz2-3] [INFO] [1797354468.469006221] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [static_transform_publisher-1]: process has finished cleanly [pid 718]
+[rviz2-3] munmap_chunk(): invalid pointer
+[ERROR] [rviz2-3]: process[rviz2-3] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [rviz2-3]: sending signal 'SIGTERM' to process[rviz2-3]
+[ERROR] [object_pose_node-2]: process[object_pose_node-2] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [object_pose_node-2]: sending signal 'SIGTERM' to process[object_pose_node-2]
+[INFO] [object_pose_node-2]: process has finished cleanly [pid 719]
+[ERROR] [rviz2-3]: process[rviz2-3] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+[INFO] [rviz2-3]: sending signal 'SIGKILL' to process[rviz2-3]
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-15-17-29-22-348947-pde3802-pi13-743
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [746]
+[INFO] [object_pose_node-2]: process started with pid [747]
+[INFO] [rviz2-3]: process started with pid [748]
+[static_transform_publisher-1] [INFO] [1797355763.402859984] [static_transform_publisher_DEcHSopZhGgfrGJN]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('-0.500000', '0.500002', '-0.500000', '0.499998')
+[static_transform_publisher-1] from 'camera_link' to 'camera_optical_frame'
+[rviz2-3] Authorization required, but no authorization protocol specified
+[rviz2-3] 
+[rviz2-3] qt.qpa.xcb: could not connect to display :0
+[rviz2-3] qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
+[rviz2-3] This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+[rviz2-3] 
+[rviz2-3] Available platform plugins are: eglfs, linuxfb, minimal, minimalegl, offscreen, vnc, xcb.
+[rviz2-3] 
+[ERROR] [rviz2-3]: process has died [pid 748, exit code -6, cmd '/opt/ros/jazzy/lib/rviz2/rviz2 -d /ws/src/vision_pose/rviz/pose_demo.rviz --ros-args'].
+[object_pose_node-2] [INFO] [1797355767.129982156] [object_pose_node]: Loaded config /ws/src/vision_pose/config/objects.yaml
+[object_pose_node-2] [INFO] [1797355767.709944590] [object_pose_node]: Camera open at 640x480
+[object_pose_node-2] [INFO] [1797355778.746633240] [object_pose_node]: Keypoint model loaded: /ws/models/best_ncnn_model/
+[object_pose_node-2] Loading /ws/models/best_ncnn_model/ for NCNN inference...
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-1] [INFO] [1797355845.441028412] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [static_transform_publisher-1]: process has finished cleanly [pid 746]
+[ERROR] [object_pose_node-2]: process[object_pose_node-2] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [object_pose_node-2]: sending signal 'SIGTERM' to process[object_pose_node-2]
+[object_pose_node-2] [ERROR] [1797355850.506295748] [rclpy.signals]: rcl_trigger_guard_condition() failed: guard condition implementation is invalid, at ./src/rcl/guard_condition.c:172
+[INFO] [object_pose_node-2]: process has finished cleanly [pid 747]
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-15-17-36-07-557785-pde3802-pi13-715
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [718]
+[INFO] [object_pose_node-2]: process started with pid [719]
+[INFO] [rviz2-3]: process started with pid [720]
+[static_transform_publisher-1] [INFO] [1797356168.572531172] [static_transform_publisher_QJ1y8dCrCqAxO7C9]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('-0.500000', '0.500002', '-0.500000', '0.499998')
+[static_transform_publisher-1] from 'camera_link' to 'camera_optical_frame'
+[rviz2-3] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+[rviz2-3] [INFO] [1797356172.088697262] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-3] [INFO] [1797356172.089297756] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[object_pose_node-2] [INFO] [1797356173.632502960] [object_pose_node]: Loaded config /ws/src/vision_pose/config/objects.yaml
+[object_pose_node-2] [INFO] [1797356174.250535210] [object_pose_node]: Camera open at 640x480
+[rviz2-3] [INFO] [1797356174.419106666] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-3] [INFO] [1797356181.845727705] [rviz2]: Stereo is NOT SUPPORTED
+[object_pose_node-2] [INFO] [1797356187.972443071] [object_pose_node]: Keypoint model loaded: /ws/models/best_ncnn_model/
+[object_pose_node-2] Loading /ws/models/best_ncnn_model/ for NCNN inference...
+[object_pose_node-2] [INFO] [1797356209.532340926] [object_pose_node]: computer_lower_left: t=(-0.004, +0.009, +0.425) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797356211.097991528] [object_pose_node]: computer_lower_left: t=(-0.002, +0.014, +0.417) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797356212.705651819] [object_pose_node]: computer_lower_left: t=(-0.002, +0.017, +0.414) m  reproj=0.4px
+[object_pose_node-2] [INFO] [1797356214.302351423] [object_pose_node]: computer_lower_left: t=(-0.002, +0.016, +0.412) m  reproj=0.5px
+[object_pose_node-2] [INFO] [1797356215.340846574] [object_pose_node]: computer_lower_left: t=(-0.006, +0.017, +0.412) m  reproj=0.7px
+[object_pose_node-2] [INFO] [1797356219.847485394] [object_pose_node]: bin_left_side: t=(-0.029, -0.186, +0.725) m  reproj=1.4px
+[object_pose_node-2] [INFO] [1797356223.096410574] [object_pose_node]: bin_left_side: t=(-0.139, -0.148, +0.861) m  reproj=0.6px
+[object_pose_node-2] [INFO] [1797356224.699728728] [object_pose_node]: bin_left_side: t=(-0.198, -0.101, +0.951) m  reproj=0.7px
+[object_pose_node-2] [INFO] [1797356227.991321564] [object_pose_node]: bin_left_side: t=(-0.166, -0.075, +0.983) m  reproj=0.6px
+[object_pose_node-2] [INFO] [1797356231.278725816] [object_pose_node]: bin_left_side: t=(+0.007, -0.118, +1.026) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797356232.854578639] [object_pose_node]: bin_left_side: t=(+0.093, -0.108, +1.020) m  reproj=0.4px
+[object_pose_node-2] [INFO] [1797356234.469117611] [object_pose_node]: bin_left_side: t=(+0.132, -0.053, +0.981) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797356236.055668127] [object_pose_node]: bin_left_side: t=(+0.165, -0.044, +0.966) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797356237.802846583] [object_pose_node]: bin_left_side: t=(+0.197, -0.055, +0.979) m  reproj=0.5px
+[object_pose_node-2] [INFO] [1797356239.556409689] [object_pose_node]: bin_front: t=(+0.073, +0.019, +1.029) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797356242.755643364] [object_pose_node]: bin_top: t=(+0.131, -0.040, +0.930) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797356244.539050810] [object_pose_node]: bin_top: t=(+0.123, -0.031, +0.926) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797356247.839321737] [object_pose_node]: bin_left_side: t=(+0.161, -0.056, +1.009) m  reproj=0.4px
+[object_pose_node-2] [INFO] [1797356252.976643567] [object_pose_node]: computer_lower_left: t=(+0.095, -0.024, +0.710) m  reproj=0.4px
+[object_pose_node-2] [INFO] [1797356254.539627593] [object_pose_node]: computer_lower_left: t=(+0.098, -0.052, +0.842) m  reproj=0.4px
+[object_pose_node-2] [INFO] [1797356256.194616768] [object_pose_node]: computer_lower_left: t=(+0.046, -0.045, +0.894) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797356257.786381431] [object_pose_node]: computer_lower_left: t=(+0.059, -0.033, +0.966) m  reproj=0.0px
+[object_pose_node-2] [INFO] [1797356259.582979879] [object_pose_node]: computer_bottom_center: t=(-0.062, +0.038, +1.076) m  reproj=0.5px
+[object_pose_node-2] [INFO] [1797356261.492247703] [object_pose_node]: computer_bottom_center: t=(-0.054, +0.040, +1.057) m  reproj=0.4px
+[object_pose_node-2] [INFO] [1797356263.373155483] [object_pose_node]: computer_bottom_center: t=(-0.042, +0.030, +1.055) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797356265.128049109] [object_pose_node]: computer_bottom_center: t=(-0.024, -0.012, +1.025) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797356266.925077902] [object_pose_node]: computer_bottom_center: t=(+0.020, -0.029, +1.019) m  reproj=0.6px
+[object_pose_node-2] [INFO] [1797356268.470777775] [object_pose_node]: computer_bottom_center: t=(+0.041, -0.014, +0.998) m  reproj=0.7px
+[object_pose_node-2] [INFO] [1797356271.696562588] [object_pose_node]: phone: t=(-0.063, -0.150, +1.180) m  reproj=8.2px
+[object_pose_node-2] [INFO] [1797356279.106532962] [object_pose_node]: water_bottle: t=(-0.180, -0.011, +0.609) m  reproj=19.9px
+[object_pose_node-2] [INFO] [1797356282.648260101] [object_pose_node]: water_bottle: t=(-0.141, -0.014, +0.473) m  reproj=19.7px
+[object_pose_node-2] [INFO] [1797356286.426413932] [object_pose_node]: water_bottle: t=(-0.106, -0.018, +0.436) m  reproj=22.5px
+[object_pose_node-2] [INFO] [1797356289.909291182] [object_pose_node]: phone: t=(+0.152, -0.047, +1.355) m  reproj=13.2px
+[object_pose_node-2] [INFO] [1797356338.740650547] [object_pose_node]: phone: t=(+0.032, +0.006, +1.169) m  reproj=17.9px
+[object_pose_node-2] [INFO] [1797356349.656619644] [object_pose_node]: water_bottle: t=(-0.088, +0.041, +0.482) m  reproj=13.8px
+[object_pose_node-2] [INFO] [1797356353.117273926] [object_pose_node]: mug: t=(+0.157, +0.067, +0.941) m  reproj=14.6px
+[object_pose_node-2] [INFO] [1797356355.274939850] [object_pose_node]: water_bottle: t=(-0.029, +0.063, +0.384) m  reproj=9.0px
+[object_pose_node-2] [INFO] [1797356356.997521110] [object_pose_node]: water_bottle: t=(-0.036, +0.103, +0.531) m  reproj=3.8px
+[object_pose_node-2] [INFO] [1797356360.682085878] [object_pose_node]: water_bottle: t=(-0.057, +0.078, +0.652) m  reproj=10.9px
+[object_pose_node-2] [INFO] [1797356366.666672272] [object_pose_node]: water_bottle: t=(-0.081, +0.069, +0.644) m  reproj=15.8px
+[object_pose_node-2] [INFO] [1797356377.198504052] [object_pose_node]: water_bottle: t=(-0.055, +0.049, +0.548) m  reproj=17.2px
+[object_pose_node-2] [INFO] [1797356379.325641340] [object_pose_node]: water_bottle: t=(-0.058, +0.019, +0.583) m  reproj=16.7px
+[object_pose_node-2] [INFO] [1797356381.081689631] [object_pose_node]: water_bottle: t=(-0.070, +0.014, +0.570) m  reproj=18.1px
+[object_pose_node-2] [INFO] [1797356384.684207724] [object_pose_node]: mug: t=(+0.019, +0.166, +1.157) m  reproj=17.7px
+[object_pose_node-2] [INFO] [1797356386.301568455] [object_pose_node]: water_bottle: t=(-0.038, -0.003, +0.454) m  reproj=24.1px
+[object_pose_node-2] [INFO] [1797356390.344777751] [object_pose_node]: water_bottle: t=(-0.038, +0.005, +0.398) m  reproj=24.7px
+[object_pose_node-2] [INFO] [1797356393.765821613] [object_pose_node]: phone: t=(+0.027, -0.014, +1.246) m  reproj=13.4px
+[object_pose_node-2] [INFO] [1797356395.353753509] [object_pose_node]: phone: t=(+0.025, +0.016, +1.057) m  reproj=16.2px
+[object_pose_node-2] [INFO] [1797356397.156691654] [object_pose_node]: phone: t=(-0.025, +0.041, +0.789) m  reproj=22.6px
+[object_pose_node-2] [INFO] [1797356398.820397606] [object_pose_node]: phone: t=(-0.020, +0.047, +0.710) m  reproj=17.3px
+[object_pose_node-2] [INFO] [1797356408.451113785] [object_pose_node]: phone: t=(+0.048, -0.104, +1.275) m  reproj=11.7px
+[object_pose_node-2] [INFO] [1797356410.289222582] [object_pose_node]: phone: t=(+0.066, -0.017, +0.909) m  reproj=17.7px
+[object_pose_node-2] [INFO] [1797356412.395223263] [object_pose_node]: phone: t=(+0.065, +0.015, +0.786) m  reproj=15.9px
+[object_pose_node-2] [INFO] [1797356414.441246319] [object_pose_node]: phone: t=(+0.081, +0.023, +0.726) m  reproj=16.9px
+[object_pose_node-2] [INFO] [1797356422.252440311] [object_pose_node]: phone: t=(-0.639, -0.470, +2.514) m  reproj=8.6px
+[object_pose_node-2] [INFO] [1797356424.390948244] [object_pose_node]: phone: t=(-0.899, -0.664, +3.112) m  reproj=8.8px
+[object_pose_node-2] [INFO] [1797356426.371673856] [object_pose_node]: mug: t=(+0.061, +0.067, +1.593) m  reproj=21.8px
+[object_pose_node-2] [INFO] [1797356428.408980394] [object_pose_node]: mug: t=(+0.032, +0.049, +1.172) m  reproj=16.0px
+[object_pose_node-2] [INFO] [1797356430.307518185] [object_pose_node]: mug: t=(+0.029, +0.033, +1.061) m  reproj=16.2px
+[object_pose_node-2] [INFO] [1797356432.237358953] [object_pose_node]: mug: t=(+0.026, +0.025, +1.052) m  reproj=14.1px
+[object_pose_node-2] [INFO] [1797356434.096947727] [object_pose_node]: mug: t=(+0.023, +0.031, +0.967) m  reproj=17.9px
+[object_pose_node-2] [INFO] [1797356436.258968767] [object_pose_node]: mug: t=(+0.022, +0.044, +0.953) m  reproj=13.8px
+[object_pose_node-2] [INFO] [1797356437.951230408] [object_pose_node]: mug: t=(+0.036, +0.037, +1.097) m  reproj=9.8px
+[object_pose_node-2] [INFO] [1797356439.885684535] [object_pose_node]: mug: t=(+0.037, +0.036, +1.017) m  reproj=19.7px
+[object_pose_node-2] [INFO] [1797356441.736137241] [object_pose_node]: water_bottle: t=(-0.033, +0.011, +0.284) m  reproj=18.8px
+[object_pose_node-2] [INFO] [1797356608.239638907] [object_pose_node]: phone: t=(-0.581, -0.573, +2.089) m  reproj=13.0px
+[object_pose_node-2] [INFO] [1797356610.044258183] [object_pose_node]: water_bottle: t=(-0.141, +0.014, +0.507) m  reproj=16.4px
+[object_pose_node-2] [INFO] [1797357060.277657268] [object_pose_node]: phone: t=(-0.518, -0.569, +1.917) m  reproj=12.1px
