@@ -375,3 +375,6 @@ statistics do not fully reflect each member's participation.
 | Odunayo Ojomo | M01090080 | Code integration; dataset capture and labelling; model training and PnP checks | 100% | [Capture images](tools/capture_images.py), [Training notebook](model_creation_code.ipynb), [PnP check](tools/kp_pnp_check.py) |
 | Rayan Sedoyeka | M01015305 | UI; presentation and launcher; TF and RViz setup | 100% | [UI](app.py), [Styles](style.css), [Launcher](start.sh), [Presentation](PDE3802%20Assessment2.pptx), [ROS launch](src/vision_pose/launch/pose_demo.launch.py) |
 | Both | — | Keypoint modelling, calibration, ArUco setup, debugging and Pi setup | — | [Object configuration](src/vision_pose/config/objects.yaml), [Calibration](tools/calibrate_camera.py), [Pose utilities](src/vision_pose/vision_pose/pose_utils.py), [Dockerfile](Dockerfile) |
+
+## Assessment 2 Video
+Link to Assessment 2 video: `https://drive.google.com/file/d/10M_tXrsA9WHWkj9LDy4kuzyqmd-8qowH/view?usp=sharing`
