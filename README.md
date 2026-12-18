@@ -1,35 +1,96 @@
-# Pose_Orientation
+# Pose Orientation
 
-## Phase 2 pose estimation
+This project implemented, is a system that is capable of performing pose estimation, orientation and object detection using ROS 2 Jazzy on a Raspberry Pi. It uses a camera to detect ArUco markers and  keypoints on objects using a pose model, and displays the annotated image and transforms in RViz.
 
-The Member 2 pose estimator is a separate ROS node. Run it alongside the
-camera publisher and the detector; do not run the legacy `object_pose_node`
-with `camera_publisher_node`, because the legacy node opens the camera itself.
+The instructions below use the repository at
+`/home/pde3802/Projects/Pose_Orientation`. Docker mounts this directory as
+`/ws`: for example, the host's `src/vision_pose/config/objects.yaml` is
+`/ws/src/vision_pose/config/objects.yaml` inside the container. Commands are
+labelled **Pi host**, **container**, or **Colab**; run them in the specified
+place.
 
-<<<<<<< HEAD
-The Phase 1 camera publisher already exists. Run it inside the ROS container
-with `ros2 run vision_pose camera_publisher_node`; it publishes images and
-calibration on `/camera/image_raw` and `/camera/camera_info`.
+## Project Structure
+```text
+Pose_Orientation/
+├── .dockerignore
+├── .gitignore
+├── .streamlit/
+│   └── config.toml
+├── Dockerfile
+├── README.md
+├── PDE3802 Assessment2.pptx
+├── app.py
+├── style.css
+├── start.sh
+├── requirement-ui.txt
+├── calib.npz
+├── rviz.log
+├── model_creation_code.ipynb
+├── frames_2026-12-10_10.57.15.gv
+├── frames_2026-12-10_10.57.15.pdf
+├── marker_0.png
+├── marker_1.png
+├── marker_2.png
+├── marker_3.png
+├── marker_4.png
+├── marker_5.png
+├── assets/
+│   ├── calibration.mp4
+│   ├── rviz.json
+│   └── start.png
+├── models/
+│   ├── test_bin.jpg
+│   └── best_ncnn_model/
+│       ├── metadata.yaml
+│       ├── model.ncnn.bin
+│       ├── model.ncnn.param
+│       └── model_ncnn.py
+├── src/
+│   ├── pose_msgs/
+│   │   ├── CMakeLists.txt
+│   │   ├── package.xml
+│   │   └── msg/
+│   │       ├── DetectedObject.msg
+│   │       └── DetectedObjectArray.msg
+│   └── vision_pose/
+│       ├── package.xml
+│       ├── setup.cfg
+│       ├── setup.py
+│       ├── config/
+│       │   ├── calib.npz
+│       │   ├── camera_info.yaml
+│       │   ├── objects.yaml
+│       │   └── pose_estimator.yaml
+│       ├── launch/
+│       │   └── pose_demo.launch.py
+│       ├── models/
+│       │   └── .gitkeep
+│       ├── resource/
+│       │   └── vision_pose
+│       ├── rviz/
+│       │   └── pose_demo.rviz
+│       └── vision_pose/
+│           ├── __init__.py
+│           ├── camera_publisher_node.py
+│           ├── circle_tf_node.py
+│           ├── frames_2026-12-10_10.57.15.pdf
+│           ├── object_pose_node.py
+│           ├── pose_estimator_node.py
+│           ├── pose_utils.py
+│           └── video_cam.py
+└── tools/
+    ├── calibrate_camera.py
+    ├── capture_images.py
+    ├── kp_pnp_check.py
+    ├── make_markers.py
+    ├── make_test_video.py
+    └── npz_to_camera_info.py
+```
 
-The estimator subscribes to `/camera/image_raw` and `/camera/camera_info` for
-ArUco poses, and `/detected_objects` for markerless poses. It publishes
-`bin_aruco`, `computer_aruco`, `water_bottle_markerless`, `mug_markerless`,
-and `phone_markerless` transforms relative to `camera_optical_frame`.
-
-The current checkout defines `/detected_objects` as
-`pose_msgs/DetectedObjectArray`, whose entries contain `label`, `confidence`,
-and pixel bounds `x_min`, `y_min`, `x_max`, `y_max`. Confirm that payload with
-Member 1 before treating it as the final detector interface. Markerless XYZ
-uses the measured object height and the box height; its orientation is
-temporarily identity because a box alone cannot determine 3D orientation.
-Keypoints are needed for markerless 6-DoF pose.
-
-Run the estimator inside the ROS container after building the workspace:
-=======
 ## 1. Train and export a model in Google Colab
-The training notebook and dataset are not included in this repository. Open
-your own notebook in [Google Colab](https://colab.research.google.com/) or
-open it from Google Drive. The notebook must train an Ultralytics **pose**
+Run the  training notebook `model_creation_code.ipynb`
+in [Google Colab](https://colab.research.google.com/)
+the dataset is already linked to inside the code file. The notebook must train an Ultralytics **pose**
 model, not just an object detector.
 
 1. In Colab, choose **Runtime > Change runtime type** and select a GPU if one
@@ -48,21 +109,11 @@ runtime.
 
 Copy the downloaded ZIP to the Pi, for example using `scp` from the computer
 where it was downloaded:
->>>>>>> 9312a71 (Add one-command UI launcher and calibration improvements)
 
 ```sh
-ros2 run vision_pose pose_estimator_node
+scp pose_ncnn.zip pde3802@<pi-address>:/home/pde3802/
 ```
 
-<<<<<<< HEAD
-The estimator uses the 0.058 m ArUco side length and reads the camera
-intrinsics from `/camera/camera_info`. Confirm configured physical object
-dimensions before relying on markerless depth. The current calibration has
-`cy` about 335 px for a 480 px image (image center 240 px); sanity-check this
-offset before relying on precise pose results. The reported RMS reprojection
-error is 0.343 px, but a low RMS alone does not resolve that principal-point
-concern.
-=======
 Replace `<pi-address>` with the Pi's address. Alternatively, download the ZIP
 from Drive directly onto the Pi. On the **Pi host**, extract it to a new
 directory so that the working model is not overwritten:
@@ -310,4 +361,17 @@ itself; do not run it alongside `camera_publisher_node` on the same camera.
 The separate estimator consumes camera topics and `/detected_objects`
 (`pose_msgs/DetectedObjectArray`); its markerless box-based orientation is
 not equivalent to the demo's keypoint-based pose.
->>>>>>> 9312a71 (Add one-command UI launcher and calibration improvements)
+
+## Team Contribution
+
+At the start of the project, we used separate branches based on our planned
+division of work. As the system evolved, we changed our workflow and continued
+development together on a shared branch. Both Virtuoso O and Ralaca121
+contributed to the work on that branch, so the GitHub commit and contributor
+statistics do not fully reflect each member's participation.
+
+| Team member | Student number | Contribution | Contribution % | Related files |
+|---|---|---|---|---|
+| Odunayo Ojomo | M01090080 | Code integration; dataset capture and labelling; model training and PnP checks | 100% | [Capture images](tools/capture_images.py), [Training notebook](model_creation_code.ipynb), [PnP check](tools/kp_pnp_check.py) |
+| Rayan Sedoyeka | M01015305 | UI; presentation and launcher; TF and RViz setup | 100% | [UI](app.py), [Styles](style.css), [Launcher](start.sh), [Presentation](PDE3802%20Assessment2.pptx), [ROS launch](src/vision_pose/launch/pose_demo.launch.py) |
+| Both | — | Keypoint modelling, calibration, ArUco setup, debugging and Pi setup | — | [Object configuration](src/vision_pose/config/objects.yaml), [Calibration](tools/calibrate_camera.py), [Pose utilities](src/vision_pose/vision_pose/pose_utils.py), [Dockerfile](Dockerfile) |
